@@ -1,0 +1,37 @@
+{
+  "task_id": "acc9eb81ddd94ca0",
+  "input_hash": "sha256:735af23b8c8c8460cb6b1805bd856a67bd029c57726f555391c9c1e8ce76add8",
+  "input_excerpt": "Let's complete the introduction section that I tried to write for the research article titled \" An integrated approach to spatial distribution of the coastal infrastructure vulnerability by using coas",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Explicit statement of research purpose",
+      "pass": "The text contains a clear sentence or clause explicitly stating the primary objective or aim of the study (e.g., 'The purpose of this study is to...').",
+      "fail": "The text does not contain an explicit statement defining the primary objective or aim of the study."
+    },
+    {
+      "id": "c2",
+      "criterion": "Definition of study scope",
+      "pass": "The text specifies the geographical boundaries (Kuşadası-Selçuk) and the specific subject matter (coastal infrastructure vulnerability) covered by the research.",
+      "fail": "The text fails to clearly define either the geographical location or the specific thematic focus of the case study."
+    },
+    {
+      "id": "c3",
+      "criterion": "Articulation of scientific innovation",
+      "pass": "The text identifies a specific novel aspect, methodological advancement, or unique contribution of this work (e.g., the 'integrated approach' mentioned in the title).",
+      "fail": "The text describes the topic generally but does not highlight what is new, innovative, or distinct about this specific study's approach."
+    },
+    {
+      "id": "c4",
+      "criterion": "Differentiation from existing literature",
+      "pass": "The text explicitly contrasts the current study with previous research, highlighting gaps in prior works or differences in methodology/focus.",
+      "fail": "The text does not mention how this study differs from or improves upon other existing studies in the field."
+    }
+  ],
+  "rubric_hash": "sha256:51e061dd387e0e2b6c76a60c62b51e7563629ca3760f418534df0a1a9cb96f6d",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests four specific components for the introduction section: purpose, scope, scientific innovation, and differences from other studies. The criteria are derived directly from these four requirements to ensure the generated text fulfills the user's specific structural instructions. Each criterion is binary and operational, checking for the presence or absence of these specific rhetorical moves."
+}

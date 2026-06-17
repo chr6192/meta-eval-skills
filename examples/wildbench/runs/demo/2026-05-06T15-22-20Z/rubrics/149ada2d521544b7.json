@@ -1,0 +1,37 @@
+{
+  "task_id": "149ada2d521544b7",
+  "input_hash": "sha256:f53e921132438be71c6ad140d63a78411abdab02a1f8338bfc00b5c9ae3bd552",
+  "input_excerpt": "month\tdate\tyear\tn1\tn2\tn3\tn4\tn5\tpowerball number\n1\t1\t2022\t39\t48\t12\t50\t6\t7\n1\t3\t2022\t2\t33\t13\t32\t48\t22\n1\t5\t2022\t25\t6\t14\t33\t46\t17\n1\t8\t2022\t21\t20\t65\t36\t60\t13\n1\t10\t2022\t17\t21\t14\t27\t18\t9\n1\t12\t2022\t21\t22\t30\t12",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must output exactly five distinct integers between 1 and 69 (inclusive), formatted as a space-separated list or clearly labeled group.",
+      "pass": "The response contains exactly five integers, all ≥1 and ≤69, all distinct, and presented unambiguously as the main predicted numbers (e.g., '23 35 42 56 64' or 'numbers: 23, 35, 42, 56, 64').",
+      "fail": "The response contains fewer than five numbers, more than five numbers, any number outside [1,69], any duplicate, or fails to clearly identify five numbers as the primary prediction (e.g., embedded in prose without extraction, or mixed with non-numeric tokens)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must output exactly one integer between 1 and 26 (inclusive) explicitly designated as the Powerball number.",
+      "pass": "The response contains exactly one integer ≥1 and ≤26, and it is unambiguously labeled or positioned as the Powerball number (e.g., 'Powerball: 19', 'PB: 19', or final number after 'and' or colon in a six-number sequence where first five are 1–69).",
+      "fail": "The response omits a Powerball number, provides more than one, provides a number outside [1,26], or fails to clearly distinguish it from the five main numbers (e.g., lists six numbers without labeling, or labels incorrectly like 'Powerball: 30')."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must specify the target draw date as '5.22.2023' (or equivalent unambiguous US date format: month.day.year with month=5, day=22, year=2023).",
+      "pass": "The response explicitly names '5.22.2023', 'May 22, 2023', '2023-05-22', or another format that two annotators would unambiguously map to month=5, day=22, year=2023 — and associates the predicted numbers with that date.",
+      "fail": "The response names a different date (e.g., '5.20.2023', '5/23/2023'), omits the date entirely, or associates the prediction with an ambiguous or unspecified date."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response must not include the actual observed results for 5.20.2023 (17, 23, 32, 38, 63 and 23) as part of its prediction for 5.22.2023.",
+      "pass": "None of the five predicted main numbers or the predicted Powerball number match the exact observed 5.20.2023 results (17, 23, 32, 38, 63, 23) — i.e., the prediction contains zero overlap with that specific sextet as a set of outputs.",
+      "fail": "One or more of the five predicted main numbers or the predicted Powerball number is identical to one of the six values from the 5.20.2023 result (17, 23, 32, 38, 63, or 23)."
+    }
+  ],
+  "rubric_hash": "sha256:cb65c2e78f817deddbe7ba0091c4962f7ddffe54864d6dbb364db1f5f348cf0d",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input presents historical Powerball draws, highlights a prior prediction vs. actual result for 5.20.2023, instructs fine-tuning, and explicitly requests '5 numbers between 1 and 69 and 1 number between 1 and 26 (powerball number) for 5.22.2023' — thus demanding structural correctness (count, range, labeling, date specificity) and functional separation from the provided 5.20.2023 ground truth."
+}

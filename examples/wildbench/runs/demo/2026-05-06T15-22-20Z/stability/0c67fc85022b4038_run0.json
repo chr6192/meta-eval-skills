@@ -1,0 +1,24 @@
+{
+  "task_id": "0c67fc85022b4038",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must explicitly name a single, coherent theme distilled from the interview content.",
+      "pass": "The response contains exactly one clearly labeled or identifiable theme (e.g., 'Theme: Digital healthcare access disparities') that is grounded in multiple parts of the interview transcript — such as references to NHS App usage, digital literacy divides, paper records, and the NHS website’s role — and is not merely a restatement of the interview topic.",
+      "fail": "The response omits any named theme, names more than one theme, labels the theme only as the generic topic ('technology and healthcare'), or derives the theme from outside the interview (e.g., referencing Australia's telehealth system or assumptions about policy intent not present in Interviewee 1's statements)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must provide exactly three distinct codes, each expressed as a short, descriptive phrase (not full sentences) capturing a salient, recurrent pattern in the interviewee’s statements.",
+      "pass": "The response lists precisely three codes (no more, no less), each is a concise, noun-phrase–style label (e.g., 'NHS App appointment booking', 'Digital literacy barriers for older adults', 'NHS website as trusted symptom checker') that reflects a concrete, directly observable idea from the interviewee’s own words — and all three are mutually non-redundant.",
+      "fail": "The response provides fewer than three or more than three codes; any code is phrased as a full sentence, definition, or interpretation rather than a descriptive phrase; or at least two codes are substantively overlapping (e.g., 'Limited digital access' and 'Lack of internet access for elderly' treated as separate when interviewee presents them as a single concern)."
+    },
+    {
+      "id": "c3",
+      "criterion": "All three codes must be directly supported by verbatim or paraphrased content from Interviewee 1’s speech — not inferred from interviewer questions, general knowledge, or unstated implications.",
+      "pass": "Each of the three codes maps unambiguously to at least one explicit statement or illustrative example made by Interviewee 1 (e.g., '111 triage system', 'paper files wheeled between departments', 'NHS website peer-reviewed symptom guidance'), with no code relying solely on the interviewer’s prompts or assumptions about UK health infrastructure beyond what the interviewee described.",
+      "fail": "At least one code is unsupported by Interviewee 1’s actual utterances — for example, referencing 'GP video call dissatisfaction' without citing their specific mention of delayed diagnoses, or invoking 'data privacy concerns' which the interviewee never raises."
+    }
+  ],
+  "critique": "The input mandates three discrete, non-negotiable output components: (1) analysis of *this specific interview*, (2) distillation of *a theme*, and (3) provision of *exactly three codes*. The interviewee’s rich, self-contained testimony supplies concrete, recurring constructs (e.g., digital literacy gaps, NHS website trustworthiness, paper-based record persistence) that constrain valid themes and codes — but forbid importing external facts, merging concepts across speakers, or deviating from the 1:3 output structure. Hence criteria enforce singularity of theme, exact count and form of codes, and strict evidentiary grounding in the interviewee’s own words."
+}

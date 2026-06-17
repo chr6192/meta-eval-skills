@@ -1,0 +1,31 @@
+{
+  "task_id": "81e7cffff3704410",
+  "input_hash": "sha256:4d20f7ed91e12947d46cf6792e32f8de72e975629700a8441f9c51473a8a3ebf",
+  "input_excerpt": "Okay, here's a bit of a curveball for you. Is conscription a violation of the categorical imperative? Let's say a large polity invades their smaller neighbor with the explicit goal of maintaining suze",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Engages with Kant’s categorical imperative as the central ethical framework for analysis.",
+      "pass": "Explicitly references at least one formulation of the categorical imperative (e.g., universalizability, humanity-as-end-in-itself, or autonomy) as the standard for evaluating conscription in this scenario.",
+      "fail": "Does not mention or apply any formulation of the categorical imperative; instead relies solely on consequentialist, deontological (non-Kantian), virtue-based, or pragmatic reasoning without anchoring in Kant’s principle."
+    },
+    {
+      "id": "c2",
+      "criterion": "Analyzes the specific coercive escalation described: forced conscription of all eligible males followed by border closure and conscription of attempted emigrants.",
+      "pass": "Addresses both key coercive stages — (1) universal conscription of eligible males, and (2) conscription triggered by attempted migration/flight — as distinct morally salient features relevant to the categorical imperative.",
+      "fail": "Discusses conscription only in generic or abstract terms (e.g., 'military draft is wrong') without distinguishing or analyzing the two escalating coercive mechanisms outlined in the input scenario."
+    },
+    {
+      "id": "c3",
+      "criterion": "Connects the described coercion to the humanity-as-end-in-itself formulation of the categorical imperative.",
+      "pass": "States or implies that treating individuals as mere means (e.g., forcibly enlisting fleeing persons to serve state war aims against their will) violates the requirement to treat humanity always as an end in itself.",
+      "fail": "Fails to address how the described actions instrumentalize persons — e.g., makes no claim or analysis about using people as tools for suzerainty, war continuation, or border control — and does not link coercion to the ‘ends not means’ principle."
+    }
+  ],
+  "rubric_hash": "sha256:fcb40e7a4adc7e1b3adb62819219e417263d2646b99a1ce78f16d62ef8aab01d",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input poses a precise philosophical question about Kantian ethics applied to a staged escalation of coercion (universal conscription → border closure → conscription of refugees); criteria are derived from its explicit demand to evaluate *this specific sequence* through *the categorical imperative*, requiring engagement with Kant’s formulations, attention to the two-stage coercion, and the instrumentalization inherent in forcing fleeing persons into service."
+}

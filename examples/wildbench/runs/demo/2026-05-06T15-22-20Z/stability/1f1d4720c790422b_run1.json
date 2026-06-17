@@ -1,0 +1,30 @@
+{
+  "task_id": "1f1d4720c790422b",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must propose exactly one baby-step household lifehack task.",
+      "pass": "The answer contains precisely one concrete, actionable household lifehack (e.g., 'organize spice cabinet drawer', not 'review household systems' or multiple tasks).",
+      "fail": "The answer proposes zero tasks, more than one task, or a non-household task (e.g., work-related, financial, interpersonal), or a vague/non-actionable suggestion (e.g., 'reflect on home energy')."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must explicitly link the task to the [T]Moon trine [N]Saturn aspect exact at 2023-11-25 at 14:45.",
+      "pass": "The answer includes a clear, direct explanation of how the proposed task is astrologically aligned with the [T]Moon (Taurus, 8th) trine [N]Saturn (Virgo, 12th), referencing both bodies and their houses/signs and the applying nature of the aspect (since 15:00 is 15 minutes after the 14:45 exact — within the applying window per the input’s priority rule).",
+      "fail": "The answer omits any mention of the [T]Moon trine [N]Saturn aspect, misidentifies its timing/houses/signs, or fails to explain how the task connects to this specific aspect."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must specify a realistic duration for the task, constrained by time-of-day appropriateness (not overly active/noisy) and realism for a baby-step.",
+      "pass": "The answer states a single, specific duration (e.g., '12 minutes', '25 minutes') that is between 5 and 45 minutes inclusive and is justifiably quiet/low-energy (e.g., no drilling, loud rearranging, or calling people) — consistent with late-afternoon (15:00 UTC+3) in a household context.",
+      "fail": "The answer omits duration, gives a duration <5 min or >45 min, or specifies a duration paired with an inherently noisy/active task (e.g., '30 minutes of power tool use') incompatible with the constraint against overly-active/noisy tasks in the evening/afternoon context."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response must not reference or rely on any transiting celestial events beyond those explicitly listed in the 'Transiting celestial body aspects' section.",
+      "pass": "Every celestial event cited in the explanation appears verbatim (with same bodies, aspects, houses, signs, and exact times) in the provided transiting aspects list; no invented aspects, bodies, retrograde statuses, or timings appear.",
+      "fail": "The answer cites any transiting event not present in the given list (e.g., '[T]Venus square [N]Mars', '[T]Mars entering Gemini', or 'the upcoming eclipse'), or misstates an exact time/house/sign from the list."
+    }
+  ],
+  "critique": "This input demands a highly constrained astrological productivity recommendation: (1) exactly one household lifehack, (2) anchored in the only transiting aspect occurring *imminently before/after the target time* — the [T]Moon trine [N]Saturn (exact at 14:45, task at 15:00), which the input explicitly prioritizes due to applying-phase importance; (3) a realistic, quiet-duration estimate aligned with late-afternoon practicality; and (4) strict fidelity to only the six provided transiting aspects — forbidding invention. These four features are unambiguous, answer-agnostic, and operationally verifiable, making them ideal binary criteria."
+}

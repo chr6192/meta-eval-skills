@@ -1,0 +1,12 @@
+{
+  "task_id": "443a5245232d4572",
+  "input_hash": "sha256:0fdea57ddeedecac186a499625f6092daa95c518098edab1bbc264ea03c0cfb4",
+  "input_excerpt": " Parse the sentence you have provided in the form of a tree diagram.\n\n",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input references 'the sentence you have provided' but no sentence is included in the task input, making it impossible to evaluate the correctness of a parse tree without the source text."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "0ee82e21221841b5",
+  "input_hash": "sha256:fc5de466c5e96edfa3ddfaa3980548535bb3bcf9c19cfe1a77230efaf7b6f387",
+  "input_excerpt": "Lets make an essay that answers this prompt: o what extent has the exorbitant price of Epi-pens been ethically and economically adequate? Every body paragraph should link back to this prompt and the t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The introduction includes both (a) Milan's history with the EpiPen (including acquisition in 2007 and prior context) and (b) the 2016 pricing crisis as a distinct, named event.",
+      "pass": "The introduction explicitly states that Mylan acquired the EpiPen in 2007 and describes the 2016 public outbreak of the pricing crisis (e.g., 'summer of 2016', '2016 pricing crisis', or equivalent phrasing anchoring both facts).",
+      "fail": "The introduction omits either the 2007 acquisition OR fails to name or clearly identify the 2016 event as a distinct, publicly consequential crisis (e.g., only mentions price increases without temporal framing or public impact)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Every body paragraph explicitly links back to the central prompt question: 'To what extent has the exorbitant price of EpiPens been ethically and economically adequate?'",
+      "pass": "Each body paragraph contains at least one sentence that directly references the ethical adequacy, economic adequacy, or combined ethical-and-economic adequacy of the EpiPen’s price — using at least one of those core terms or unambiguous synonyms (e.g., 'morally justified', 'economically defensible', 'ethically and economically warranted') — and ties that evaluation to evidence or reasoning in the paragraph.",
+      "fail": "At least one body paragraph contains no sentence that explicitly references ethical adequacy, economic adequacy, or their combination in relation to the EpiPen’s price (i.e., no anchoring clause connecting the paragraph’s content to the prompt’s evaluative question)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Every body paragraph explicitly links back to a stated thesis about the extent of ethical and economic adequacy.",
+      "pass": "Each body paragraph contains at least one sentence that refers to the essay’s thesis (e.g., 'as argued in the thesis', 'this supports the claim that...', or anaphoric reference like 'this undermines the thesis' or 'this confirms the thesis') — and the thesis itself must be stated verbatim or near-verbatim earlier in the essay (in the introduction).",
+      "fail": "At least one body paragraph contains no explicit referential link (via repetition, paraphrase, or clear anaphora) to a thesis statement that evaluates the extent of ethical and economic adequacy — or the introduction fails to state such a thesis at all."
+    },
+    {
+      "id": "c4",
+      "criterion": "The essay uses at least two specific, numerically precise price points from the input data (e.g., $103.50 in 2009, $608.61 in May 2016) to support analysis.",
+      "pass": "The essay cites exactly two or more distinct, correctly transcribed wholesale price values *and* their associated years/months from the input (e.g., '2009: $103.50', 'May 2015: $461', 'May 2016: $608.61'), each used to ground an analytical claim.",
+      "fail": "The essay cites fewer than two such specific, correctly formatted price-year pairs from the input — or cites prices that do not appear in the input (e.g., '$600' without attribution to 'over $600' in the text, or misstated values like '$608' without '.61')."
+    }
+  ],
+  "rubric_hash": "sha256:0f78be644961c963fdc6f038fcdac66e83d935060b14830d2280513753abb29c",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates four concrete structural and evidentiary requirements: (1) intro must cover Mylan's history *and* the 2016 crisis; (2) every body paragraph must link to the prompt's dual ethical/economic adequacy question; (3) every body paragraph must link to the thesis; (4) the data includes multiple precise price points that must be operationally used — criteria are derived solely from these mandatory, verifiable, input-anchored constraints."
+}

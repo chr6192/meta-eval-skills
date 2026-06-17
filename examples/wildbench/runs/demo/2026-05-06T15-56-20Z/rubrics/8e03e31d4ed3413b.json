@@ -1,0 +1,31 @@
+{
+  "task_id": "8e03e31d4ed3413b",
+  "input_hash": "sha256:1cef5fbf0a040554941967f182d2c3bb71478c0f02d98fd7cebd7d40df367dfe",
+  "input_excerpt": "For the following report, generate all the details i need for a benefit register.\n\nIntroduction\n\nHaiti is a developing country that has experienced various environmental challenges, such as deforestat",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Inclusion of standard benefit register fields",
+      "pass": "The output is structured as a register containing distinct entries with explicit labels for core benefit attributes (e.g., Benefit Description, Beneficiary, Metric/KPI, Owner, or Status).",
+      "fail": "The output is purely narrative prose or lacks distinct, labeled fields for individual benefits, making it impossible to distinguish separate benefit records."
+    },
+    {
+      "id": "c2",
+      "criterion": "Derivation of benefits from the provided context",
+      "pass": "Every listed benefit is directly traceable to the goals, activities, or stakeholder needs described in the input text (e.g., conservation outcomes, farmer participation incentives).",
+      "fail": "The output includes generic benefits unrelated to the Foret des Pins Reserve context or hallucinates specific project details not present or implied in the input."
+    },
+    {
+      "id": "c3",
+      "criterion": "Identification of specific beneficiaries",
+      "pass": "Each benefit entry explicitly identifies the relevant beneficiary group mentioned in the text (e.g., local farmers, the region/ecosystem, conservation authorities).",
+      "fail": "Benefit entries lack a specified beneficiary or attribute benefits to vague/undefined entities not supported by the input text."
+    }
+  ],
+  "rubric_hash": "sha256:f3b6acc6bcb32664c215188d0eafa6c1135dbcf95596f8ec62046870a742c4ed",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests a specific project management artifact ('benefit register') based on a truncated report about conservation in Haiti. The criteria focus on: 1) Structural correctness (registers require tabular/field-based data, not just prose), 2) Content fidelity (benefits must stem from the specific text provided, not general knowledge), and 3) Completeness of key register attributes (beneficiaries are explicitly discussed in the text, so their inclusion is a verifiable requirement)."
+}

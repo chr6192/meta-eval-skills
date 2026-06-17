@@ -1,0 +1,31 @@
+{
+  "task_id": "6794f0e909ca4774",
+  "input_hash": "sha256:3d1357cfe2be114918a50e386400c4c0e1e4adca8befdefab86a859e1ae6f563",
+  "input_excerpt": "Now infuse the following advice on how to write great resume bullet points into each of the resume bullet points in the last response: \"[What makes a resume great can be subjective, but below are some",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Output contains rewritten resume bullet points",
+      "pass": "The response provides a list of revised resume bullet points corresponding to the items from the previous turn.",
+      "fail": "The response fails to provide any rewritten bullet points, or only provides meta-commentary/advice without rewriting the specific bullets."
+    },
+    {
+      "id": "c2",
+      "criterion": "Bullet points include specific quantitative metrics or concrete details",
+      "pass": "Each rewritten bullet point contains at least one specific number, percentage, dollar amount, or concrete noun phrase indicating scale/scope (e.g., 'managed $50k budget', 'supervised 10 staff').",
+      "fail": "One or more bullet points remain vague, generic, or lack any specific quantifiable data or concrete detail regarding scope or impact."
+    },
+    {
+      "id": "c3",
+      "criterion": "Bullet points articulate impact or result rather than just duty",
+      "pass": "Each bullet point explicitly states the outcome, result, or contribution to the mission/company (e.g., using structure 'Action -> Result' or 'Achieved X by doing Y').",
+      "fail": "One or more bullet points describe only responsibilities or duties without connecting them to a specific achievement, result, or organizational impact."
+    }
+  ],
+  "rubric_hash": "sha256:c22ea8842059747911b8eed561d450d8355ce7a2751f59ad611dbbbc6bac5d99",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests the infusion of specific advice ('detailed discussion', 'substantive explanations', 'results') into existing bullet points. This drives criteria focused on the presence of the rewritten bullets (c1), the inclusion of specific metrics/details as requested by the 'substantive' and 'honest but not humble' guidance (c2), and the shift from duty-listing to impact/result-oriented language as implied by 'contributed to overall operation' (c3)."
+}

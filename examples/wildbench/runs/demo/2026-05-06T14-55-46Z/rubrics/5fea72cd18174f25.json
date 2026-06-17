@@ -1,0 +1,31 @@
+{
+  "task_id": "5fea72cd18174f25",
+  "input_hash": "sha256:18e317ea5e2ac7b3d9799ae3bbfbada81783933b4886226097f26121c0a63147",
+  "input_excerpt": "## Additional Information\n\n### Empirical Challenge to Religious Factuality\n\nWithin the framework of scientific and empirical inquiry, an argument must be grounded in evidence and subject to falsifiabi",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Direct engagement with the user's stated interpretation of the passage",
+      "pass": "The response explicitly confirms, corrects, or elaborates on the user's specific claim that naturalistic/psychological analyses must be disproven before religious arguments are introduced.",
+      "fail": "The response does not directly reference or evaluate the user's specific interpretation statement."
+    },
+    {
+      "id": "c2",
+      "criterion": "Addressing the epistemological framework of empirical validity",
+      "pass": "The response explicitly discusses the passage's core criteria for factual claims (empirical evidence, falsifiability, or burden of proof) in the context of the religious vs. naturalistic debate.",
+      "fail": "The response entirely omits any discussion of empirical standards, falsifiability, or burden of proof."
+    },
+    {
+      "id": "c3",
+      "criterion": "Analysis of the proposed 'logical/scientific circumvention'",
+      "pass": "The response directly evaluates whether logical or scientific arguments (as noted by the user) fall within the passage's empirical framework or successfully bypass its requirements.",
+      "fail": "The response makes no reference to the user's closing remark about using non-faith-based logical or scientific explanations."
+    }
+  ],
+  "rubric_hash": "sha256:7e481c6bfae07c1339e14f9ba81d84acf108cc75200291f43b27f78fe59367ef",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input presents a structured argument about empirical standards, followed by the user's explicit summary/interpretation and a specific follow-up remark. A high-quality response must engage with these three distinct input components: validating or correcting the user's reading, addressing the passage's explicit epistemological standards, and analyzing the user's specific point about scientific/logical counter-arguments. Each criterion directly maps to these textual anchors, ensuring operational, binary evaluation without assuming a specific response format."
+}

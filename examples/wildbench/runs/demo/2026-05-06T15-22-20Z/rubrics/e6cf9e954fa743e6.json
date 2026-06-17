@@ -1,0 +1,31 @@
+{
+  "task_id": "e6cf9e954fa743e6",
+  "input_hash": "sha256:0c0a937267c0ad9a71f470c39dd30850e8588c8c2d0c12f528e491f440ff2bda",
+  "input_excerpt": "Segment these 50 topics into Attention, Interest, Desire, Action (AIDA) as per their search intent and provide 1-2 keywords for each topic idea",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Assigns each of the exactly 50 topics to one and only one AIDA stage (Attention, Interest, Desire, or Action).",
+      "pass": "The output contains exactly 50 topic assignments, each explicitly labeled with one of the four AIDA stages (case-insensitive match to 'Attention', 'Interest', 'Desire', or 'Action'), and no topic is unassigned, double-assigned, or assigned to a non-AIDA label.",
+      "fail": "Fewer than 50 topics are assigned, more than 50 assignments are present, any topic is assigned to zero or multiple AIDA stages, or any assignment uses a label not matching one of the four canonical AIDA stages."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provides 1–2 keywords for each of the 50 topics, aligned with the assigned AIDA stage and search intent.",
+      "pass": "For each of the 50 topics, the output includes exactly one or two distinct, concise, non-phrase keywords (e.g., 'free trial', not 'sign up for free trial') that reflect search intent consistent with the assigned AIDA stage.",
+      "fail": "Any topic lacks keywords, has zero or more than two keywords, contains multi-word phrases or full sentences as keywords, or omits keywords for even one topic."
+    },
+    {
+      "id": "c3",
+      "criterion": "Structures output to clearly associate each topic with its AIDA stage and its 1–2 keywords.",
+      "pass": "Each topic appears in a dedicated, unambiguous unit (e.g., line, bullet, or key-value entry) where its original topic text, assigned AIDA stage, and 1–2 keywords are all present and visually or syntactically linked without ambiguity.",
+      "fail": "At least one topic’s AIDA stage or keywords cannot be reliably matched to it due to ambiguous grouping (e.g., interleaved lists, missing delimiters, or misaligned parallel columns)."
+    }
+  ],
+  "rubric_hash": "sha256:90ca46158086fe4517572101cc02d7cc98b607c55ccc64410775634faebcd1ef",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates segmentation of *exactly 50 topics* into *four specific AIDA stages*, with *1–2 keywords per topic*, grounded in *search intent*. This yields three concrete, verifiable structural and content requirements: correct count and exclusivity of AIDA labeling, strict keyword count and form per topic, and unambiguous per-topic tripartite association (topic → stage → keywords). No external knowledge or subjective quality judgments are needed — all criteria derive solely from the numerical, categorical, and formatting constraints in the prompt."
+}

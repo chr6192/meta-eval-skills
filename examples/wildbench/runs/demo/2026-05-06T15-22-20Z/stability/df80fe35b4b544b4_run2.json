@@ -1,0 +1,24 @@
+{
+  "task_id": "df80fe35b4b544b4",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the conceptual boundary between routing tables and LAN formation.",
+      "pass": "Explicitly states that routing tables do not *create* or *constitute* a LAN; they operate *within* or *between* networks after the LAN exists.",
+      "fail": "Fails to distinguish routing tables from LAN formation — e.g., implies routing tables are necessary for or responsible for establishing LAN membership or connectivity."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correctly locates routing tables in the network stack relative to LAN topology.",
+      "pass": "States that routing tables are used by routers (or hosts) for packet forwarding decisions across network boundaries, not for defining physical/logical LAN topologies (e.g., star, bus, mesh).",
+      "fail": "Conflates routing table function with LAN topology design or implementation — e.g., claims routing tables 'tell computers how to make up a LAN' or determine topology layout."
+    },
+    {
+      "id": "c3",
+      "criterion": "Clarifies the role of topology in LANs versus routing.",
+      "pass": "Explains that LAN topologies describe physical or data-link layer interconnection (handled by switches/hubs/cabling), whereas routing tables pertain to network-layer path selection between subnets.",
+      "fail": "Does not disentangle topology (as a LAN-internal structural concept) from routing (as an inter-network forwarding mechanism), or treats them as serving the same purpose."
+    }
+  ],
+  "critique": "The input reveals a specific conceptual conflation: misattributing LAN formation and topology definition to routing tables. This demands criteria that isolate three inseparable aspects of the confusion: (1) the ontological role of routing tables (not constitutive but operational), (2) their correct layer of operation (network layer, not physical/data-link), and (3) the distinct purpose of topology in LAN contexts (structural arrangement, not forwarding logic). All three are directly inferable from the quoted misconception and are necessary to fully diagnose the error."
+}

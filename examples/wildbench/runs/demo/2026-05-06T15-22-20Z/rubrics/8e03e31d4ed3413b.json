@@ -1,0 +1,37 @@
+{
+  "task_id": "8e03e31d4ed3413b",
+  "input_hash": "sha256:1cef5fbf0a040554941967f182d2c3bb71478c0f02d98fd7cebd7d40df367dfe",
+  "input_excerpt": "For the following report, generate all the details i need for a benefit register.\n\nIntroduction\n\nHaiti is a developing country that has experienced various environmental challenges, such as deforestat",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Includes all three benefit categories explicitly named in the input: environmental, social, and economic.",
+      "pass": "The response lists at least one concrete example under each of the three categories — 'environmental', 'social', and 'economic' — as defined in the 'Benefits Management Plan' section (e.g., 'habitat preservation', 'community empowerment', 'income diversification').",
+      "fail": "At least one of the three categories ('environmental', 'social', 'economic') is missing entirely, or no concrete example is provided for one or more categories."
+    },
+    {
+      "id": "c2",
+      "criterion": "Specifies stakeholder roles and responsibilities for benefit realization, as mandated by Freeman (2010) in the input.",
+      "pass": "The response identifies at least one specific stakeholder group (e.g., 'small-scale farmers', 'government agencies', 'NGOs') and assigns a clear role related to realizing a named benefit (e.g., 'farmers are accountable for adopting sustainable land use practices to achieve income diversification').",
+      "fail": "No stakeholder group is assigned any explicit role or responsibility for realizing any benefit; or all references to stakeholders are generic (e.g., 'stakeholders should be involved') without linking a group to a benefit or accountability."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes at least one prioritization criterion explicitly stated in the input: impact, feasibility, or alignment with strategic objectives.",
+      "pass": "The response names and applies at least one of the three prioritization criteria — 'impact', 'feasibility', or 'alignment with strategic objectives' — when evaluating or ordering benefits (e.g., 'capacity-building benefits are prioritized due to high feasibility and alignment with Haiti’s National Agriculture Strategy').",
+      "fail": "None of the three prioritization criteria ('impact', 'feasibility', 'alignment with strategic objectives') is named or functionally applied in the response's benefit ranking or selection logic."
+    },
+    {
+      "id": "c4",
+      "criterion": "References at least one Haiti-specific national strategy or international framework cited in the input.",
+      "pass": "The response names and connects a benefit or enabler to at least one of the following frameworks explicitly listed in 'Programme Strategic Alignment': 'National Environment and Energy Strategy', 'National Agriculture and Rural Development Strategy', 'UN Sustainable Development Goals', 'Convention on Biological Diversity', or 'Paris Agreement'.",
+      "fail": "No mention is made of any of the five named strategies/frameworks; or mentions are vague (e.g., 'international agreements') without naming one from the list."
+    }
+  ],
+  "rubric_hash": "sha256:45e14f2715d91cdf7751bf90d8ebc3a4da0803c078bd402d53210d4c328f6641",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly defines the benefit register requirements through four anchored, non-negotiable components: (1) the tripartite benefit taxonomy (environmental/social/economic), (2) stakeholder role assignment per Freeman (2010), (3) the three-part prioritization framework (impact/feasibility/strategic alignment), and (4) mandatory linkage to cited national/international strategies. Each criterion operationalizes one such anchoring requirement with verifiable, binary conditions."
+}

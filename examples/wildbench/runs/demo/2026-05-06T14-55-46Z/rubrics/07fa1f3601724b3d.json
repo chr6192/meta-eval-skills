@@ -1,0 +1,12 @@
+{
+  "task_id": "07fa1f3601724b3d",
+  "input_hash": "sha256:6666a3288cbe5f239ba192ece861072d1d64456b2d4eb2c7ecb752a2b2e432c4",
+  "input_excerpt": "no answer all of the questions given",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input consists solely of a short, grammatically ambiguous directive without providing any questions, context, or subject matter, making it impossible to derive objective, task-specific evaluation criteria."
+}

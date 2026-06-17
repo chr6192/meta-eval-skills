@@ -1,0 +1,15 @@
+.DS_Store
+*.pyc
+__pycache__/
+.env
+.idea/
+.cursor/
+deprecated/
+meta-eval.yaml
+workspace*/
+workpace*/
+
+# Claude Code 本地设置不提交；skill 定义要提交
+.claude/settings.local.json
+.claude/sessions/
+.claude/*.log

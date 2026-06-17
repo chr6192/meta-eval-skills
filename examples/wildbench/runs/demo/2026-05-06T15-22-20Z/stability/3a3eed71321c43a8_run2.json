@@ -1,0 +1,24 @@
+{
+  "task_id": "3a3eed71321c43a8",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output must list all 50 US states with no omissions or duplicates.",
+      "pass": "Exactly 50 distinct, correctly spelled, full-name US state entries appear in the output (e.g., 'California', not 'CA' or 'Calif.') and no non-state items are present.",
+      "fail": "Fewer than 50 states, more than 50 entries, duplicate states, abbreviations, territories, or non-state entities (e.g., 'District of Columbia', 'Puerto Rico') appear."
+    },
+    {
+      "id": "c2",
+      "criterion": "The output must impose a total ordering across all 50 states.",
+      "pass": "States are presented in a single unambiguous ranked sequence (e.g., numbered list 1–50, or 'best to worst' with explicit ordinal indicators), where each state occupies exactly one unique rank position.",
+      "fail": "States are grouped without relative ordering (e.g., 'top 10', 'middle tier'), lack ordinal markers, contain ties without justification, or are presented as unordered sets or categories."
+    },
+    {
+      "id": "c3",
+      "criterion": "The ranking must be explicitly framed as adherence to the federal IDEA Act.",
+      "pass": "The output includes unambiguous linguistic framing that directly links the ranking to compliance with or implementation of the Individuals with Disabilities Education Act (IDEA) — e.g., 'ranked by IDEA compliance', 'by IDEA implementation fidelity', or 'per federal IDEA requirements'.",
+      "fail": "The output ranks states without any reference to IDEA, substitutes a different law or policy (e.g., 'ESSA', 'state disability policy'), or uses generic terms like 'education quality' or 'special education support' without anchoring to IDEA."
+    }
+  ],
+  "critique": "The input demands a ranking of all 50 US states on a specific legal dimension (IDEA Act adherence), which inherently requires completeness (50 distinct states), ordinal structure (a total order), and domain anchoring (explicit linkage to IDEA); no answer-dependent assumptions are needed to derive these three operational, binary constraints."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "b44115c5faaf43d4",
+  "input_hash": "sha256:2041608c952a79dc02bea24cf400e63209e6ac746ed342372f2f2026e1b69f8a",
+  "input_excerpt": " Choose the letter of the best answer.\n1. Having a separate monitor mixer dedicated to providing wedge mixes allows the pre-fade aux sends \nof the foh mixer to be used for other purposes.\na. True b. F",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must consist of exactly 45 answers, one for each numbered question (1–45), in order.",
+      "pass": "The response contains exactly 45 tokens or entries, each corresponding to questions 1 through 45 in sequence, with no omissions, insertions, or reordering.",
+      "fail": "The response contains fewer than 45 or more than 45 answers, or the answers are not in strict numerical order 1–45 (e.g., skips question 7, repeats question 12, or answers question 20 before question 19)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each answer must be selected exclusively from the options explicitly listed in that question’s stem.",
+      "pass": "Every answer is one of the literal option strings appearing in the corresponding question (e.g., for Q1: 'a', 'b', or 'c'; for Q2: 'a. 120 feet', 'b. as far away', etc. — or equivalently the bare letter 'a', 'b', 'c', 'd' if consistently used and unambiguous per question).",
+      "fail": "Any answer contains a value not present in the question’s stated options (e.g., 'true' for Q1 instead of 'a', 'b', or 'c'; '35 ms' for Q15; or 'tweeter' spelled out for Q5 instead of selecting 'c')."
+    },
+    {
+      "id": "c3",
+      "criterion": "For questions offering 'inconclusive' (or 'it depends') as an explicit option, the response must use that exact option label (e.g., 'c', 'c. inconclusive', or 'it depends') when selecting it — not a paraphrase.",
+      "pass": "Whenever a question includes 'inconclusive' (Q1, Q3, Q8, Q12, Q27, Q32, Q34, Q35, Q38, Q45) or 'it depends' (Q43) as a labeled choice, the selected answer matches one of the provided surface forms (e.g., 'c', 'c. inconclusive', 'it depends') without substitution or rewording.",
+      "fail": "A question with 'inconclusive' or 'it depends' in its options is answered with a non-matching string (e.g., 'unclear', 'not enough info', 'depends', or 'c. unknown')."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response must not contain any explanatory text, justification, reasoning, or extraneous characters outside the required answer tokens.",
+      "pass": "The entire response consists solely of the 45 answers — no prefixes (e.g., '1. a'), no suffixes (e.g., '— true'), no line breaks beyond answer separators, no markdown, no parentheses, no commentary.",
+      "fail": "The response contains any non-answer material (e.g., 'Because the speed of sound is ~1130 ft/s…', 'Answer: b', bullet points, blank lines between answers, or letters followed by periods/spaces inconsistent with the input’s option formatting)."
+    }
+  ],
+  "rubric_hash": "sha256:81d313a283a623bd5c35a720449576d644bc45ede5e47f9b059e29c71a8d2c78",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a 45-item multiple-choice quiz on live sound reinforcement concepts; success is strictly defined by correct selection and mechanical delivery of answers — not explanation, derivation, or formatting flexibility. The rubric captures the four objective, input-enforced constraints: count (45), option fidelity (only listed choices), exact match for special labels ('inconclusive', 'it depends'), and zero extraneous content."
+}

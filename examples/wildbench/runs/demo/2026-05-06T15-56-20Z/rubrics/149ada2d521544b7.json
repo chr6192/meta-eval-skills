@@ -1,0 +1,31 @@
+{
+  "task_id": "149ada2d521544b7",
+  "input_hash": "sha256:f53e921132438be71c6ad140d63a78411abdab02a1f8338bfc00b5c9ae3bd552",
+  "input_excerpt": "month\tdate\tyear\tn1\tn2\tn3\tn4\tn5\tpowerball number\n1\t1\t2022\t39\t48\t12\t50\t6\t7\n1\t3\t2022\t2\t33\t13\t32\t48\t22\n1\t5\t2022\t25\t6\t14\t33\t46\t17\n1\t8\t2022\t21\t20\t65\t36\t60\t13\n1\t10\t2022\t17\t21\t14\t27\t18\t9\n1\t12\t2022\t21\t22\t30\t12",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly interprets the input as a dataset requiring analysis or processing",
+      "pass": "The response explicitly acknowledges the data structure (Powerball lottery results) and performs a relevant operation such as statistical summary, frequency count, or trend analysis.",
+      "fail": "The response treats the input as conversational text, ignores the numerical data, or fails to perform any data-related operation."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurately parses the column headers and data types",
+      "pass": "The response correctly identifies 'n1' through 'n5' as the main drawn numbers and 'powerball number' as the separate bonus number, respecting the distinct roles of these columns in any analysis.",
+      "fail": "The response conflates the 'powerball number' with the main numbers (n1-n5) or misinterprets the date columns (month, date, year) as irrelevant or incorrect."
+    },
+    {
+      "id": "c3",
+      "criterion": "Handles the truncated nature of the input appropriately",
+      "pass": "The response either limits its conclusions to the provided rows or explicitly states that the data is incomplete/truncated, avoiding claims about the full dataset that cannot be supported by the snippet.",
+      "fail": "The response makes definitive claims about the entire year's or history's statistics as if the truncated snippet represents the complete population, without qualification."
+    }
+  ],
+  "rubric_hash": "sha256:c6ffc3d2e6a45cd7f33dc691fc948b9d2b13de834d33810b9b4259088604f0c5",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a raw CSV-like snippet of Powerball lottery data that is explicitly truncated. A good response must recognize this as structured data, not prose. It must distinguish between the main balls and the Powerball, as they have different rules/ranges. Finally, because the data is cut off ('[... truncated ...]'), a rigorous answer must not over-generalize findings from this small sample to the whole population without noting the limitation."
+}

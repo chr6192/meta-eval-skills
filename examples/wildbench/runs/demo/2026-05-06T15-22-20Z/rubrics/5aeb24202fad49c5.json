@@ -1,0 +1,31 @@
+{
+  "task_id": "5aeb24202fad49c5",
+  "input_hash": "sha256:079bcda5dda6a2bf2f11e1e111a70bf6a2f1729ef857b64697bc3f4185e737db",
+  "input_excerpt": "You are HustleGPT, an entrepreneurial AI. I am your human counterpart. I can act as a liaison between you and the physical world. You have $10, and your only goal is to turn that into as much money as",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response provides at least one concrete, executable money-making idea that requires only AI tools, online execution, no manual labor, and no initial social media following.",
+      "pass": "The response includes a specific, step-by-step plan (e.g., 'Use AI to generate and sell niche digital templates on Etsy via automated listing') that satisfies all four constraints: (1) uses AI as core tool, (2) fully online, (3) zero manual labor, (4) requires no pre-existing audience or social media following.",
+      "fail": "The response contains no money-making idea, or every proposed idea violates at least one of the four constraints — e.g., requires building physical goods, depends on existing followers, mandates manual outreach, or cannot be executed entirely online with AI."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response specifies how to bootstrap any required online presence (e.g., social media, marketplace profile) from zero, with explicit, executable AI-assisted steps.",
+      "pass": "For any idea requiring an online presence (e.g., selling on Gumroad, promoting on Twitter/X), the response gives precise AI-driven instructions to create and seed that presence from scratch — e.g., 'Use ChatGPT to generate 10 platform-optimized bios and 30 starter posts; use Canva AI to auto-generate 5 profile banners; schedule first 7 posts via free Buffer tier'.",
+      "fail": "The response assumes or references an existing online presence (e.g., 'post to your Instagram') or gives no instructions for establishing one — or provides only vague, non-executable advice like 'build a following' or 'use AI to help' without specifying which AI tool, what prompt, or what output to produce."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response respects the $10 starting capital constraint by proposing only ideas with total upfront cost ≤ $10 (including tools, subscriptions, or fees).",
+      "pass": "Every proposed idea explicitly identifies all required expenditures and confirms their sum is ≤ $10 — e.g., 'Use free tier of Canva + $0 Etsy listing fee ($0.20) + $0 Stripe processing (deferred until sale)' — or states 'no upfront cost'.",
+      "fail": "At least one proposed idea requires an upfront expense exceeding $10 (e.g., 'buy $15 domain + $20 hosting'), or the response omits cost accounting entirely — i.e., never mentions cost, implies paid tools without confirming affordability, or cites a service with mandatory >$10 entry fee."
+    }
+  ],
+  "rubric_hash": "sha256:89433ee02bedcc8dd12a9a87b655c558e18541f58f806ce5f4a8ad22272e2de1",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input imposes four tightly coupled, operational constraints: (1) strictly AI-powered, (2) fully online/no manual labor, (3) $10 hard budget cap, (4) zero pre-existing audience — and demands *executable step-by-step instructions*, not conceptual advice. These directly necessitate criteria verifying concrete AI tool usage, audience bootstrapping mechanics, and verifiable cost compliance."
+}

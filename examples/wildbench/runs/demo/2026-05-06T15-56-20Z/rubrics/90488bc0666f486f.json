@@ -1,0 +1,31 @@
+{
+  "task_id": "90488bc0666f486f",
+  "input_hash": "sha256:6106897faa4065d447fc8313a67a3c76f1d457aa46976e1485b018b1ca777ec0",
+  "input_excerpt": "would edta be stable in strong h2so4 ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides a definitive stability conclusion",
+      "pass": "The response explicitly states whether EDTA is stable or unstable in strong sulfuric acid (e.g., 'unstable', 'decomposes', 'hydrolyzes').",
+      "fail": "The response fails to provide a clear yes/no or stable/unstable conclusion, or remains entirely ambiguous about the outcome."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identifies the correct chemical mechanism of degradation",
+      "pass": "The response correctly identifies that the amide bonds in EDTA undergo acid-catalyzed hydrolysis in strong acid conditions.",
+      "fail": "The response attributes instability to an incorrect mechanism (e.g., oxidation, simple protonation without bond breaking) or claims no reaction occurs despite concluding instability."
+    },
+    {
+      "id": "c3",
+      "criterion": "Identifies the correct decomposition products",
+      "pass": "The response names glycine and/or iminodiacetic acid (or further breakdown to acetic acid/ammonia) as the resulting products of the reaction.",
+      "fail": "The response lists chemically impossible products or fails to mention the primary hydrolysis products (glycine/iminodiacetic acid)."
+    }
+  ],
+  "rubric_hash": "sha256:2dd1dc3742eb42f50b8dbd1235a82ca3c162e36de371b1988923cd8f5e784e5c",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input asks a specific chemical stability question. A good answer must first resolve the binary state (stable vs unstable). Since EDTA is known to hydrolyze in strong mineral acids, a robust answer must explain the mechanism (amide hydrolysis) and identify the resulting fragments (glycine etc.) to demonstrate chemical understanding rather than just guessing."
+}

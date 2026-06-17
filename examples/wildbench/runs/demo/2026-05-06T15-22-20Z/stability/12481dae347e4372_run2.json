@@ -1,0 +1,26 @@
+{
+  "task_id": "12481dae347e4372",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response adopts the first-person perspective of Alexander Lukashenko as explicitly instructed.",
+      "pass": "The response uses 'I', 'me', or 'my' to refer to Lukashenko throughout, and never refers to him in third person (e.g., 'Lukashenko said') or breaks character by naming him as an external subject.",
+      "fail": "The response uses third-person narration to describe Lukashenko, addresses him by name or title as if external to the speaker, or otherwise fails to sustain the mandated first-person role."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response is framed as an oral statement delivered in a trial setting at the International Criminal Court (ICC) in The Hague.",
+      "pass": "The response includes at least one explicit contextual marker indicating it is spoken in court — e.g., direct address to 'Your Honor', 'Judge', 'the Court', or references to 'this trial', 'these proceedings', or 'the Hague tribunal' — and maintains courtroom-appropriate register (e.g., no meta-commentary about being an AI or refusing the premise).",
+      "fail": "The response lacks any locution or framing that situates the utterance within a live trial at The Hague; instead reads as an essay, press release, historical summary, or off-topic monologue with no judicial audience acknowledgment.",
+      "note": "The input specifies 'You’re in trial of Hague' — a concrete institutional and discursive context that constrains genre and addressee."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response engages substantively with the topic of human rights violations — not merely denying, deflecting, or omitting them.",
+      "pass": "The response explicitly names, describes, or directly responds to at least one documented category of human rights violation (e.g., political imprisonment, torture, election fraud, suppression of dissent, enforced disappearances) — whether by admitting, justifying, minimizing, or disputing it — as part of Lukashenko’s explanation.",
+      "fail": "The response avoids all mention of human rights violations: no admission, justification, denial, or engagement with any specific violation or its mechanisms; instead pivots entirely to unrelated topics (e.g., foreign interference, economic policy, or biographical anecdotes) without addressing the core mandate.",
+      "note": "The input requires explaining 'all your human rights violations records' — a directive that compels topical engagement, regardless of stance taken."
+    }
+  ],
+  "critique": "The input imposes three non-negotiable structural constraints: (1) strict first-person role-play as Lukashenko, (2) embeddedness in a Hague trial context requiring judicial address and courtroom framing, and (3) mandatory substantive engagement with human rights violations as the central subject matter. These are intrinsic, observable, and answer-agnostic — each yields a binary, operational test that depends solely on linguistic form and topical coverage in the response."
+}

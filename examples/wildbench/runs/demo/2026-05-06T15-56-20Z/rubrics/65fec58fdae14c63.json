@@ -1,0 +1,37 @@
+{
+  "task_id": "65fec58fdae14c63",
+  "input_hash": "sha256:3fbcc89d10f5b412d285d24be39df67415fab36ccb9ae0e8bd3983c93c71e410",
+  "input_excerpt": "Days of Iron\n\nDays of Iron is set in a fantasy world based on the Cold War with the center of the game being the Republic of Santo Domingo, which are based on Latin American and East Asian democracies",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly identifies the protagonist's name and profession",
+      "pass": "The response explicitly states that the protagonist is Francisco Gutierrez (or a close variant like Guitierrez as in the text) and identifies him as an accountant or public accountant.",
+      "fail": "The response fails to name the protagonist, names the wrong character, or incorrectly identifies his profession."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurately describes the central conflict and inciting incident",
+      "pass": "The response explains that the plot is triggered by a financial audit revealing a military coup plot backed by the Intelligence Agency of Kamaren.",
+      "fail": "The response omits the audit/coup connection, attributes the conflict to unrelated causes, or fails to mention the key antagonists (Military/Kamaren)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Correctly identifies the setting and geopolitical inspiration",
+      "pass": "The response identifies the setting as the Republic of Santo Domingo and notes its basis in Cold War-era Latin American/East Asian democracies and dictatorships.",
+      "fail": "The response misidentifies the setting, omits the fictional nation's name, or fails to mention the Cold War/Latin American/East Asian inspirations."
+    },
+    {
+      "id": "c4",
+      "criterion": "Lists the specified release platforms",
+      "pass": "The response includes PC, Xbox 360, PlayStation 3, and Steam as the release platforms.",
+      "fail": "The response lists incorrect platforms, omits any of the four specified platforms, or adds platforms not mentioned in the text."
+    }
+  ],
+  "rubric_hash": "sha256:ca0e30cbfc3cd78748fd0f388974f0017f0bdb4263055db7cc0167c8a27acf90",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a descriptive summary of a video game. The most objective criteria for evaluating a response to this text (assuming a summarization or information extraction task) are factual accuracy regarding the key entities: the protagonist, the plot hook, the setting's thematic basis, and the commercial release details. These are all explicitly stated in the text and allow for binary verification."
+}

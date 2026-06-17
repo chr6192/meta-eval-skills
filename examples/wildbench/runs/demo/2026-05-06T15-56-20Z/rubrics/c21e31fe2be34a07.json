@@ -1,0 +1,43 @@
+{
+  "task_id": "c21e31fe2be34a07",
+  "input_hash": "sha256:c041014aded70afbb9e857daa4897262cff8f1aaf0439a77aa1116bc6377e210",
+  "input_excerpt": "1.\tRead through each scenario.  \n2.\tFirst identify if what is described sounds like a diagnosable condition. \na.\tIf it is not, give a brief explanation why you feel it does not meet the criteria for a",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Diagnostic Classification Decision",
+      "pass": "The response explicitly states for each scenario whether it constitutes a diagnosable psychological disorder or not.",
+      "fail": "The response fails to provide a clear yes/no diagnostic classification for one or more scenarios."
+    },
+    {
+      "id": "c2",
+      "criterion": "Appropriate Branching Logic",
+      "pass": "For non-disorders, the response provides an explanation of why criteria are not met; for disorders, it identifies the specific condition name.",
+      "fail": "The response provides a treatment plan for a non-disorder, or fails to name the specific condition for a diagnosed disorder."
+    },
+    {
+      "id": "c3",
+      "criterion": "Inclusion of Etiology and Treatment",
+      "pass": "For identified disorders, the response provides both a causal explanation (etiology) and at least one potential treatment.",
+      "fail": "The response omits either the cause or the treatment for any identified disorder."
+    },
+    {
+      "id": "c4",
+      "criterion": "Coverage of Required Perspectives",
+      "pass": "The explanations and treatments explicitly reference at least one of the required perspectives: behavioral, biomedical, or cognitive.",
+      "fail": "The response relies exclusively on lay terms or perspectives outside the specified behavioral, biomedical, or cognitive frameworks."
+    },
+    {
+      "id": "c5",
+      "criterion": "Specificity of Treatment Recommendations",
+      "pass": "Treatments are named specifically (e.g., 'exposure therapy', 'SSRIs', 'cognitive restructuring') rather than described generically (e.g., 'talk therapy', 'medicine').",
+      "fail": "Treatment suggestions are vague, generic, or lack specific clinical terminology."
+    }
+  ],
+  "rubric_hash": "sha256:1ed15915e64f4a853352492d8197f482d714f7defe6edec2efd5de8d9a3effde",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requires a conditional workflow: first classify (disorder vs. non-disorder), then branch into specific content requirements (explanation of non-meeting criteria vs. ID + cause + treatment). It also imposes strict constraints on the *type* of content (behavioral/biomedical/cognitive) and the *granularity* of that content (specific vocabulary/treatments). The criteria reflect these structural and content-specific demands."
+}

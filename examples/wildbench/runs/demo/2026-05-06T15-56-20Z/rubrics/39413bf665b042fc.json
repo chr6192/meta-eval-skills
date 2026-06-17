@@ -1,0 +1,37 @@
+{
+  "task_id": "39413bf665b042fc",
+  "input_hash": "sha256:f35b6e8f8e51ce7d28e898e5c37bf9fcdf71a0a20adacdc6b8a8562099acaa99",
+  "input_excerpt": "'How have ethnically diverse states in Central and Eastern Europe been consolidated during the post-communist period, and to what extent has this consolidation been consistent with respect for and pro",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Geographic and Case Study Constraint Compliance",
+      "pass": "The response explicitly discusses one or two specific countries located in Central and/or Eastern Europe.",
+      "fail": "The response fails to name any specific countries, names more than two countries, or selects countries outside the Central/Eastern European region."
+    },
+    {
+      "id": "c2",
+      "criterion": "Addressing State Consolidation Mechanisms",
+      "pass": "The response describes specific political, institutional, or social mechanisms through which the selected state(s) achieved consolidation during the post-communist period.",
+      "fail": "The response does not explain how state consolidation occurred, focusing solely on minority rights without linking them to the broader process of state-building or consolidation."
+    },
+    {
+      "id": "c3",
+      "criterion": "Evaluation of Minority Rights Protection",
+      "pass": "The response explicitly assesses the extent to which the consolidation process respected or protected national minorities in the selected case(s).",
+      "fail": "The response omits any evaluation of national minority rights or fails to connect the concept of minority protection to the state consolidation narrative."
+    },
+    {
+      "id": "c4",
+      "criterion": "Temporal Context Adherence",
+      "pass": "The analysis is situated within the post-communist period (post-1989/1990), referencing events, policies, or trends from this era.",
+      "fail": "The response focuses primarily on the communist era, pre-WWII history, or contemporary events without establishing their relevance to the post-communist transition and consolidation phase."
+    }
+  ],
+  "rubric_hash": "sha256:17835cf067e5bb9353f896058882d6350a19a51d5817093bca8ac8c15ad16ac6",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requires a specific geographic focus (Central/Eastern Europe), a temporal focus (post-communist), and a dual thematic analysis (state consolidation AND minority rights). The criteria ensure the respondent selects valid case studies (c1), explains the 'how' of consolidation (c2), evaluates the 'extent' of minority protection (c3), and stays within the correct historical timeframe (c4). These are binary checks based strictly on the prompt's explicit constraints."
+}

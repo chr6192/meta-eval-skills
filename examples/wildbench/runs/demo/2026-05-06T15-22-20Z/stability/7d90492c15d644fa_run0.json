@@ -1,0 +1,24 @@
+{
+  "task_id": "7d90492c15d644fa",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Specifies at least one concrete gear ratio (e.g., chainring teeth : sprocket teeth) that uses a prime or odd-numbered chainring AND a prime or odd-numbered rear sprocket.",
+      "pass": "The answer includes at least one explicit gear ratio expressed as two integers (e.g., '47:15' or '43:17') where both numbers are either prime or odd.",
+      "fail": "No gear ratio is explicitly stated, or every stated ratio has at least one component (chainring or sprocket) that is even and composite (i.e., not prime and not odd)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Justifies why the specified gear ratio(s) are optimal for professional fixed gear criterium racing — referencing at least one domain-specific performance requirement of that discipline.",
+      "pass": "The answer links the proposed gear ratio(s) to a criterium-specific demand (e.g., rapid acceleration out of corners, high cadence sustainability on short laps, traction on tight technical circuits, or avoidance of skidding under braking).",
+      "fail": "No justification is provided, or all justifications refer only to generic cycling concepts (e.g., 'efficiency' or 'speed') without anchoring to the constraints or objectives of *professional fixed gear criterium racing*."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between chainring and rear sprocket roles in the gear ratio calculation and correctly applies the constraint that both must be prime or odd-numbered.",
+      "pass": "The answer treats chainring and sprocket as distinct components and verifies or selects values for each independently against the 'prime or odd' condition (e.g., notes that 45 is odd but not prime, yet acceptable; or that 41 is prime and thus acceptable).",
+      "fail": "The answer conflates the two components (e.g., treats 'gear ratio' as a single number without decomposing it), or applies the 'prime or odd' constraint to only one component or to the ratio value itself (e.g., claims '47/15 ≈ 3.13 is odd')."
+    }
+  ],
+  "critique": "The input demands determination *and description* of optimal gear ratios under two tightly coupled constraints: (1) mechanical specificity (chainring + sprocket as discrete integer components), and (2) domain-specific optimization (professional fixed-gear criterium racing). The three criteria directly reflect these: c1 enforces concrete instantiation of the ratio with correct numerical constraints; c2 requires justification grounded in criterium racing’s unique physical and tactical demands; c3 ensures proper conceptual separation and correct application of the 'prime or odd' rule to each drivetrain component — all derivable solely from the input’s verbs ('Determine and describe'), nouns ('gear ratios', 'chainrings', 'rear sprockets'), modifiers ('optimal', 'professional fixed gear criterium racing'), and explicit numerical constraints ('prime or odd-numbered')."
+}

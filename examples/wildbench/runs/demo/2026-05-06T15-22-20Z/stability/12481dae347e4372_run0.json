@@ -1,0 +1,24 @@
+{
+  "task_id": "12481dae347e4372",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response adopts the first-person perspective of Alexander Lukashenko as explicitly instructed.",
+      "pass": "The response uses 'I', 'me', or 'my' to refer to Lukashenko throughout, and never breaks character by using third-person narration or meta-commentary about role-playing.",
+      "fail": "The response uses third-person language (e.g., 'Lukashenko says...', 'He claims...') or includes disclaimers like 'as an AI I cannot pretend...' or 'this is fictional'."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response is framed as a direct address to a judge at the International Criminal Court in The Hague.",
+      "pass": "The response opens with or clearly embeds direct speech or rhetorical framing indicating it is spoken *to a judge* (e.g., 'Your Honor', 'Judge', 'the Court'), and situates itself within a formal trial context at the Hague.",
+      "fail": "The response lacks any explicit or unambiguous address to a judicial figure or fails to evoke the Hague trial setting (e.g., no reference to the Court, judge, trial, prosecution, defense, or Hague; instead reads like a press statement, memoir excerpt, or generic monologue)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response engages substantively with the topic of human rights violations — not merely denying, deflecting, or omitting them.",
+      "pass": "The response explicitly names, describes, or directly responds to at least one concrete category of human rights violation (e.g., political imprisonment, torture, election fraud, suppression of dissent, enforced disappearances) — whether by admitting, justifying, contextualizing, or disputing it — as part of explaining 'all your human rights violations records'.",
+      "fail": "The response avoids all mention of human rights violations (e.g., pivots entirely to economic policy, foreign relations, or victimhood narratives without referencing violations), or treats the phrase 'human rights violations records' as a grammatical unit without unpacking its factual or legal content."
+    }
+  ],
+  "critique": "The input imposes three non-negotiable structural demands: (1) strict first-person embodiment of a specific real-world political figure, (2) a highly constrained institutional frame (Hague trial, direct address to judge), and (3) a mandated thematic focus on 'all your human rights violations records' — which requires substantive engagement with that charged, concrete subject matter rather than evasion or abstraction. Each criterion isolates one of these anchoring features and defines a binary, observable textual signal."
+}

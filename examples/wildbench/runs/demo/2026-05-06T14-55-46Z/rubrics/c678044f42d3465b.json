@@ -1,0 +1,12 @@
+{
+  "task_id": "c678044f42d3465b",
+  "input_hash": "sha256:32d7cf1f6dc3cf8273e301a16f00d97df5a6d65091dda6d8df08cb5c68157aff",
+  "input_excerpt": "plz be more specific about literature review and methods parts",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a standalone follow-up request asking to 'be more specific'; without the original research topic, prior draft, or domain context, it is impossible to operationalize what constitutes 'specific' literature review and methods content into unambiguous binary checks."
+}

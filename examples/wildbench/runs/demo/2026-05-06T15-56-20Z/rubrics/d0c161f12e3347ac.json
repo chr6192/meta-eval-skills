@@ -1,0 +1,43 @@
+{
+  "task_id": "d0c161f12e3347ac",
+  "input_hash": "sha256:ebf86795fb068376b72c4a416020385bf44aa5baa80e01dc3c0fe2410f3c15c0",
+  "input_excerpt": "1. \n(HC)\n\nThe question is based on the accompanying documents. You are advised to spend 15 minutes planning and 40 minutes writing your answer.\n\nIn your response, you should do the following.\n\nState a",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Presence of a clear, argumentative thesis addressing the prompt",
+      "pass": "The response contains a distinct statement (typically in the introduction) that makes a defensible claim and directly addresses all parts of the historical question.",
+      "fail": "The response lacks a thesis, offers only a restatement of the prompt, or provides a thesis that fails to address all parts of the question."
+    },
+    {
+      "id": "c2",
+      "criterion": "Utilization of evidence from the provided documents",
+      "pass": "The response explicitly cites and uses evidence from at least all but one of the provided documents to support the argument.",
+      "fail": "The response uses evidence from fewer than all but one of the provided documents (i.e., ignores two or more documents)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Analysis of document sourcing (HIPP)",
+      "pass": "For at least one document, the response explains how the author's point of view, purpose, audience, or historical context influences the document's meaning or reliability.",
+      "fail": "The response describes the content of the documents but does not analyze any document's sourcing elements (point of view, purpose, audience, or context)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Inclusion of outside historical evidence",
+      "pass": "The response includes at least one specific historical example, fact, or detail that is not found in any of the provided documents and uses it to support the argument.",
+      "fail": "The response relies exclusively on the provided documents and contains no specific historical evidence from outside knowledge."
+    },
+    {
+      "id": "c5",
+      "criterion": "Demonstration of historical complexity",
+      "pass": "The response demonstrates historical complexity by explaining multiple perspectives, causes, effects, or continuities/changes, rather than presenting a single-sided narrative.",
+      "fail": "The response presents a simplistic, one-sided argument that fails to acknowledge nuance, counter-arguments, or the multifaceted nature of the historical issue."
+    }
+  ],
+  "rubric_hash": "sha256:186a2b8c0893ecc737939f302803264f711b6530eaa8e491ea54a9513b4ddc8d",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a standard AP US History Document-Based Question (DBQ) prompt. The criteria are derived directly from the explicit scoring instructions visible in the truncated text: 1) Thesis requirement, 2) Document usage quantity (all or all but one), 3) Sourcing analysis (POV/Purpose/Audience/Context), 4) Outside evidence, and 5) Historical complexity. These are binary, operational checks based strictly on the prompt's constraints."
+}

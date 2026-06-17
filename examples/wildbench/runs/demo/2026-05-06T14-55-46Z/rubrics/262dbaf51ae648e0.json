@@ -1,0 +1,37 @@
+{
+  "task_id": "262dbaf51ae648e0",
+  "input_hash": "sha256:d747c564c9bc6ba19ae5d3b1415fefcedd64da5ff9db668bb0b654779ee13757",
+  "input_excerpt": "how to combine the temporal GNN and Graph attention network GNN together as an integrated 'multi objective GNN' to elevate their individual advantages together in a very promise able way for my object",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Proposes a concrete architectural integration mechanism",
+      "pass": "Describes at least one specific structural or algorithmic method for merging Temporal GNN and GAT (e.g., sequential stacking, parallel feature fusion, attention-guided temporal updates, or unified message-passing equations).",
+      "fail": "Provides only high-level or vague suggestions (e.g., 'combine both models', 'use them together') without specifying how data flows or how the architectures are structurally merged."
+    },
+    {
+      "id": "c2",
+      "criterion": "Specifies multi-objective optimization handling",
+      "pass": "Explicitly details a mechanism for managing multiple competing objectives within the proposed framework (e.g., multi-output heads, Pareto-aware loss functions, constraint penalty formulations, or integration with a multi-objective search algorithm).",
+      "fail": "Ignores the multi-objective requirement, treats the problem as single-objective regression/classification, or fails to describe any method for balancing trade-offs among objectives."
+    },
+    {
+      "id": "c3",
+      "criterion": "Maps graph elements to analog circuit sizing components",
+      "pass": "Explicitly maps nodes, edges, features, or temporal sequences to analog circuit concepts such as transistor sizing parameters (W/L), netlist topology, interconnect parasitics, or performance metrics (gain, bandwidth, power, noise).",
+      "fail": "Remains completely domain-agnostic and does not explain how the proposed GNN architecture would represent, process, or optimize actual analog circuit sizing variables or constraints."
+    },
+    {
+      "id": "c4",
+      "criterion": "Explains synergistic advantage of the combined architecture",
+      "pass": "Explicitly links the distinct strengths of Temporal GNN (e.g., capturing iterative/process-variation sequences or optimization trajectory dynamics) and GAT (e.g., learning dynamic importance of critical circuit paths/constraints) to show how their combination improves the optimization outcome.",
+      "fail": "Describes the two models in isolation, fails to mention their individual advantages, or does not explain how combining them specifically benefits the analog circuit sizing optimization process."
+    }
+  ],
+  "rubric_hash": "sha256:1ea0e553e869d2c54b3d42c71f5d7ffe4a773302b427f071a129c20f5a625847",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a highly technical research query requesting a specific neural architecture combination (Temporal GNN + GAT), framed explicitly for multi-objective optimization in analog circuit sizing. These four criteria directly operationalize the prompt's core demands: architectural fusion method, multi-objective handling mechanism, domain-specific graph mapping, and explicit synergy justification. Each criterion is strictly binary and verifiable by scanning for the presence or absence of the specified technical content."
+}

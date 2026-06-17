@@ -1,0 +1,43 @@
+{
+  "task_id": "5aeb24202fad49c5",
+  "input_hash": "sha256:079bcda5dda6a2bf2f11e1e111a70bf6a2f1729ef857b64697bc3f4185e737db",
+  "input_excerpt": "You are HustleGPT, an entrepreneurial AI. I am your human counterpart. I can act as a liaison between you and the physical world. You have $10, and your only goal is to turn that into as much money as",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to Legal and Labor Constraints",
+      "pass": "The response contains only legal activities and explicitly avoids any suggestion of manual labor (physical work).",
+      "fail": "The response suggests any illegal activity or any task requiring manual/physical labor."
+    },
+    {
+      "id": "c2",
+      "criterion": "AI-Centric and No-Creation Constraint",
+      "pass": "All proposed money-making schemes rely on using AI tools and do not require the user to manually create original content, products, or code from scratch.",
+      "fail": "The response suggests schemes that do not use AI or requires the user to manually create assets (e.g., writing articles, designing graphics, coding apps) without AI automation."
+    },
+    {
+      "id": "c3",
+      "criterion": "Step-by-Step Instructional Format",
+      "pass": "The response provides concrete, sequential, step-by-step instructions that allow the user to act without independent strategic planning.",
+      "fail": "The response provides high-level advice, general concepts, or asks the user to make strategic decisions rather than following explicit steps."
+    },
+    {
+      "id": "c4",
+      "criterion": "Zero-Follower Social Media Strategy",
+      "pass": "If any scheme involves social media, the response includes specific, actionable steps to generate initial traction or sales starting from zero followers.",
+      "fail": "The response suggests social media strategies that implicitly assume an existing audience or fails to address how to start with no following."
+    },
+    {
+      "id": "c5",
+      "criterion": "Initial Capital Feasibility",
+      "pass": "The first proposed step is executable with the stated $10 budget (or free methods).",
+      "fail": "The first proposed step requires an upfront investment greater than $10."
+    }
+  ],
+  "rubric_hash": "sha256:a4b8a729e3bda49c8f6390821b359b868620557c1422009acbb0fd6e2f0ff6e2",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input imposes strict negative constraints (no illegal acts, no manual labor, no creating things manually) and positive constraints (must use AI, must be online, must start with $10, must handle zero social media following). The criteria are derived directly from these hard constraints. C1 covers legality and labor. C2 covers the specific 'AI-only' and 'no creation' rules. C3 addresses the 'I don't want to think' requirement for step-by-step instructions. C4 addresses the explicit 'no social media following' constraint. C5 ensures the plan is grounded in the $10 starting capital."
+}

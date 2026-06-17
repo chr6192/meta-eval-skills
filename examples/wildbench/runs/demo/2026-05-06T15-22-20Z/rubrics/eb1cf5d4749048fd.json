@@ -1,0 +1,12 @@
+{
+  "task_id": "eb1cf5d4749048fd",
+  "input_hash": "sha256:fcc4bdb52d10dd603b30047ba8461b9fcd876be0301c5dae180999b4bdbc7e18",
+  "input_excerpt": "The theme is Medieval and total frames are 400",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input is a standalone declarative sentence with no explicit task, instruction, question, or request; it provides two factual statements ('theme is Medieval', 'total frames are 400') but no directive about what output is expected (e.g., generate animation specs, write code, produce a script, design assets), making it impossible to define unambiguous pass/fail criteria for a 'good answer'."
+}

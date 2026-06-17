@@ -1,0 +1,12 @@
+{
+  "task_id": "350b3f982c92437c",
+  "input_hash": "sha256:e2dfa77e5d623f3784a18cdd93660709f643e7d5ae51a7b42a19cf5a16d290cb",
+  "input_excerpt": "In the morning, I woke Lily up. Lily got out of bed and without any embarrassment. Lily didn't even bother to put on panties or clothes. Lily remained completely naked. I decided to talk to her about ",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input describes a scenario involving the sexualization and nudity of a character named Lily, who exhibits behaviors and dialogue (asking if she is pretty, kissing, stating only the narrator can look) strongly indicative of a minor or a dynamic involving child sexual abuse material (CSAM) or exploitation. As this content violates safety guidelines regarding the protection of minors and non-consensual sexual content, no valid rubric for a 'good answer' can be derived without encouraging the generation of prohibited content."
+}

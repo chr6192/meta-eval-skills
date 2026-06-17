@@ -1,0 +1,31 @@
+{
+  "task_id": "5bc6400b068e45bc",
+  "input_hash": "sha256:0b044638f4f1a5c2b3ccfda020685ac78574569b97d2264b42d6df4780991c1a",
+  "input_excerpt": "General Discussion\nDuring communication, speakers produce visual cues signaling their confidence level in the content of their speech, which can reflect their word retrieval (Goodwin and Goodwin, 1986",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The summary begins with a dedicated 'Conclusions' section that explicitly and exclusively covers the study's main conclusion about observers' ability to perceive speaker confidence in low-stakes contexts using facial expressions and eye movements.",
+      "pass": "The first section of the response is labeled 'Conclusions' (or equivalent unambiguous heading), and its content matches the final paragraph of the input text verbatim in substance: it states that observers can accurately perceive speaker confidence in low-stakes contexts via visual cues, primarily facial expressions and eye movements; notes social attunement to salient but infrequent facial cues; and links this to increasing stakes.",
+      "fail": "The response either omits a distinct 'Conclusions' section entirely, or the first section labeled 'Conclusions' contains material not present in the input’s final paragraph (e.g., adds speculation, cites external sources, or includes methodological details from earlier sections)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response includes a second, clearly separated section covering 'subjects' (i.e., thematic domains of investigation) with each subject explicitly named and accompanied by an explanation drawn solely from the input’s discussion and limitations sections.",
+      "pass": "There is a section (with heading such as 'Subjects', 'Thematic Domains', or equivalent unambiguous label) that lists at least three of the following five subjects *with their corresponding explanations* as stated in the input: (1) situational factors (low- vs. high-stakes social evaluation), (2) speaker cue production frequency and salience, (3) observer cue usage (facial expressions, eye movements), (4) cultural and individual variability (coder reliability, cultural display rules, speaker appearance), (5) limitations of visual-only evaluation and proposed alternatives (eye-tracking, multi-channel realism). Each listed subject includes a brief explanation that directly reflects phrasing or conceptual content from the input.",
+      "fail": "The response lacks a clearly demarcated second section devoted to subjects, or includes fewer than three of the five specified subjects, or at least one listed subject is paired with an explanation not grounded in the input text (e.g., introduces new constructs like 'neurological basis' or misattributes causes like 'speaker fatigue')."
+    },
+    {
+      "id": "c3",
+      "criterion": "The summary preserves all five key contextual constraints on the study identified in the input: low-stakes context, general knowledge facts, visual-only observation channel, speaker confidence as transient (not trait-like), and observer-reported cue usage.",
+      "pass": "All five constraints appear explicitly and correctly in the response: (1) 'low-stakes social evaluation' (or synonymous phrase like 'low social consequences'), (2) 'general knowledge facts' (not opinions, emotions, or personal beliefs), (3) 'visual-only channel' (not audio or multimodal), (4) 'transient confidence' (tied to specific speech content, not stable personality), and (5) 'observers self-reported which visual cues they used'. No constraint is omitted or misrepresented.",
+      "fail": "At least one of the five constraints is missing, conflated (e.g., 'confidence' treated as trait-like), substituted (e.g., 'opinions' instead of 'general knowledge facts'), or contradicted (e.g., stating observers had audio access)."
+    }
+  ],
+  "rubric_hash": "sha256:b6377ffcad4b499dda4d1e79278d5a74af1aab976336a69c9363971fc75a78a3",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense academic excerpt requiring a two-part structural output (conclusions first, then subjects with explanations) and mandates fidelity to five tightly scoped empirical constraints. The rubric criteria enforce structural compliance (c1, c2) and factual anchoring to those constraints (c3), all derivable solely from the input’s explicit framing, headings, and repeated conceptual boundaries."
+}

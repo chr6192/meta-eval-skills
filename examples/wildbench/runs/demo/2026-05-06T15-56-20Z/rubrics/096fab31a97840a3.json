@@ -1,0 +1,12 @@
+{
+  "task_id": "096fab31a97840a3",
+  "input_hash": "sha256:9a9394ce9a4d2f521959efbee4166c98c19cfaedff9de59d5bc901940e2a60a6",
+  "input_excerpt": "Expand on the information and provide me with numbers and write down the references. Write an in-depth text with analysis",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input lacks a specific subject or topic to expand upon, making it impossible to define criteria for factual accuracy, relevance of numbers, or appropriateness of references without seeing the answer or prior context."
+}

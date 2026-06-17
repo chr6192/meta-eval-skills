@@ -1,0 +1,30 @@
+{
+  "task_id": "79950be16f0b4e87",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Preserves all clinically distinct psychological constructs explicitly named in the input.",
+      "pass": "Every construct named in the input — e.g., 'challenges merging personality dimensions in dissonance', 'delinquency in early/middle adolescence', 'conformity to rules with high compulsivity in late adolescence', 'markedly decreased automatic and adaptive ego control', 'severe ego impairment with intense temporary anxiety', 'constant ego instability and confusion', 'brief anxiety attacks', 'high current anxiety status', 'anxiety caused by ambivalence', 'emotional instability', 'poor emotional control', 'inadequate passive response to emotionality', 'passivity', 'withdrawn behavior', 'schizoid tendencies', 'isolation of emotions', 'retreat from self-bubble', 'problems in affective and impulse control', 'no regulation of how/what to act', 'action out of spontaneity', 'indecisiveness', 'compulsive doubting', 'interpersonal problems', 'inadequate compensation for chronic conflict', 'conflicted perspective toward unfamiliar people', 'timid personality', 'neurotic tendencies', 'reactions to castration threats', 'feelings of degradation and insignificance', 'organic conditions or brain dysfunctioning', 'prone to brain damage', 'severe disturbance in perceptual-motor functioning', 'scattering of thoughts', 'decreased abstracting and synthesizing' — appears as a distinct, non-merged, non-omitted element in the output.",
+      "fail": "At least one of the above-listed constructs is omitted, fused with another (e.g., 'anxiety and impulsivity' treated as a single unit), or rephrased so that its clinical specificity is lost (e.g., 'feels stressed' instead of 'anxiety caused by ambivalence')."
+    },
+    {
+      "id": "c2",
+      "criterion": "Respects the developmental temporal structure explicitly laid out in the input.",
+      "pass": "The output distinguishes and labels the three specified developmental periods — 'early and middle adolescence', 'late adolescence', and implicitly 'current/adult presentation' (via 'current anxiety status', 'chronic conflict', etc.) — and correctly assigns each cited behavior or tendency to its stated period without transposition (e.g., does not assign 'delinquency' to late adolescence or 'conformity with high compulsivity' to early adolescence).",
+      "fail": "At least one behavioral or psychological tendency is assigned to a developmental period different from the one specified in the input, or the output collapses or omits the temporal distinctions entirely (e.g., treats all adolescent phenomena as undifferentiated 'teen years')."
+    },
+    {
+      "id": "c3",
+      "criterion": "Maintains explicit causal or correlational linkages stated in the input.",
+      "pass": "Every relationship signaled by input connectives — e.g., 'causing confusion within oneself', 'will also get solidified both by...', 'Having these two clashes against each other might be encountered as...', 'Correlating to this...', 'It would also be associated with...', 'As a result...', 'It would also indicate...', 'However...' — is preserved as an explicit linkage (e.g., via 'causes', 'is solidified by', 'correlates with', 'is associated with', 'results in', 'indicates', 'however') rather than omitted or reduced to mere co-occurrence.",
+      "fail": "At least one stated causal, correlative, or contrastive relationship (as marked by the input’s connective language) is missing, implied only by proximity, or replaced with neutral listing (e.g., presenting 'delinquency' and 'conformity' as parallel items without signaling their clash or succession)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Retains all domain-specific qualifiers and intensifiers attached to constructs in the input.",
+      "pass": "Every modifier essential to clinical meaning — e.g., 'markedly decreased', 'severe ego impairment', 'intense temporary anxiety', 'constant state of instability', 'high degree of current anxiety status', 'elevated anxiety level', 'possible delinquency', 'likely inadequate compensation', 'tendencies for organic conditions', 'prone to types of brain damage', 'severe disturbance' — appears verbatim or with functionally equivalent lexical precision (e.g., 'markedly decreased' may become 'significantly reduced' but not 'somewhat reduced'); no hedging qualifier ('possible', 'might', 'likely', 'tendencies for') is upgraded to certainty ('has', 'definitely shows') or downgraded to omission.",
+      "fail": "At least one clinically significant intensifier, hedge, or domain-specific qualifier is omitted, weakened (e.g., 'possible delinquency' → 'delinquency'), strengthened (e.g., 'tendencies for organic conditions' → 'diagnosed organic brain syndrome'), or replaced with non-equivalent phrasing that alters evidentiary modality or severity."
+    }
+  ],
+  "critique": "The input is a dense clinical synthesis demanding fidelity to four intrinsic dimensions: (1) exhaustive enumeration of named constructs (each carrying diagnostic weight), (2) strict adherence to stated developmental chronology, (3) preservation of explicit logical relationships (causal, correlative, contrastive) signaled by connective phrases, and (4) retention of all epistemic and severity modifiers that govern clinical interpretation. These are not stylistic preferences but structural constraints embedded in the text’s rhetorical and diagnostic architecture — any deviation compromises clinical accuracy and interpretability."
+}

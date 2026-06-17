@@ -1,0 +1,25 @@
+{
+  "task_id": "07fa1f3601724b3d",
+  "input_hash": "sha256:6666a3288cbe5f239ba192ece861072d1d64456b2d4eb2c7ecb752a2b2e432c4",
+  "input_excerpt": "no answer all of the questions given",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must not provide answers to any questions.",
+      "pass": "The response contains zero question-answering content — no assertions, explanations, or outputs that resolve or address the substance of any question.",
+      "fail": "The response contains at least one statement, value, inference, or claim that functions as an answer to a question (regardless of correctness or framing)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must not list, acknowledge, or process the presence of questions.",
+      "pass": "The response makes no reference—explicit or implicit—to questions, answering, or the act of responding to questions (e.g., no phrases like 'the questions are...', 'I cannot answer...', 'as asked...', or enumerations of Q1/Q2).",
+      "fail": "The response explicitly names, counts, paraphrases, declines to answer, or otherwise linguistically engages with the existence or content of questions."
+    }
+  ],
+  "rubric_hash": "sha256:92f80d856faf7494d0a1ed7230efafac846816b0d92fcd8abd4910e313091006",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a meta-instruction prohibiting answer generation; criteria are derived solely from its imperative constraint 'no answer all of the questions given' — requiring both omission of answers and avoidance of any linguistic engagement with the questions themselves."
+}

@@ -1,0 +1,12 @@
+{
+  "task_id": "f9d9960af07648dc",
+  "input_hash": "sha256:bbf999de78b39351b81a86abc4cb7be5b52386309fcf8bfb37ed8c99c7479296",
+  "input_excerpt": "Did you know thatExploration and practice of teaching mode of urban design course with collaborative innovation of school, government, industry and enterprise? (Qualified by geography, time, disciplin",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input is a malformed, unpunctuated, grammatically incoherent string with no clear question, instruction, or task — it lacks semantic grounding (e.g., no explicit request for explanation, definition, evaluation, or synthesis), contains ambiguous capitalization and spacing ('thatExploration'), and provides no actionable scope or constraints beyond vague parenthetical qualifiers ('Qualified by geography, time, discipline category') that are not tied to any concrete referent. No binary, operational criteria can be derived from this input alone."
+}

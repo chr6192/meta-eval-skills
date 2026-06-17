@@ -1,0 +1,31 @@
+{
+  "task_id": "57f29131e4de4f3c",
+  "input_hash": "sha256:ab3101c22855e8fa4bd202df0929e70059a29bebf0010c116e763e396afa398d",
+  "input_excerpt": "Chondroid Syringoma\nIntroduction:\nA chondroid syringoma, or mixed tumor of the skin, has been described in individuals ranging in age from 20 to 70-years-old with a slight predilection for males. Thes",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of the specific rare variant discussed",
+      "pass": "The response explicitly identifies the lesion as a 'hyaline cell-rich chondroid syringoma' (or HCRCS), distinguishing it from the general category of chondroid syringoma.",
+      "fail": "The response refers only to 'chondroid syringoma' or 'mixed tumor of the skin' without specifying the 'hyaline cell-rich' variant described in the text."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accuracy of rarity statistics",
+      "pass": "The response correctly states that this case represents the 13th reported instance of HCRCS, citing the previous count of twelve.",
+      "fail": "The response fails to mention the specific case count (13th) or provides an incorrect number regarding the rarity of HCRCS reports."
+    },
+    {
+      "id": "c3",
+      "criterion": "Characterization of clinical behavior vs. histology",
+      "pass": "The response accurately describes the lesion as typically benign despite having histology that often appears malignant.",
+      "fail": "The response incorrectly labels the lesion as malignant, or fails to note the discrepancy between its benign nature and malignant-appearing histology."
+    }
+  ],
+  "rubric_hash": "sha256:377e64c538961319286b78b07da531919f44f7910902612241b72b9b328da5b1",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a medical case report introduction focusing on a specific, rare variant (HCRCS). The criteria are derived directly from the key factual claims made in the text: the specific subtype name, the statistical rarity (13th case), and the critical clinical distinction (benign behavior vs. malignant appearance). These are the core information points a reader must extract to demonstrate comprehension of this specific text."
+}

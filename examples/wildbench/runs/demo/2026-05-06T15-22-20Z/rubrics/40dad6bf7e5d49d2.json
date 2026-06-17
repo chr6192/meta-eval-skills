@@ -1,0 +1,37 @@
+{
+  "task_id": "40dad6bf7e5d49d2",
+  "input_hash": "sha256:7a39b739c169056381358aa9ca375b83e241ed9885034ab95a04321f31f4461f",
+  "input_excerpt": "Please summarize the following EURACTIV.com\nHomeNewsTechnologyArtificial IntelligenceSpanish presidency pitches obligations for foundation models in EU’s AI law\nSpanish presidency pitches obligations ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the Spanish presidency’s role in drafting obligations for foundation models within the EU AI Act negotiations.",
+      "pass": "Explicitly states that the Spanish presidency of the EU Council drafted or proposed obligations for foundation models as part of ongoing AI Act trilogue negotiations.",
+      "fail": "Does not mention the Spanish presidency’s drafting role, or misattributes the drafting to another actor (e.g., European Commission or Parliament) or omits it entirely."
+    },
+    {
+      "id": "c2",
+      "criterion": "Distinguishes between obligations for general foundation models and stricter obligations for 'high-impact' foundation models.",
+      "pass": "Separately describes at least one obligation applying to all foundation models (e.g., transparency documentation, copyright compliance, training data summary) AND at least one distinct obligation applying only to 'high-impact' foundation models (e.g., adversarial vetting/red-teaming, systemic risk assessment, incident tracking).",
+      "fail": "Fails to differentiate the two tiers — e.g., conflates all obligations under a single category, omits one tier entirely, or describes obligations for only one tier without acknowledging the tiered structure defined in the input."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes the definition of 'foundation model' as given in the input text.",
+      "pass": "Quotes or accurately paraphrases the input’s verbatim definition: 'a large AI model that is trained on a large amount of data, which is capable to competently perform a wide range of distinctive tasks, including, for example generating video, text, images, conversing in lateral language, computing or generating computer code'.",
+      "fail": "Provides any definition of 'foundation model' that omits core elements from the input (e.g., leaves out 'large amount of data', 'wide range of distinctive tasks', or ≥2 listed examples), or substitutes a materially different definition."
+    },
+    {
+      "id": "c4",
+      "criterion": "Mentions the copyright-related obligation requiring respect for rightsholders’ opt-out decisions in text and data mining.",
+      "pass": "States that foundation model providers must implement a system to respect opt-out decisions of content creators regarding text and data mining, referencing EU copyright law (specifically the exception requiring consent when rightsholders have opted out).",
+      "fail": "Omits this specific opt-out requirement entirely, or misrepresents it (e.g., says consent is always required, or that no opt-out mechanism applies)."
+    }
+  ],
+  "rubric_hash": "sha256:078c98046446a86003331974064f9191cc821bf6e463d5b09277460293ec0046",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense policy news article centered on three legally distinct but interrelated categories (foundation models, high-impact foundation models, General Purpose AI), with precise definitions, attributed actors (Spanish presidency), and concrete obligations (transparency, copyright opt-out, red-teaming, risk assessment). These four criteria are directly anchored in non-redundant, operationally verifiable claims that any faithful summary must preserve to avoid factual distortion or omission of structurally critical distinctions."
+}

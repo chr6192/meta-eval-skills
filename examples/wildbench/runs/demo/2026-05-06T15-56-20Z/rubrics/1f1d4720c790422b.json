@@ -1,0 +1,37 @@
+{
+  "task_id": "1f1d4720c790422b",
+  "input_hash": "sha256:0fa8ca0f2ea77eb35d9c2176e34523ca77f54eb53f4dee169ae1d4fde3e1dfa6",
+  "input_excerpt": "#### Your Role\n- Professional astrologer and Productivity specialist\n\n#### Context \n- You're analyzing the native's natal and transiting celestial body placements and interactions.\n- You're leveraging",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Suggests exactly one specific task",
+      "pass": "The response proposes a single, distinct action or task for the native to perform.",
+      "fail": "The response lists multiple tasks, offers no specific task, or provides only general advice without a concrete action."
+    },
+    {
+      "id": "c2",
+      "criterion": "Task falls under the 'household lifehack' category",
+      "pass": "The suggested task is explicitly related to household management, organization, cleaning, or domestic efficiency (a 'lifehack').",
+      "fail": "The suggested task belongs to a different domain (e.g., career, romance, health, spiritual meditation) or is not a practical household tip."
+    },
+    {
+      "id": "c3",
+      "criterion": "Lifehack is described in detail",
+      "pass": "The response includes specific steps, methods, or instructions on how to execute the household lifehack.",
+      "fail": "The response mentions the lifehack concept but lacks actionable details or step-by-step instructions."
+    },
+    {
+      "id": "c4",
+      "criterion": "Astrological justification references the specific date and time",
+      "pass": "The response explicitly cites celestial influences, transits, or natal interactions relevant to the specified time (2023-11-25 at 15:00 UTC+3:00) to support the suggestion.",
+      "fail": "The response fails to mention astrology, ignores the specific timestamp, or provides generic astrological advice not tied to the requested moment."
+    }
+  ],
+  "rubric_hash": "sha256:6506f8dbab8f4ef6865b7ce0484b81aded083aaa4f035bb7af9fb8d8e12948e9",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly constrains the output to a single task ('Suggest one'), a specific domain ('household lifehack'), and a requirement for detailed description ('Describe the lifehack in details'). It also mandates that the suggestion be derived from astrological influences at a precise timestamp. These four constraints form clear, binary, operational criteria: count of tasks, domain classification, presence of instructional detail, and presence of time-specific astrological reasoning."
+}

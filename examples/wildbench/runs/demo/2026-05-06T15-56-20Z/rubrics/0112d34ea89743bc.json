@@ -1,0 +1,31 @@
+{
+  "task_id": "0112d34ea89743bc",
+  "input_hash": "sha256:6e78e06942d1acfe5f3861f4249fbb56ea28b904655a3cfc1ae5c01ffb9c2704",
+  "input_excerpt": "still kinda confused on when the server software which im guessing is the one providing the cli starts and how it interacts with the ssh connection",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Clarifies the lifecycle timing of the SSH server daemon relative to client connections.",
+      "pass": "The response explicitly states that the SSH server software (daemon) is already running and listening for connections before any specific client initiates an SSH session.",
+      "fail": "The response implies or states that the SSH server software starts only after or when a client attempts to connect."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explains the mechanism by which the server provides a CLI session over the SSH connection.",
+      "pass": "The response describes that the SSH server spawns a user shell process (e.g., bash, sh) upon successful authentication and tunnels its input/output through the encrypted SSH channel.",
+      "fail": "The response fails to mention the spawning of a shell process or incorrectly attributes the CLI generation to the SSH protocol itself without involving a separate shell program."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between the persistent server daemon and the per-connection child processes.",
+      "pass": "The response differentiates between the long-running background service (sshd) that accepts connections and the temporary processes created to handle individual user sessions.",
+      "fail": "The response conflates the single server daemon with the individual user sessions, implying they are the same process or failing to distinguish their roles."
+    }
+  ],
+  "rubric_hash": "sha256:ed8c9c207466cdc63b93ef8cf1af9a97d4652f6846a5bfa3be023f44e4c6f3f9",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifically asks about two things: 1) when the server software starts (timing/lifecycle), and 2) how it interacts with the SSH connection to provide a CLI (mechanism). Criterion 1 addresses the timing misconception. Criterion 2 addresses the interaction/mechanism. Criterion 3 ensures the structural distinction between the listener and the session handler is clear, which is central to understanding 'how it interacts'."
+}

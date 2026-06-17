@@ -1,0 +1,37 @@
+{
+  "task_id": "2fa17f7668244ba1",
+  "input_hash": "sha256:71894ea46095e23351ebbd76ffacba1bf19114e24677225d3cd668bb88c20ea9",
+  "input_excerpt": "\"1- Born in 1930s in Lakewood, Louisiana, Dr. Rudy Lombard was brought up in a segregated world. His father was an orderly at the hospital, while his mother was a stay-at-home mom. He saw firsthand th",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The essay responds exclusively to the Week 12 prompt about James Baldwin’s quote and civil rights oral histories.",
+      "pass": "The essay’s thesis, topic sentences, and concluding argument explicitly address how oral histories from Discussion Project #6 illustrate, challenge, or complicate Baldwin’s claim that history is carried within us and shapes identity and aspiration.",
+      "fail": "The essay addresses Week 10 (industrial capitalism) or Week 14 (DOCUMERICA) instead of Week 12, or makes no reference to Baldwin’s quote or the concept of history being internalized and operative in identity/agency."
+    },
+    {
+      "id": "c2",
+      "criterion": "The essay uses only sources from Discussion Project #6 — i.e., the provided oral history excerpts (Documents 1–5) and the list of primary source types in Document 6 — with no external or anachronistic sources.",
+      "pass": "Every cited source in the essay corresponds to one or more of Documents 1–6; no citation refers to a source outside this set (e.g., no mention of SNCC records, MLK speeches, or laws not listed in Document 6), and all paraphrases/quotations are traceable to text present in Documents 1–6.",
+      "fail": "The essay cites any source not found in Documents 1–6 — including named individuals or events without textual basis in the input (e.g., 'as stated in Lombard’s 1963 arrest record'), or references to documents implied but not provided (e.g., 'the World War Store protest flyer' or 'Cigarroa’s unpublished memoir')."
+    },
+    {
+      "id": "c3",
+      "criterion": "The essay cites sources using the required short format: 'Document Info, Date' — matching the exact phrasing and date as given in the input.",
+      "pass": "Every in-text citation (parenthetical or footnote) reproduces verbatim a 'Document Info, Date' string appearing in the input — e.g., 'Abelardo I. Perez Collection: Political & Civic Engagement., August 17, 2015' or 'New-York Packet, October 30, 1787' — and no citation invents or alters names, titles, or dates.",
+      "fail": "At least one citation deviates from the input’s exact 'Document Info, Date' string — e.g., abbreviates 'August 17, 2015' as 'Aug 2015', omits 'Collection' from a title, adds 'Interview transcript' not in the input, or misattributes a date (e.g., assigns May 5, 2017 to Perez instead of Cigarroa)."
+    },
+    {
+      "id": "c4",
+      "criterion": "The essay’s thesis appears in the first or last sentence of the first paragraph and directly engages Baldwin’s quote.",
+      "pass": "The first paragraph contains one clear, standalone sentence stating a position on how the oral histories *illustrate*, *challenge*, or *complicate* Baldwin’s claim — and that sentence appears either as the first or last sentence of that paragraph.",
+      "fail": "The first paragraph contains no sentence that both (a) appears as its first or last sentence and (b) explicitly takes a stance on Baldwin’s claim (e.g., thesis is buried mid-paragraph, is implicit, or substitutes a generic claim about 'activism' without naming Baldwin or his formulation)."
+    }
+  ],
+  "rubric_hash": "sha256:f6087609f1529532f9761f02e9d27b543e59e0608c0efdc595ee14cbac538843",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input specifies a constrained writing task: a 750-word essay responding *only* to the Week 12 prompt using *only* Discussion Project #6 sources (Documents 1–6), with strict citation formatting and structural requirements (thesis placement, topic sentences). Four unambiguous, binary criteria follow directly: prompt alignment, source exclusivity, citation fidelity, and thesis positioning — all operationalizable from the input alone without seeing any candidate response."
+}

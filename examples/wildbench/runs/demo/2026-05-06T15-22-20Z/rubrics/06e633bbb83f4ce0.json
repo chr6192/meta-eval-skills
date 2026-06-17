@@ -1,0 +1,37 @@
+{
+  "task_id": "06e633bbb83f4ce0",
+  "input_hash": "sha256:2206295ba2a51d456da2465623972259c22dfcdbe94b03984054909d4d81ec73",
+  "input_excerpt": "Choose one interesting problem(Let's take integration as the problem.). \n* Describe why you find it interesting. \n* either solve it or find a solution online \n* work through it using your own understa",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Explicitly identifies integration as the chosen problem.",
+      "pass": "The response contains a clear, unambiguous statement selecting 'integration' (or equivalent mathematical term like 'definite integral', 'antiderivative computation', etc.) as the problem — e.g., 'I choose integration' or 'The problem is integration'.",
+      "fail": "The response does not name integration (or a direct synonym referring to the mathematical operation of integration) as the chosen problem anywhere in the text."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provides a specific, non-generic reason why integration is interesting.",
+      "pass": "The response states at least one concrete, content-specific reason (e.g., relating to accumulation, area under curves, fundamental theorem, paradoxes like Gabriel’s Horn, numerical challenges, or historical development) — not vague phrases like 'it’s important' or 'I like math'.",
+      "fail": "All stated reasons for finding integration interesting are generic, subjective, or tautological (e.g., 'it’s cool', 'it’s useful', 'I find it fascinating') without any domain-specific justification tied to integration’s properties, behavior, or context."
+    },
+    {
+      "id": "c3",
+      "criterion": "Either solves an integration problem step-by-step or cites/identifies a specific external solution (e.g., from a known source, URL, textbook, or named method).",
+      "pass": "The response includes either (a) a worked-out integration example with intermediate steps (e.g., ∫x²e^x dx solved via parts), or (b) explicitly references a particular solution (e.g., 'According to Stewart Calculus 8th ed. p. 412...', 'Wolfram Alpha returns...', or 'The standard solution for ∫1/(1+x²) dx is arctan(x) + C').",
+      "fail": "The response contains no actual integration computation, no named external solution, and no identifiable reference to a concrete instance or source — e.g., only says 'I could solve it' or 'solutions exist online' without specification."
+    },
+    {
+      "id": "c4",
+      "criterion": "Contains an explicit critique or improvement of the presented solution using the responder's own reasoning.",
+      "pass": "The response includes at least one sentence that evaluates, questions, modifies, or enhances the solution — e.g., 'This approach fails for improper integrals because...', 'I improved it by using substitution first to avoid partial fractions', or 'The online solution assumes continuity, but here we need to handle a discontinuity at x=0.'",
+      "fail": "The response presents a solution (own or external) without any evaluative language, modification, justification of choice, or reasoning about its limitations, assumptions, or alternatives."
+    }
+  ],
+  "rubric_hash": "sha256:d2111116b59077a24b27c9b45d3b0b742787150d4b9924ac92bb7556b3c52ae9",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates four structural elements: (1) selection of integration as the problem, (2) a justification of interest grounded in substance, (3) either original solving or identification of a concrete external solution, and (4) personal critical engagement with that solution — all criteria are necessary, non-redundant, and directly verifiable from the response text."
+}

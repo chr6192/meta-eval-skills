@@ -1,0 +1,37 @@
+{
+  "task_id": "520c3e71d1634521",
+  "input_hash": "sha256:1a375e4648b88fbfa59434566c741617783cd7a99833d5afbb8901858f65dc44",
+  "input_excerpt": "Frequently it happens that a clinical trial ends prematurely when early evidence of benefits is found. The following study is an example of early ending because a highly significant improvement in the",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The document addresses the stated rationale for early trial termination — namely, 'highly significant improvement in the primary end point' — by explicitly identifying the primary end point from the JUPITER study.",
+      "pass": "The document names the primary end point (e.g., 'first major cardiovascular event', 'myocardial infarction, stroke, arterial revascularization, hospitalization for unstable angina, or death from cardiovascular causes') as reported in the cited NEJM paper.",
+      "fail": "The document does not name the primary end point from the JUPITER study, or misidentifies it with a generic or incorrect phrase (e.g., 'mortality', 'LDL reduction', or 'CRP change')."
+    },
+    {
+      "id": "c2",
+      "criterion": "The document includes a dedicated analysis of the stopping rule justification, specifically evaluating whether the early termination was based on the pre-specified interim analysis plan and statistical significance threshold.",
+      "pass": "The document states whether the trial’s Data and Safety Monitoring Board (DSMB) stopped the trial per a pre-specified stopping rule (e.g., O’Brien-Fleming boundary) and cites the reported p-value (<0.001 for primary end point) or equivalent evidence of overwhelming efficacy.",
+      "fail": "The document omits any discussion of the stopping rule’s statistical basis (e.g., no mention of DSMB, interim analysis, or p-value threshold), or falsely claims stopping was ad hoc or non-statistical."
+    },
+    {
+      "id": "c3",
+      "criterion": "The document analyzes the adequacy of placebo as the comparator in the context of the study population’s risk profile and standard-of-care expectations.",
+      "pass": "The document evaluates whether placebo was ethically and scientifically appropriate for this primary prevention population with elevated hs-CRP but normal LDL-C, referencing guidelines or clinical norms (e.g., absence of statin indication per contemporary guidelines).",
+      "fail": "The document makes no evaluative statement about placebo adequacy — neither affirming nor questioning its appropriateness — or treats it as self-evidently adequate without engaging the ethical/scientific tension implied by the input."
+    },
+    {
+      "id": "c4",
+      "criterion": "The document distinguishes interpretation of the primary end point results from interpretation of the LDL-C results, addressing both separately as instructed.",
+      "pass": "The document contains two clearly separable subsections or statements: one interpreting the effect on the primary cardiovascular end point, and another interpreting the effect on LDL-C — including whether LDL-C lowering mediated or explained the primary outcome benefit.",
+      "fail": "The document conflates or omits either interpretation — e.g., discusses only primary end point results, only LDL-C results, or discusses them jointly without clear separation or distinct causal/associative framing."
+    }
+  ],
+  "rubric_hash": "sha256:e618025a13e11969ad18ff56b03cb333cc21d392b512d18dfcca792650417533",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly structures the required analysis around six thematic headings, mandates attention to early stopping justification and consequences, specifies comparator adequacy as a focal issue, and demands separate interpretation of primary end point vs. LDL-C results — all of which are concrete, verifiable structural and content requirements derivable solely from the prompt."
+}

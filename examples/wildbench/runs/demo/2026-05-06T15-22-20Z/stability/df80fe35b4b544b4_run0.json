@@ -1,0 +1,24 @@
+{
+  "task_id": "df80fe35b4b544b4",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the conceptual boundary between routing tables and LAN formation",
+      "pass": "Explicitly states that routing tables do not *create* or *constitute* a LAN, but rather guide packet forwarding *within or between* networks that already exist.",
+      "fail": "Fails to distinguish the role of routing tables (forwarding decisions) from the physical/logical conditions required to form a LAN (e.g., shared medium, same subnet, layer-2 connectivity)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Clarifies the relationship between routing tables and network topologies",
+      "pass": "Explains that topologies describe physical or logical arrangement of devices, whereas routing tables are dynamic or static data structures used by routers—not defining topology, but reacting to it.",
+      "fail": "Conflates topology definition with routing table function, e.g., implies routing tables 'tell computers how to make up' a topology or LAN."
+    },
+    {
+      "id": "c3",
+      "criterion": "Addresses the layer mismatch between routing (Layer 3) and LAN assembly (Layer 2)",
+      "pass": "References OSI or TCP/IP layering to explain that LANs are fundamentally Layer 2 constructs (e.g., Ethernet segments, MAC addressing, broadcast domain), while routing tables operate at Layer 3 for inter-network forwarding.",
+      "fail": "Does not acknowledge or contradicts the layer distinction; treats routing tables as relevant to establishing Layer 2 connectivity or broadcast domains."
+    }
+  ],
+  "critique": "The input reveals a specific conceptual conflation: misattributing agency to routing tables in *forming* a LAN and linking them directly to topology definition. This demands criteria that isolate three intrinsic boundaries: (1) routing tables vs. LAN existence conditions, (2) routing tables vs. topology description, and (3) Layer 3 functionality vs. Layer 2 scope of LANs. All criteria follow solely from the user’s stated misconception and require no answer knowledge to formulate."
+}

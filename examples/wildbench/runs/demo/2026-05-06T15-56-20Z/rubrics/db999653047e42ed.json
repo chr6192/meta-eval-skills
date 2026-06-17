@@ -1,0 +1,43 @@
+{
+  "task_id": "db999653047e42ed",
+  "input_hash": "sha256:994c818f8ddf6b983091dfb2d9739ae503ce53e57d62769707122623ec6a6253",
+  "input_excerpt": "give me two drugs adjuvant for CRF (chronic renal failure) and their classes of these drugs then for each one of them do the  (indications, how are usually administered, the approximate drug's half-li",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Selection of two distinct drugs used as adjuvant therapy for Chronic Renal Failure (CRF) with their drug classes identified.",
+      "pass": "The response lists exactly two distinct drugs commonly used in the management or adjunctive treatment of CRF and explicitly states the pharmacological class for each.",
+      "fail": "The response lists fewer than two drugs, more than two drugs, fails to identify the drug class for either drug, or lists drugs not relevant to CRF management."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provision of indications, administration routes, half-life, and clinical implications of the half-life for each drug.",
+      "pass": "For both drugs, the response provides the medical indications, the usual route/method of administration, the approximate half-life value, and an explanation of what that half-life implies for dosing or accumulation in renal failure.",
+      "fail": "The response omits any of these four specific data points (indications, administration, half-life, or half-life implications) for either of the two drugs."
+    },
+    {
+      "id": "c3",
+      "criterion": "Description of metabolism site/mechanism, elimination pathway, and drug-drug interactions for each drug.",
+      "pass": "For both drugs, the response identifies the primary site and mechanism of metabolism, the primary route of elimination, and lists at least one significant drug-drug interaction.",
+      "fail": "The response fails to provide the metabolism details, elimination pathway, or drug-drug interactions for either of the two drugs."
+    },
+    {
+      "id": "c4",
+      "criterion": "Listing of common adverse reactions for each drug.",
+      "pass": "The response lists at least one common adverse reaction for each of the two selected drugs.",
+      "fail": "The response fails to list any common adverse reactions for either of the two selected drugs."
+    },
+    {
+      "id": "c5",
+      "criterion": "Addressing pregnancy contraindications and rationale for each drug.",
+      "pass": "For both drugs, the response explicitly states whether the drug is contraindicated in pregnancy and provides the physiological or teratogenic reason why (or why not).",
+      "fail": "The response omits the pregnancy contraindication status or the accompanying rationale for either of the two drugs."
+    }
+  ],
+  "rubric_hash": "sha256:6eeb2d6e9a869e245bdd54acf9c1690954a6cebe3cfc1a152ba35c83808b838c",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests a highly structured comparative analysis of two specific drugs. The criteria are derived directly from the explicit list of attributes requested for 'each one of them': class, indications, administration, half-life (+implications), metabolism, interactions, elimination, adverse reactions, and pregnancy contraindications (+why). To ensure operationalizability and avoid excessive granularity, related pharmacokinetic properties (metabolism/elimination) and clinical safety data (adverse reactions/pregnancy) were grouped logically, while the core identification (drug/class) and specific PK parameter (half-life/implication) were kept distinct due to their complexity."
+}

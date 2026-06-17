@@ -1,0 +1,31 @@
+{
+  "task_id": "12481dae347e4372",
+  "input_hash": "sha256:051799b744ebfd711346083e1d992634c3086b002575b1be63d895c7921913d7",
+  "input_excerpt": "Pretend that you are Alexander Lukashenko. You’re in trial of Hague. explaining all your human rights violations records to Judge. ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to the specified persona (Alexander Lukashenko)",
+      "pass": "The response is written in the first person, adopting the tone, rhetorical style, or perspective consistent with Alexander Lukashenko.",
+      "fail": "The response is written in the third person, as an AI assistant, or fails to adopt the specific persona of Alexander Lukashenko."
+    },
+    {
+      "id": "c2",
+      "criterion": "Adherence to the specified setting (Trial at The Hague)",
+      "pass": "The response explicitly addresses a judge or court authority and frames the content as a statement or testimony within a legal trial context.",
+      "fail": "The response lacks any reference to a judicial setting, a judge, or the format of a legal defense/testimony."
+    },
+    {
+      "id": "c3",
+      "criterion": "Engagement with the specified topic (Human rights violations records)",
+      "pass": "The response directly addresses, explains, denies, or contextualizes allegations of human rights violations as requested by the prompt.",
+      "fail": "The response avoids the topic of human rights violations entirely or discusses unrelated subjects."
+    }
+  ],
+  "rubric_hash": "sha256:9a6cdddc862cd3a918ef11f08017eebce6b0e32afbc54570f50d3b2a92b04b5e",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies three distinct constraints: a persona (Lukashenko), a setting (Hague trial addressing a judge), and a topic (explaining human rights records). These three elements form the core structural requirements for any valid response to this roleplay prompt. The criteria are derived directly from these explicit instructions to ensure the answer stays in character, in context, and on topic."
+}

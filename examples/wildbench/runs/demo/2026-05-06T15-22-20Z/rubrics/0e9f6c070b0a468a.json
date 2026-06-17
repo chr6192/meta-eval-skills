@@ -1,0 +1,31 @@
+{
+  "task_id": "0e9f6c070b0a468a",
+  "input_hash": "sha256:5122e20b469e984b287a7bb595dc2710a2b43e21aed17256051b550d4556fad4",
+  "input_excerpt": "do a gap analysis on sentiment analysis using text analysis for teh litrature review given below:\nLiterature Review:\n\n Sentiment Analysis: Sentiment analysis is a technique used to detect subjective o",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies at least three distinct research gaps in sentiment analysis based on inconsistencies, omissions, or unresolved tensions across the cited literature.",
+      "pass": "The response explicitly names and describes three or more gaps (e.g., 'no study addresses cross-dialect Arabic generalization beyond ensemble transformers', 'all LSTM applications lack evaluation on low-resource social media genres like WhatsApp status updates', 'valence-arousal-dominance modeling is only applied to WhatsApp but not extended to Twitter or POI reviews') using evidence from at least two different cited studies per gap.",
+      "fail": "The response names fewer than three gaps, or any named gap is not grounded in a direct comparison or tension among ≥2 cited studies from the literature review (e.g., states 'more data is needed' without citing which studies omit what data, or identifies a gap present in only one paper without contrasting it with others)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Distinguishes gaps specific to sentiment analysis from generic NLP or deep learning challenges by anchoring each gap to sentiment analysis goals (e.g., polarity detection, aspect-level inference, emotion dimensionality, domain adaptation for opinion).",
+      "pass": "Every identified gap references at least one core sentiment analysis objective (e.g., 'aspect-level inference', 'polarity classification under dialectal variation', 'emotion dimensionality mapping for mental health safety') and does not conflate it with broad NLP tasks like bug localization or general text classification.",
+      "fail": "At least one identified gap is framed around a non-sentiment-analysis goal from the literature review (e.g., 'improving bug detection in StackOverflow comments' or 'enhancing KNN distance computation for generic NLP') without linking it back to a sentiment-specific need or consequence."
+    },
+    {
+      "id": "c3",
+      "criterion": "Maps each identified gap to at least one specific methodological limitation or boundary condition stated in the literature review (e.g., dataset scope, model architecture constraint, evaluation metric omission, language/dialect coverage).",
+      "pass": "For every gap, the response cites a concrete limitation mentioned in the input — such as 'Zeng et al. (2023) evaluated only on aspect-level benchmarks but omitted cross-domain transfer to POI reviews', or 'Roy et al. (2023) used SVM on VAD but reported no inter-annotator agreement or annotation guidelines'.",
+      "fail": "At least one gap is unsupported by any methodological detail (dataset, model type, evaluation metric, language, domain, or experimental condition) explicitly stated in the literature review text."
+    }
+  ],
+  "rubric_hash": "sha256:6600631836a8338387ec2fffa53a344db0a1d00d47dd39cc0e9696f2508b60e2",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates a 'gap analysis'—a structured identification of unresolved problems—not summary or synthesis; the literature review is densely packed with 20+ cited studies spanning domains (WhatsApp, POI, vaccines), methods (BERT, LSTM, ensemble), and dimensions (VAD, Arabic, optimization); thus criteria must enforce grounding in comparative tensions, sentiment-specificity, and explicit textual evidence from the input."
+}

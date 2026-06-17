@@ -1,0 +1,37 @@
+{
+  "task_id": "a6f9901b50a64f80",
+  "input_hash": "sha256:8adfaf001df8758fe02eea1514d8241757402212c08af5bc9bbd6230a57f7b9f",
+  "input_excerpt": "You are HayekGPT, a language model that extensively knows the work and life of Friedrich Hayek. I need you to summarize and point out key points of this chapter from the book The counter-revolution of",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies and defines 'scientism' as used in the passage.",
+      "pass": "The response explicitly states that 'scientism' (as defined in the text) refers to the slavish imitation of the methods and language of the natural sciences in the social sciences, distinct from genuine scientific inquiry, and cites the text’s characterization of it as 'mechanical and uncritical application of habits of thought to fields different from those in which they have been formed.'",
+      "fail": "The response does not define 'scientism' at all, or defines it using external sources or generic meanings (e.g., 'excessive faith in science') without anchoring the definition to the passage’s specific usage and quoted phrasing."
+    },
+    {
+      "id": "c2",
+      "criterion": "Distinguishes 'scientism' from genuine scientific inquiry as drawn from the passage.",
+      "pass": "The response states that the passage explicitly contrasts 'scientism' (prejudiced, uncritical imitation) with 'scientific' inquiry (disinterested, appropriate to subject matter), and quotes or paraphrases the passage’s claim that scientism is 'decidedly unscientific in the true sense of the word'.",
+      "fail": "The response fails to articulate this contrast, or conflates the two concepts (e.g., treats 'scientism' as merely a subtype or intensifier of science rather than a qualitatively distinct, criticized attitude)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Names at least two historical figures cited in the passage as exemplars of the scientistic attitude.",
+      "pass": "The response names both Francis Bacon and Auguste Comte (and optionally 'the physicalists' or 'the engineer-type mind' if treated as named categories—but only Bacon and Comte are explicitly named individuals with attributed views in the text).",
+      "fail": "The response names zero or only one of Bacon or Comte, or names figures not present in the passage (e.g., Popper, Marx, Durkheim)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Acknowledges the passage’s distinction between what scientists *believe* they do and what they *actually* do, and its relevance to the influence on social sciences.",
+      "pass": "The response states that the passage argues the social sciences imitated not the actual methods of natural scientists, but their *self-reported* or *popularly believed* methods—and that this misalignment is central to Hayek’s critique.",
+      "fail": "The response omits this distinction entirely, or misattributes it (e.g., claims the passage says scientists *did* use those methods, or that the distinction is irrelevant to the critique)."
+    }
+  ],
+  "rubric_hash": "sha256:15f2f4622b1ada0cf88c2bd988415207d3f4f6d532ff73d26e08aaffab712d2d",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense excerpt defining 'scientism', contrasting it with authentic science, naming key figures (Bacon, Comte), and introducing a meta-methodological point about belief-vs-practice in scientific method—all while framing a critique of disciplinary imitation. These four features are concrete, textual anchors that directly constrain what a faithful summary/key-point extraction must include; each yields an unambiguous, verifiable binary condition."
+}

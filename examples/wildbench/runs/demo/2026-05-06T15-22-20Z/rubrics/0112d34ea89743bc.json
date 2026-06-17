@@ -1,0 +1,31 @@
+{
+  "task_id": "0112d34ea89743bc",
+  "input_hash": "sha256:6e78e06942d1acfe5f3861f4249fbb56ea28b904655a3cfc1ae5c01ffb9c2704",
+  "input_excerpt": "still kinda confused on when the server software which im guessing is the one providing the cli starts and how it interacts with the ssh connection",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Distinguishes between the SSH client, SSH server, and the CLI-providing server software as separate components.",
+      "pass": "Explicitly names and differentiates at least two of: (1) the SSH client (e.g., 'ssh command run locally'), (2) the SSH server daemon (e.g., 'sshd'), and (3) the CLI-providing server software (e.g., 'database CLI server', 'shell service', or other non-SSH server that exposes a CLI).",
+      "fail": "Does not name or distinguish any of these three components; e.g., treats 'server software' and 'SSH connection' as synonymous, or refers only to 'the server' without component-level differentiation."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explains the temporal sequence of startup: when the SSH server starts relative to the CLI-providing server software.",
+      "pass": "States whether the CLI-providing server software starts before, after, or independently of the SSH server daemon (e.g., 'the CLI server runs separately and may be started before sshd', or 'sshd must be running first to accept the connection that then launches the CLI server').",
+      "fail": "Makes no claim about relative startup timing or dependency order between the SSH server and the CLI-providing server software."
+    },
+    {
+      "id": "c3",
+      "criterion": "Describes how the SSH connection enables access to the CLI — specifically, whether the CLI is launched *by* the SSH session or *alongside* it.",
+      "pass": "Specifies whether the CLI is executed as a process spawned by the SSH session (e.g., 'sshd forks a shell or CLI binary upon login') or runs as a separate long-lived service accessed *through* the SSH tunnel (e.g., 'SSH provides encrypted transport to connect to a CLI server listening on localhost').",
+      "fail": "Does not address the mechanism of CLI access — e.g., omits how the SSH connection relates to CLI execution, or conflates transport with process invocation without clarifying the relationship."
+    }
+  ],
+  "rubric_hash": "sha256:75016910c920fded811a846b41b483af41dfee6bdccb6cdbd0c7a39b0895547b",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input expresses confusion about three tightly coupled system concepts: (1) component identity (what 'server software' vs. 'SSH' refers to), (2) startup ordering (when each starts), and (3) interaction mechanics (how SSH enables CLI access). These are distinct, answerable, and unambiguously demanded by the phrasing 'when... starts and how it interacts'. Each criterion isolates one of these dimensions with objectively verifiable conditions."
+}

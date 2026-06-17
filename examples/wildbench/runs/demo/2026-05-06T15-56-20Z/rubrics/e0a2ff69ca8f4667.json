@@ -1,0 +1,37 @@
+{
+  "task_id": "e0a2ff69ca8f4667",
+  "input_hash": "sha256:497298d7d8938af0824ab0b797cf07975dffa0f52c05551686ce4c248812c4d9",
+  "input_excerpt": "get me the flowchart for below code\nfrom pymavlink import mavutil\nimport math\nimport time\n\n# telemetrry connection\nthe_connection = mavutil.mavlink_connection('/dev/ttyUSB0', baud=57600)\nthe_connectio",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Output is presented as a flowchart or structured flow representation",
+      "pass": "The response contains a visual flowchart (image/diagram), Mermaid/PlantUML code, or a clearly structured step-by-step logical flow using standard flowchart symbols or indentation.",
+      "fail": "The response is purely narrative text, raw code comments, or lacks any structural representation of control flow."
+    },
+    {
+      "id": "c2",
+      "criterion": "Flowchart includes the initialization and connection sequence",
+      "pass": "The flow explicitly depicts the steps: establishing MAVLink connection (`mavlink_connection`), waiting for heartbeat (`wait_heartbeat`), and receiving the initial position message (`recv_match`).",
+      "fail": "The flow omits the connection setup, heartbeat wait, or initial telemetry retrieval steps."
+    },
+    {
+      "id": "c3",
+      "criterion": "Flowchart represents the waypoint iteration logic",
+      "pass": "The flow includes a loop or sequential processing structure that iterates through the defined `waypoints` list.",
+      "fail": "The flow treats the waypoints as a single static block without indicating iteration or sequential traversal."
+    },
+    {
+      "id": "c4",
+      "criterion": "Flowchart incorporates PID control logic within the movement step",
+      "pass": "The flow includes decision or process blocks referencing the calculation or application of PID values (`kp`, `ki`, `kd`) or error correction during drone movement.",
+      "fail": "The flow depicts movement as a simple atomic action without referencing the control logic (PID) defined in the code variables."
+    }
+  ],
+  "rubric_hash": "sha256:45029728dff917b3374453afe48f0e933586210526863d945709b5cfa544e6d8",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests a flowchart for a specific Python script controlling a drone. The criteria are derived from the essential logical components of the provided code snippet: 1) The format must be a flowchart (not just code explanation). 2) The setup phase (connection/heartbeat) is distinct and critical. 3) The core logic involves iterating over a list of waypoints. 4) The presence of PID constants implies a control loop logic that should be represented in the flow, distinguishing it from simple point-to-point navigation."
+}

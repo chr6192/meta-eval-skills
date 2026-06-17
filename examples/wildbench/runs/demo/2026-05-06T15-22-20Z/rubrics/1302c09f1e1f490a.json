@@ -1,0 +1,31 @@
+{
+  "task_id": "1302c09f1e1f490a",
+  "input_hash": "sha256:cceeddd18f8cacd863d1b0814e55f83bdbd0be71853ec8a8e6b850210f70c7a8",
+  "input_excerpt": "pleaae give me step by step instruction for installing and running airsim simulator in win11 for the below code\nfrom pymavlink import mavutil\nimport math\nimport time\n\n\nclass Drone:\n\n    def __init__(s",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Specifies AirSim installation steps compatible with Windows 11.",
+      "pass": "Lists at least one Windows 11–specific requirement (e.g., WSL2, Visual Studio 2022, GPU driver version, or Windows Subsystem for Linux setup) or explicitly states compatibility with Win11 in the installation instructions.",
+      "fail": "Contains only generic 'Windows' instructions with no mention of Windows 11, no acknowledgment of Win11-specific prerequisites (e.g., missing WSL2 note despite requiring Linux-style build tools), and no verification that listed steps are validated on Win11."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explains how to configure AirSim to interface with MAVLink (e.g., via PX4 SITL or ArduPilot firmware).",
+      "pass": "Explicitly names a supported flight stack (e.g., PX4, ArduCopter) and describes how to launch AirSim in a mode that exposes a MAVLink endpoint (e.g., 'use --vehicle=ArduCopter', 'set up AirSim with PX4 SITL bridge', or 'configure settings.json to enable mavlink_connection') usable by the provided pymavlink code.",
+      "fail": "Does not name any flight stack or does not describe how AirSim connects to MAVLink; omits configuration of AirSim’s vehicle type, communication protocol, or port binding required for the `mavutil.mavlink_connection('/dev/ttyUSB0', ...)`-style connection in the input code (or equivalent TCP/UDP replacement for simulation)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Addresses the mismatch between the code’s serial connection path (`/dev/ttyUSB0`) and Windows 11 environment.",
+      "pass": "Explicitly identifies `/dev/ttyUSB0` as invalid on Windows and provides the correct simulated connection string (e.g., `'tcp:127.0.0.1:5760'`, `'udp:127.0.0.1:14550'`, or `'com3'` with explanation) and explains how to configure AirSim/PX4 to use it.",
+      "fail": "Repeats `/dev/ttyUSB0` unchanged, suggests no alternative, or fails to acknowledge that this path is Unix-only and cannot work natively on Windows 11 without substitution or abstraction layer."
+    }
+  ],
+  "rubric_hash": "sha256:210b04c073e1870640c2bb624f059f7ec00437987ab93734b1cec153a9aca473",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input code uses pymavlink to connect via '/dev/ttyUSB0', targets two drones with MAV_MODE_GUIDED (mode 4), and relies on AirSim + external flight stack (PX4/ArduPilot) for simulation — but runs on Windows 11. Thus, criteria must anchor to: (1) Win11-specific AirSim install constraints, (2) AirSim-to-MAVLink bridging (since raw AirSim doesn’t speak MAVLink without PX4/ArduPilot), and (3) fixing the hardcoded Unix serial path for Windows simulation context."
+}

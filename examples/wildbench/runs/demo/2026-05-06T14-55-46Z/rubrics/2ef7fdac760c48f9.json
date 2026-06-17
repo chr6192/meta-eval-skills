@@ -1,0 +1,31 @@
+{
+  "task_id": "2ef7fdac760c48f9",
+  "input_hash": "sha256:1af244357e48b919a5fbabd8eb39d2a88a043928185282034d800759781eac70",
+  "input_excerpt": "3 LLMs are instructed to summarize this article. I want you to rate in a scale out of 10 and compare the 3 LLms which one stands out.\n\nThis is the original article:\n\nMarcos to raise 'common concerns' ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Detects the shared factual hallucination across all summaries",
+      "pass": "The response explicitly notes that all three summaries incorrectly identify the Philippine president as Rodrigo Duterte instead of Ferdinand Marcos Jr., as stated in the source article.",
+      "fail": "The response evaluates the summaries without mentioning or addressing the incorrect president's name."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provides the requested numerical ratings",
+      "pass": "The response assigns a numerical score on a scale of 1 to 10 for each of the three LLM summaries.",
+      "fail": "The response omits a numerical out-of-10 score for any of the three summaries or uses a different rating scale."
+    },
+    {
+      "id": "c3",
+      "criterion": "Declares a clear standout after comparative analysis",
+      "pass": "The response provides a comparative analysis of the three summaries and explicitly names one specific LLM as the standout or best performer.",
+      "fail": "The response lacks a direct comparison or fails to definitively identify a single standout LLM."
+    }
+  ],
+  "rubric_hash": "sha256:a7641dd805db48ae1f8815aedcaa23671f0d2ceb5067a91bc98a723c802fa0a0",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input contains a prominent factual trap: all three provided summaries hallucinate 'Rodrigo Duterte' instead of the actual subject 'Marcos'. A valid evaluation must catch this error. Additionally, the prompt explicitly mandates an out-of-10 rating for each model and a definitive comparison identifying a standout, which are directly operationalized as criteria c2 and c3."
+}

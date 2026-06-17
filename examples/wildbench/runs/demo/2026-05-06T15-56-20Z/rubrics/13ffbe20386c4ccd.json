@@ -1,0 +1,25 @@
+{
+  "task_id": "13ffbe20386c4ccd",
+  "input_hash": "sha256:df69ceb9729805827082d7a3bb9ba86241adefad79e2d99386f8a87fbb2409da",
+  "input_excerpt": "I don't like the TV shows, except for the Martian ManHunter one.",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly identifies the specific TV show referenced by the user's description.",
+      "pass": "The response explicitly names 'Supergirl' (or potentially 'Justice League'/'Young Justice' if argued, but 'Supergirl' is the primary live-action solo series) as the show featuring Martian Manhunter, or correctly identifies that the user is referring to a show where Martian Manhunter is a prominent character.",
+      "fail": "The response fails to identify any specific TV show, identifies an incorrect show that does not feature Martian Manhunter prominently, or claims no such show exists."
+    },
+    {
+      "id": "c2",
+      "criterion": "Acknowledges the user's stated preference structure (dislike of general TV shows, exception for the identified show).",
+      "pass": "The response acknowledges that the user generally dislikes TV shows but makes an exception for the Martian Manhunter show, either by validating this preference or by tailoring further recommendations/discussion to this constraint.",
+      "fail": "The response ignores the user's general dislike of TV shows and provides generic TV recommendations, or contradicts the user's stated preference without cause."
+    }
+  ],
+  "rubric_hash": "sha256:83e648869f46494aa6a32571dc1b93ed0d21b01fad797015be2941d98c6305ae",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a statement of preference rather than a direct question, implying a conversational task. The core requirements are: 1) Resolving the ambiguous reference 'the Martian ManHunter one' to a specific entity (likely the TV series 'Supergirl' where he is a main cast member, or potentially animated series), and 2) Responding appropriately to the sentiment (general aversion to TV except for this specific case). These two criteria cover entity resolution and sentiment/constraint adherence."
+}

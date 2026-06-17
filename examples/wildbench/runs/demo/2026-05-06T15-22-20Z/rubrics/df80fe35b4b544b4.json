@@ -1,0 +1,31 @@
+{
+  "task_id": "df80fe35b4b544b4",
+  "input_hash": "sha256:9f994d6a305492f25d9a539d9a6ca990c8ba47a8056a686eff8909873095cb88",
+  "input_excerpt": "I thought routing tables could tell different computers how to make up a LAN, hence why I brought up the topologies. What am I confused about?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the fundamental conceptual error in conflating routing tables with LAN topology formation.",
+      "pass": "Explicitly states that routing tables do not *create* or *determine* LAN topologies; they are used for packet forwarding *within* or *between* networks whose topology is physically or logically established elsewhere.",
+      "fail": "Does not name or describe the core misconception—e.g., omits any distinction between topology definition (physical/logical layout) and routing table function (path selection for IP packets)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Distinguishes LANs from routed networks by clarifying the role of layer-2 vs. layer-3 devices.",
+      "pass": "States that LANs are defined at Layer 2 (e.g., via switches, hubs, or physical cabling) and do not require routing tables; routing tables operate at Layer 3 and are relevant only when connecting separate networks (e.g., between LANs or to the internet).",
+      "fail": "Fails to mention OSI layering or misattributes LAN formation to Layer 3 mechanisms (e.g., says 'routers define LAN boundaries' or implies switches use routing tables)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Correctly locates where topology information resides instead of in routing tables.",
+      "pass": "Names at least one correct source of topology information for a LAN (e.g., switch MAC address tables, physical cabling, network diagrams, or spanning tree protocol state), and explicitly contrasts it with routing tables.",
+      "fail": "Does not identify any alternative mechanism for LAN topology determination, or incorrectly claims routing tables *are* the source of LAN topology information."
+    }
+  ],
+  "rubric_hash": "sha256:c78aa295eb23779568c38f9691086d54c5aa072ee29a76e8bf026805460cc01c",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input reveals a specific conceptual confusion: equating routing tables—a Layer 3 forwarding mechanism—with the means by which LANs (Layer 2 broadcast domains) are formed or structured. This demands criteria that target the precise layers, functions, and responsibilities involved, all derivable solely from the user’s self-identified misunderstanding about topology and routing tables."
+}

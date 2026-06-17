@@ -1,0 +1,37 @@
+{
+  "task_id": "ae006110bb364606",
+  "input_hash": "sha256:be3dbb61a5d47237225726e3c4af9996042c8422fc943d78c6bc2d831ebb9d03",
+  "input_excerpt": "add 10 more balanced governments[aoc2]\n{\n\tGovernment: [\n\t\t{\n\t\t\tName: \"DEMOCRACY\",\n\t\t\tExtra_Tag: \"\",\n\t\t\tGOV_GROUP_ID: 0,\n\t\t\t\n\t\t\tACCEPTABLE_TAXATION: 0.1,\n\t\t\tMIN_GOODS: 0.1,\n\t\t\tMIN_INVESTMENTS: 0.1,\n\t\t\t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output contains exactly 10 new government entries.",
+      "pass": "The response includes precisely 10 distinct government objects/definitions in the specified format.",
+      "fail": "The response includes fewer or more than 10 government objects, or fails to provide a countable list of governments."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each new government entry adheres to the schema structure defined in the input.",
+      "pass": "Every new government object contains all the keys present in the input examples (e.g., Name, GOV_GROUP_ID, ACCEPTABLE_TAXATION, etc.) with appropriate data types (strings, floats, booleans, integers).",
+      "fail": "One or more new government objects are missing required keys, contain extra undefined keys, or use incorrect data types for the values (e.g., string instead of float for tax rates)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The new governments are 'balanced' relative to the input examples.",
+      "pass": "The numerical values for stats (taxation, production, military upkeep, etc.) fall within the same order of magnitude and range as the provided 'DEMOCRACY' and 'DirectDemocracy' examples, avoiding extreme outliers (e.g., negative costs or values > 10x the norm) unless justified by a specific trait.",
+      "fail": "One or more new governments have stat values that are drastically unbalanced compared to the input examples (e.g., 0.0 taxation, 100.0 production, or negative upkeep), breaking game balance consistency."
+    },
+    {
+      "id": "c4",
+      "criterion": "Each new government has a unique Name.",
+      "pass": "All 10 new governments have distinct 'Name' fields that do not duplicate each other or the existing 'DEMOCRACY' and 'DirectDemocracy' names.",
+      "fail": "Two or more new governments share the same 'Name', or a new government reuses the name of an existing government from the input."
+    }
+  ],
+  "rubric_hash": "sha256:e3e602e0f55f6f31654925666dab6f2d8b4205dfcdf4bad6bece3a5f71fd4c34",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests adding '10 more' items, establishing a strict count constraint (c1). It provides a specific JSON-like schema with typed fields, requiring structural fidelity (c2). The term 'balanced' implies statistical consistency with the provided examples, necessitating a check on value ranges (c3). Finally, data integrity in such lists requires unique identifiers/names to avoid collisions (c4)."
+}

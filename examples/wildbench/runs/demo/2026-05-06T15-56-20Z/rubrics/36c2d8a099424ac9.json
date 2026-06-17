@@ -1,0 +1,31 @@
+{
+  "task_id": "36c2d8a099424ac9",
+  "input_hash": "sha256:0d444c619b7d3e6cf5ca7dc8ee7bb39b7ad52675d7ca4647319ea14c5488e784",
+  "input_excerpt": "But in that body text there was some information about liver dumping hormones in the bowel. Then in which form that text implicates on  hormone being dumped in the bowel if not in the form of mucus?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the specific alternative form of hormone excretion mentioned in the source text.",
+      "pass": "The response explicitly names a specific biological form or mechanism (e.g., bile, direct secretion into intestinal lumen) as the alternative to mucus.",
+      "fail": "The response fails to name a specific form, states that the information is missing without justification, or only repeats that it is 'not mucus'."
+    },
+    {
+      "id": "c2",
+      "criterion": "Excludes 'mucus' as the identified form.",
+      "pass": "The response clearly distinguishes the identified form from mucus, ensuring mucus is not presented as the answer.",
+      "fail": "The response identifies 'mucus' as the form, or presents an ambiguous answer that could be interpreted as mucus."
+    },
+    {
+      "id": "c3",
+      "criterion": "Addresses the premise of liver-to-bowel hormone transport.",
+      "pass": "The response contextualizes the answer within the framework of liver processing or biliary/intestinal excretion pathways.",
+      "fail": "The response discusses unrelated hormone mechanisms (e.g., renal excretion, sweat) that do not fit the 'liver dumping into bowel' constraint."
+    }
+  ],
+  "rubric_hash": "sha256:f448af18779c2e40fccfa82f5e2c69b8a6de0f616adf6aa2f6a5574b67fe3179",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input asks for a specific detail ('which form') from a referenced but unseen text, explicitly excluding 'mucus'. Therefore, the criteria must verify that a specific alternative form is provided (c1), that it respects the negative constraint (c2), and that it remains biologically consistent with the liver-bowel axis described in the prompt (c3)."
+}

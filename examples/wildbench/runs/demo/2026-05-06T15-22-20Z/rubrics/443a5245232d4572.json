@@ -1,0 +1,31 @@
+{
+  "task_id": "443a5245232d4572",
+  "input_hash": "sha256:0fdea57ddeedecac186a499625f6092daa95c518098edab1bbc264ea03c0cfb4",
+  "input_excerpt": " Parse the sentence you have provided in the form of a tree diagram.\n\n",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output represents the syntactic structure of a sentence as a hierarchical tree.",
+      "pass": "The output contains a visual or textual representation of nested, branching structure (e.g., indentation, brackets, or explicit parent-child labels) that reflects constituent hierarchy (e.g., S → NP VP, NP → Det N).",
+      "fail": "The output is flat (e.g., a linear list, plain sentence, or non-hierarchical description) with no indication of hierarchical grouping or constituency."
+    },
+    {
+      "id": "c2",
+      "criterion": "The tree diagram corresponds to *a* sentence — i.e., it parses an actual English sentence.",
+      "pass": "The tree has lexical items (words or morphemes) at its terminal nodes that collectively form a grammatical English sentence (e.g., 'The cat sat', not isolated words or gibberish).",
+      "fail": "The tree’s terminal nodes do not form any coherent English sentence (e.g., missing verbs, nonsensical word sequences, or no terminals at all)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The tree is explicitly labeled with standard syntactic category tags (e.g., NP, VP, PP, Det, N, V).",
+      "pass": "Every non-terminal node in the tree is labeled with a conventional phrase-structure category (e.g., 'NP', 'VP', 'S') — not generic terms like 'group' or 'part', and not omitted.",
+      "fail": "At least one non-terminal node lacks a standard syntactic label, or uses non-standard/unconventional labels (e.g., 'noun group', 'action', 'chunk')."
+    }
+  ],
+  "rubric_hash": "sha256:cd67258358e5a4b9d7087ce18b7eb02c296d78ff835e6f0572caaefe8d4b870a",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests parsing 'the sentence you have provided' into a 'tree diagram', implying (1) a hierarchical syntactic representation, (2) anchored to a concrete English sentence, and (3) using conventional linguistic category labels — all three are necessary and unambiguous requirements intrinsic to the instruction."
+}

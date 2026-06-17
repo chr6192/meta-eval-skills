@@ -1,0 +1,31 @@
+{
+  "task_id": "cbe8b11ebf0f4644",
+  "input_hash": "sha256:db544b5aae3e2b6239fec48abd1af9ab4e42accaaad3d56c4447ac834e5cfb2b",
+  "input_excerpt": "summarize\n      \n      Monday, November 6, 2023 News Storage Reliability Contact About Subscribe STH Forums\nServeTheHome\nAdvertisement\n\n\n\n\nFORUMS\nAI\nSERVER\n5G EDGE\nSTORAGE\nNETWORKING\nWORKSTATION\nSOFTW",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the core comparative claim about L40S vs. H100 made in the input.",
+      "pass": "States that the L40S is positioned as a more available, lower-cost, and easier-to-deploy alternative to the H100—especially for deployments under ~4000 GPUs—while acknowledging it is slower but competitive in memory-constrained or power-constrained scenarios.",
+      "fail": "Fails to state this specific comparative positioning (e.g., omits availability, cost, deployment scale threshold, or trade-off rationale; or misrepresents L40S as faster/equal in raw performance)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Includes at least one concrete technical differentiator between L40S and H100 explicitly named in the input.",
+      "pass": "Names and correctly attributes at least one of: FP8 + Transformer Engine support (L40S), MIG absence (L40S), vGPU 16.1 support (L40S) vs. vGPU 15 (H100), AV1/RT core presence (L40S), or PCIe-only vs. NVLink-capable interconnect (L40S vs. H100).",
+      "fail": "Omits all such named differentiators, or misattributes one (e.g., claims H100 supports MIG in this context but fails to note L40S lacks it, or states L40S supports MIG)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Preserves the input’s key quantitative benchmarks and constraints.",
+      "pass": "Includes both (a) the ~2.0–2.7× speed advantage of H100 over L40S *and* (b) the ~2.6× price premium of H100, or explicitly notes the 4000-GPU scale threshold where NVIDIA shifts recommendation to H100 SXM5/Delta Next.",
+      "fail": "Omits both (a) and (b), or omits the 4000-GPU threshold *and* misstates or omits the relative speed/price ratio entirely."
+    }
+  ],
+  "rubric_hash": "sha256:6a73724df49ba1e43f4c5f68d44064c69fa950a65b8dd9fe87347a29c8f5f06f",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a detailed comparative technology article focused on L40S vs. H100 across availability, cost, performance, power, software support (vGPU), hardware features (MIG, NVLink, AV1), and deployment scale. These three criteria directly anchor to its central comparative framing, named technical distinctions, and salient quantitative anchors — all unambiguously present and emphasized in the text."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "f4b525741dd84c5b",
+  "input_hash": "sha256:824b97fe4f36083799636aa5501a62e18ed0b8ba722fb611147f1376159282b7",
+  "input_excerpt": "ISA, act as Bob, a former Psycholinguist at a top intelligence agency, a former Engineering-Finance-Director at Airbnb and Walmart International B2B2C Cross-Border Marketplace, who is now professional",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides exactly 5 distinct options",
+      "pass": "The response contains exactly five separate and clearly delineated options for resume bullet points.",
+      "fail": "The response contains fewer or more than five options, or the options are not clearly separated."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each option consists of exactly two bullet points",
+      "pass": "Every one of the five options contains exactly two bullet points.",
+      "fail": "Any of the five options contains a number of bullet points other than two (e.g., one, three, or a paragraph)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Bullet points include quantitative metrics",
+      "pass": "Each bullet point across all options includes at least one specific number, percentage, dollar amount, or quantifiable metric.",
+      "fail": "One or more bullet points lack any numerical data or quantifiable measure of impact/scope."
+    },
+    {
+      "id": "c4",
+      "criterion": "Content is derived from the provided experience input",
+      "pass": "The rewritten bullet points reflect the roles, responsibilities, or achievements described in the user's provided [experience] text.",
+      "fail": "The bullet points contain fabricated experiences, generic placeholders, or information unrelated to the provided [experience] text."
+    }
+  ],
+  "rubric_hash": "sha256:e6f7d1b57334d6c9eb054944d79c2a808140285e438a30dd58b5f27249651638",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests '5 distinct options' and 'two concise professional resume bullet points' per option, driving criteria c1 and c2. The truncated prompt ends with 'precision and quanti', strongly implying a requirement for quantification, which drives criterion c3. Finally, the task is to 'rewrite the below [experience]', necessitating that the output remains anchored to the source material, driving criterion c4."
+}

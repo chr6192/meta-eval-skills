@@ -1,0 +1,24 @@
+{
+  "task_id": "3a3eed71321c43a8",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output must list all 50 US states with no omissions or duplicates.",
+      "pass": "Exactly 50 distinct, correctly spelled, full-name US state entries appear in the output (e.g., 'California', not 'CA' or 'Calif.') and no non-state items are present.",
+      "fail": "Fewer than 50 states, more than 50 entries, duplicate states, abbreviations, territories, or non-state entities (e.g., 'District of Columbia', 'Puerto Rico') appear."
+    },
+    {
+      "id": "c2",
+      "criterion": "The output must impose a total ordering across all 50 states.",
+      "pass": "States are presented in a single unambiguous ranked sequence (e.g., numbered list 1–50, or 'best to worst' with explicit ordinal positions), where each state has a unique rank.",
+      "fail": "States are grouped without relative ordering (e.g., 'top 10', 'middle tier'), lack rank indicators, contain ties without justification, or use non-ordinal framing (e.g., categories only, no ranking)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The ranking must be explicitly framed as adherence to the federal IDEA ACT.",
+      "pass": "The output includes unambiguous language linking the ranking to compliance with, implementation of, or adherence to the Individuals with Disabilities Education Act (IDEA) — using 'IDEA', 'Individuals with Disabilities Education Act', or a clear acronym expansion that matches the input’s phrasing.",
+      "fail": "The output ranks states on an unspecified, unrelated, or generic basis (e.g., 'education quality', 'funding', 'performance') without explicit reference to IDEA or its statutory requirements."
+    }
+  ],
+  "critique": "The input demands a ranking of all 50 US states on a specific legal dimension (IDEA ACT compliance), requiring completeness (50 states), ordinal structure (ranking), and domain anchoring (IDEA-specific framing); these three features are necessary and sufficient to distinguish valid from invalid responses without seeing any answer."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "7faecb9cf82a4f4c",
+  "input_hash": "sha256:9f7276238ee19b43bc63cb7664912f97cdd6d6c3174cab091a30e4f48508d3ed",
+  "input_excerpt": "write a polished academic paper in more than four thousand words in compact manner using literary theoretical framework of child narrator in adult literature and critical comments verbatim and start s",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response is a single cohesive academic paper exceeding 4,000 words in total word count.",
+      "pass": "Word count computed by standard tokenization (whitespace- and punctuation-delimited tokens) is ≥ 4001.",
+      "fail": "Word count computed by standard tokenization is ≤ 4000."
+    },
+    {
+      "id": "c2",
+      "criterion": "The paper explicitly employs the literary theoretical framework of the child narrator in adult literature as its primary analytical lens.",
+      "pass": "The phrase 'child narrator in adult literature' (or a grammatical variant with identical referential meaning, e.g., 'the child narrator within adult literature') appears verbatim at least once in an analytical or framing context—not merely in a citation or title.",
+      "fail": "The phrase 'child narrator in adult literature' (and no grammatical variant with identical referential meaning) appears zero times in any analytical or framing context."
+    },
+    {
+      "id": "c3",
+      "criterion": "The paper incorporates verbatim critical comments (i.e., direct quotations) from scholarly sources on child narrators in adult literature.",
+      "pass": "At least one contiguous substring enclosed in double quotation marks (\"...\") matches, character-for-character, a published critical statement about child narrators in adult literature (as confirmed by external authoritative sources such as peer-reviewed journals or academic monographs).",
+      "fail": "No substring enclosed in double quotation marks matches, character-for-character, any published critical statement about child narrators in adult literature."
+    },
+    {
+      "id": "c4",
+      "criterion": "No sentence in the paper begins with the words 'This', 'The', or 'As'.",
+      "pass": "Every sentence starts with a word other than 'This', 'The', or 'As' (case-insensitive; leading whitespace and punctuation ignored; contraction expansions like \"That's\" are not counted as starting with 'That').",
+      "fail": "At least one sentence begins—after stripping leading whitespace and punctuation—with the exact word 'This', 'The', or 'As' (case-insensitive)."
+    }
+  ],
+  "rubric_hash": "sha256:b4a53ab227574cc0de0f272bbd63a2d6c9e35f2b31bda5d9d4002e9d7cf762e5",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input specifies four non-negotiable, objectively verifiable formal constraints: minimum word count (>4000), mandatory use of a named theoretical framework ('child narrator in adult literature'), requirement for verbatim critical quotations, and a syntactic constraint on sentence-initial words. All four criteria are directly derivable, binary, and operationalizable without seeing any candidate response."
+}

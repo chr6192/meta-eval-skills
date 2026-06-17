@@ -1,0 +1,31 @@
+{
+  "task_id": "1302c09f1e1f490a",
+  "input_hash": "sha256:cceeddd18f8cacd863d1b0814e55f83bdbd0be71853ec8a8e6b850210f70c7a8",
+  "input_excerpt": "pleaae give me step by step instruction for installing and running airsim simulator in win11 for the below code\nfrom pymavlink import mavutil\nimport math\nimport time\n\n\nclass Drone:\n\n    def __init__(s",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides step-by-step instructions for installing AirSim on Windows 11",
+      "pass": "The response includes a distinct sequence of steps for downloading, installing, or setting up the AirSim simulator specifically for the Windows 11 operating system.",
+      "fail": "The response omits installation instructions, provides instructions for a different operating system (e.g., Linux/macOS), or fails to present them in a step-by-step format."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provides instructions for running/launching the AirSim simulator",
+      "pass": "The response explicitly describes how to launch or start the AirSim simulator environment (e.g., running the Unreal Engine project, executing the binary, or starting the simulator process).",
+      "fail": "The response only covers installation but does not explain how to actually run or launch the simulator."
+    },
+    {
+      "id": "c3",
+      "criterion": "Addresses the connectivity context implied by the provided Python code",
+      "pass": "The response mentions configuring AirSim to accept external connections (e.g., via `settings.json` enabling Remote Control API or MAVLink support) necessary for the provided `pymavlink` code to function.",
+      "fail": "The response treats AirSim as a standalone visual simulator without mentioning any configuration required to interface with the provided Python control script."
+    }
+  ],
+  "rubric_hash": "sha256:e7b4a9cdfaa18a63c5935aa48ef30868dbb56374cec36eaa1f30ab766c7501d6",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests 'step by step instruction for installing and running airsim simulator in win11'. This drives criteria c1 (installation on Win11) and c2 (running the simulator). The inclusion of specific Python code using `pymavlink` implies that the simulator must be configured to communicate with this script, driving criterion c3 (connectivity/configuration), as a default install may not automatically expose the necessary MAVLink endpoints."
+}

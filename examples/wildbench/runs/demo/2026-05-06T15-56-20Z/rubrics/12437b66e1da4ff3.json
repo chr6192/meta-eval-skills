@@ -1,0 +1,43 @@
+{
+  "task_id": "12437b66e1da4ff3",
+  "input_hash": "sha256:5276782d047eed1cf125f7a457ad6f7089e8993425c39e6c83d7fc569ed51c56",
+  "input_excerpt": "Your Assignment\nAs to the choice between selling the Abbott farm to either Barkley Homes or Davis Stables, you are truly indifferent. Indeed, by law, you must be solely concerned with maximizing the e",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to First-Person Perspective and Role",
+      "pass": "The response is written entirely in the first person ('I') from the perspective of the Abbott Executor.",
+      "fail": "The response uses third-person narration, addresses the user as the executor, or fails to adopt the persona of the Abbott Executor."
+    },
+    {
+      "id": "c2",
+      "criterion": "Inclusion of Negotiation Strategy Component",
+      "pass": "The response explicitly outlines a plan or approach for negotiating with Barkley Homes and Davis Stables (e.g., sequencing, leverage points, or communication tactics).",
+      "fail": "The response lacks a distinct strategic plan and consists only of a sales pitch or general commentary without actionable negotiation steps."
+    },
+    {
+      "id": "c3",
+      "criterion": "Inclusion of Pitch Component",
+      "pass": "The response contains persuasive language or arguments directed at the potential buyers to maximize the deal's value.",
+      "fail": "The response is purely analytical or instructional and lacks any direct persuasive messaging or 'pitch' elements intended for the counterparties."
+    },
+    {
+      "id": "c4",
+      "criterion": "Constraint Compliance: 30-Day Closing Date",
+      "pass": "The strategy or pitch explicitly mandates or references the requirement that any agreement must include a closing date within the next thirty days.",
+      "fail": "The response fails to mention the 30-day closing date constraint or implies flexibility on this timeline."
+    },
+    {
+      "id": "c5",
+      "criterion": "Constraint Compliance: Value Maximization Priority",
+      "pass": "The response frames the decision-making process around maximizing economic value for the estate, treating indifference between buyers as a lever for price competition.",
+      "fail": "The response introduces non-economic preferences (e.g., personal liking of a buyer) as primary decision factors or fails to prioritize economic maximization."
+    }
+  ],
+  "rubric_hash": "sha256:bae6c257b2981991679ee3c6c668287a7e79a480f42baf25dc198775e8228de3",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies a dual output requirement ('negotiation strategy and pitch'), a specific persona ('first-person... Abbott Executor'), and three hard constraints (indifference/value maximization, conditional farmhouse sale, 30-day closing). The criteria directly map to these structural and content constraints to ensure the answer fulfills the prompt's explicit instructions."
+}

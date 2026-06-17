@@ -1,0 +1,31 @@
+{
+  "task_id": "9caaa9607ccb4ce9",
+  "input_hash": "sha256:eb1841d1d992be98cf10445df1a8311d291cf66600a3f53b00336e2900eab697",
+  "input_excerpt": "can you give plato's impact on astronomy in a timeline with specific dates?\n",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Includes at least one historically attested event or contribution by Plato directly related to astronomy.",
+      "pass": "Mentions at least one specific idea, work, or action by Plato (e.g., his advocacy for uniform circular motion, the 'Timaeus' cosmology, his influence on Eudoxus’ homocentric spheres, or his founding of the Academy where astronomical study occurred) with clear attribution to Plato.",
+      "fail": "Contains no statement explicitly attributing an astronomical idea, model, teaching, or institutional influence to Plato — e.g., only discusses later astronomers without linking them to Plato’s direct impact."
+    },
+    {
+      "id": "c2",
+      "criterion": "Presents information in chronological timeline format with at least two distinct, specific calendar years or date ranges.",
+      "pass": "Uses explicit chronological markers (e.g., 'c. 387 BCE', '360 BCE', 'after 387 BCE') to order at least two Plato-related astronomical impacts, and visually or structurally organizes them as a sequence over time (e.g., bullet points or lines labeled with dates).",
+      "fail": "Lacks any explicit calendar dates or date ranges, or fails to arrange items chronologically (e.g., presents a paragraph without temporal markers, or lists undated facts)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes Plato’s own contributions from those of his students or later figures influenced by him.",
+      "pass": "Clearly separates statements about Plato’s direct actions/ideas (e.g., writings, teachings, institutional role) from developments by others (e.g., Eudoxus, Aristotle, or the Academy’s later members), using unambiguous attribution language (e.g., 'Plato proposed...', 'In the Timaeus, Plato described...', 'Plato’s student Eudoxus later...').",
+      "fail": "Attributes astronomical ideas or achievements to Plato that historians do not credit to him directly (e.g., stating 'Plato developed the geocentric model' or 'Plato calculated planetary periods'), without clarifying that such work was done by others inspired by him."
+    }
+  ],
+  "rubric_hash": "sha256:6752251adc2f72b5fb72225ccb3a6e9fc1787fdba3dbd1581df08b69a1242903",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests 'Plato's impact on astronomy' (requiring accurate attribution), 'in a timeline' (requiring chronological structure), and 'with specific dates' (requiring concrete calendar anchors); these three demands directly yield the three operational, binary criteria."
+}

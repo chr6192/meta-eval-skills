@@ -1,0 +1,37 @@
+{
+  "task_id": "ffd2d963a4e542f7",
+  "input_hash": "sha256:f5c8ceb52880a9de247f1d7c35f4bdc8d6976aa40322a5629923084b4ebe9396",
+  "input_excerpt": "sumamrize this in points. do not leave every key information: \n0:00\nthere are at least three factors that\n0:02\nare going to govern how quickly you\n0:03\ntransition from ingesting food to a\n0:07\nfasted ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Response uses a bulleted or numbered list format",
+      "pass": "The response is structured as a series of distinct points using bullet points or numbers.",
+      "fail": "The response is written as continuous prose paragraphs without any list formatting."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identifies the core concept regarding the definition of fasting start time",
+      "pass": "The response explicitly states that fasting does not begin immediately after the last bite, but rather when the body has finished processing/seeing the food.",
+      "fail": "The response fails to mention that there is a delay between stopping eating and the physiological start of fasting."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes information on the factors governing the transition to a fasted state",
+      "pass": "The response mentions that there are specific factors (noting 'at least three' or listing them if visible) that determine how quickly one transitions to a fasted state.",
+      "fail": "The response omits the mention of factors governing the speed of transition to a fasted state."
+    },
+    {
+      "id": "c4",
+      "criterion": "Captures the nuance regarding One Meal Per Day (OMAD) and under-eating",
+      "pass": "The response includes the point that OMAD may lead to under-eating, which can be either a drawback or an intended goal depending on the individual.",
+      "fail": "The response completely omits the discussion of OMAD or its relationship to under-eating."
+    }
+  ],
+  "rubric_hash": "sha256:d962ac5770acde3d9311a33736616be01fa19d023df866a00a4f34ce82a77362",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests a summary in points ('sumamrize this in points') and demands that no key information be left out. The visible text contains three distinct informational clusters: 1) The definition/timing of when fasting actually begins relative to ingestion, 2) The existence of factors governing this transition, and 3) The implications of OMAD on caloric intake. The criteria are derived directly from these explicit content blocks and the formatting constraint."
+}

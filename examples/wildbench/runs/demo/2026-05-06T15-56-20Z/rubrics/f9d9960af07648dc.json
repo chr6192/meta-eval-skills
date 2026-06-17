@@ -1,0 +1,31 @@
+{
+  "task_id": "f9d9960af07648dc",
+  "input_hash": "sha256:bbf999de78b39351b81a86abc4cb7be5b52386309fcf8bfb37ed8c99c7479296",
+  "input_excerpt": "Did you know thatExploration and practice of teaching mode of urban design course with collaborative innovation of school, government, industry and enterprise? (Qualified by geography, time, disciplin",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Addresses the core topic of collaborative innovation in urban design education",
+      "pass": "The response explicitly discusses teaching modes or educational practices in urban design courses involving collaboration between school, government, industry, and enterprise.",
+      "fail": "The response fails to mention urban design education, teaching modes, or the specific multi-party collaboration (school, government, industry, enterprise)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Incorporates the specified qualification dimensions",
+      "pass": "The response addresses at least one of the three specified constraints: geography, time, or discipline category, in the context of the teaching mode.",
+      "fail": "The response ignores all three specified constraints (geography, time, discipline category) and provides only a generic discussion without contextual bounding."
+    },
+    {
+      "id": "c3",
+      "criterion": "Interprets the input as a request for information despite grammatical errors",
+      "pass": "The response treats the input as a query about the existence, nature, or examples of such teaching modes, rather than rejecting it solely due to its fragmented syntax.",
+      "fail": "The response refuses to answer or states that the question is unintelligible without attempting to interpret the clear keywords present in the input."
+    }
+  ],
+  "rubric_hash": "sha256:2d323fd0f79bc0a5d14e21e59378735b8c66f05a339ff7e2e144d3394aac9f30",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a grammatically fragmented question likely resulting from translation or copy-paste errors, but it contains specific semantic keywords: 'urban design course', 'teaching mode', 'collaborative innovation' (with specific stakeholders), and three qualifying dimensions (geography, time, discipline). The criteria are derived to ensure the answer targets this specific niche (c1), respects the explicit constraints listed in parentheses (c2), and handles the noisy input format gracefully by focusing on intent rather than syntax (c3)."
+}

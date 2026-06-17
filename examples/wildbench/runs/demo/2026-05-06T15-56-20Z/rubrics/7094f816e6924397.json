@@ -1,0 +1,37 @@
+{
+  "task_id": "7094f816e6924397",
+  "input_hash": "sha256:0263f310714468f7e7518007762df9d391e067b584536c7cdd3742bc272c2948",
+  "input_excerpt": "Is Theresa guilty or not guilty of her son's murder?\n\n\nThesis statement: It is clear that Theresa is guilty/not guilty of her son’s murder because _____ and _____.\n\nBody Paragraph One:\nTopic Sentence ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to the provided structural template",
+      "pass": "The response explicitly includes sections labeled 'Thesis statement', 'Body Paragraph One', and 'Body Paragraph Two' (or clearly demarcated equivalents) containing the specific sub-fields requested (Topic Sentence, Evidence, Commentary).",
+      "fail": "The response fails to follow the specified outline structure, such as by omitting required section headers, missing sub-fields like Evidence or Commentary, or presenting the content as a continuous essay without the requested breakdown."
+    },
+    {
+      "id": "c2",
+      "criterion": "Consistency of the verdict stance",
+      "pass": "The response selects either 'guilty' or 'not guilty' and maintains this single stance consistently across the thesis statement and both body paragraphs.",
+      "fail": "The response contradicts itself by arguing for 'guilty' in one section and 'not guilty' in another, or leaves the stance ambiguous/undecided in the thesis or topic sentences."
+    },
+    {
+      "id": "c3",
+      "criterion": "Inclusion of evidentiary support",
+      "pass": "Each body paragraph contains at least two distinct pieces of evidence (identified as quotes, witness statements, or facts) as required by the prompt's repetition of the 'Evidence' field.",
+      "fail": "One or both body paragraphs contain fewer than two pieces of evidence, or the evidence fields are left empty or filled with commentary instead of factual/quotable support."
+    },
+    {
+      "id": "c4",
+      "criterion": "Presence of analytical commentary",
+      "pass": "Each piece of cited evidence is followed by a commentary section that explains or analyzes how that specific evidence supports the chosen verdict.",
+      "fail": "The response lists evidence without accompanying analysis, or the commentary merely restates the evidence without explaining its relevance to the guilt/innocence claim."
+    }
+  ],
+  "rubric_hash": "sha256:f220cae9526a16068a11125f79f362b3d29bf35f338a876b470034d3287396b2",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a structured writing prompt requiring a specific format (thesis + 2 body paragraphs with specific sub-components). The criteria focus on: 1) Structural compliance (did they use the template?), 2) Logical consistency (did they pick a side and stick to it?), 3) Content completeness (did they provide the requested number of evidence items?), and 4) Functional completeness (did they provide the requested analysis/commentary?). These are directly derivable from the explicit labels and repetitions in the prompt text."
+}

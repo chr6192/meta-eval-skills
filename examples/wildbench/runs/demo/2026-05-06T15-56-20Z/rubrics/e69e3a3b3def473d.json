@@ -1,0 +1,43 @@
+{
+  "task_id": "e69e3a3b3def473d",
+  "input_hash": "sha256:e164dd728636283481ad7ef8a703ebd1c2afc87491f0f548dcf6b43f082f058f",
+  "input_excerpt": "**Written in MASM IRVINE32 Assembly x86 no c++ no Python etc. allowed even...\n**Written in MASM IRVINE32 Assembly x86 no c++ no Python etc. allowed even if it supports** make it compilable on visual s",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Code is written exclusively in MASM Irvine32 Assembly syntax without embedded high-level languages.",
+      "pass": "The provided code consists entirely of x86 assembly instructions and MASM directives (e.g., `.data`, `.code`, `PROC`, `ENDP`) using the Irvine32 library, with no C++, Python, or other high-level language code blocks present.",
+      "fail": "The response includes code snippets in C++, Python, or other non-assembly languages, or fails to use MASM/Irvine32 specific syntax."
+    },
+    {
+      "id": "c2",
+      "criterion": "Program structure includes a distinct function for input and a distinct function for output as requested.",
+      "pass": "The code defines at least two separate procedures (functions): one explicitly dedicated to reading integers from the user and storing them, and another explicitly dedicated to displaying stars based on those integers.",
+      "fail": "The code performs all logic within the main procedure without separating input retrieval and star display into distinct callable functions/procedures."
+    },
+    {
+      "id": "c3",
+      "criterion": "Input handling correctly retrieves exactly 5 integers and stores them in an array.",
+      "pass": "The input function contains a loop or sequence that calls a read integer routine exactly 5 times and stores the results in a contiguous memory block declared as an array (e.g., `DWORD` array).",
+      "fail": "The code reads fewer or more than 5 integers, uses individual scalar variables instead of an array, or fails to store the inputs in memory."
+    },
+    {
+      "id": "c4",
+      "criterion": "Star display logic maps grades to star counts based on tens digit (specifically 50-59 yields 5 stars).",
+      "pass": "The display function calculates the number of stars by dividing the grade by 10 (or equivalent logic) and prints that many asterisks; specifically, an input of 50-59 results in exactly 5 stars being printed.",
+      "fail": "The display logic does not correlate the grade magnitude to the star count (e.g., prints a fixed number of stars, prints the number itself, or uses incorrect thresholds like 50-59 yielding a different count)."
+    },
+    {
+      "id": "c5",
+      "criterion": "Code includes proper MASM entry/exit directives for Visual Studio compilation.",
+      "pass": "The code includes the `main PROC` label, ends with `main ENDP`, and concludes with `END main` (or equivalent standard MASM entry point definition) ensuring it is structurally complete for assembly.",
+      "fail": "The code lacks the standard `main` procedure definition or the `END` directive, making it structurally incomplete for a standard MASM project."
+    }
+  ],
+  "rubric_hash": "sha256:9b31a4c0760614aaadffff0fd4bfe8306cbc7ba1bfc79e3ed1ee00da939b8ebb",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The criteria are derived directly from the explicit constraints: 1) Language restriction (MASM/Irvine32 only), 2) Structural requirement (separate functions for input/output), 3) Data handling (5 integers into an array), 4) Algorithmic logic (grade-to-stars mapping where 50-59=5 stars), and 5) Compilation format (VS/MASM entry points). These cover syntax, structure, data, logic, and buildability."
+}

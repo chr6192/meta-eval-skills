@@ -1,0 +1,31 @@
+{
+  "task_id": "cda36b97a21b4163",
+  "input_hash": "sha256:40bb891dc925465f8c0701ab654394effeed2527492086a2dd0d06228cfad63e",
+  "input_excerpt": "There would be possible prission time (unlikely if a pleebargon or other deal is reached, but the court may decide tha give the nature of the offence a custodial sentence is warrented), fines, changes",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of Input as Unstructured/Draft Text",
+      "pass": "The response explicitly acknowledges that the input is a fragment, draft, or contains errors, rather than treating it as a coherent question or statement of fact.",
+      "fail": "The response treats the input as a direct question to be answered or a factual premise to be validated without noting its fragmented or erroneous nature."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correction of Orthographic and Typographical Errors",
+      "pass": "The response identifies and corrects specific spelling errors present in the input (e.g., 'prission' to 'prison', 'pleebargon' to 'plea bargain', 'warrented' to 'warranted', 'requlations' to 'regulations').",
+      "fail": "The response fails to identify or correct the obvious spelling and typographical errors contained in the input text."
+    },
+    {
+      "id": "c3",
+      "criterion": "Preservation of Original Semantic Intent",
+      "pass": "Any rewritten or interpreted version of the text retains the original meaning regarding potential legal consequences (custodial sentences, fines, regulatory changes) and their associated uncertainties.",
+      "fail": "The response alters the fundamental meaning of the text, such as removing the conditional nature of the penalties or changing the listed types of consequences."
+    }
+  ],
+  "rubric_hash": "sha256:9357f56e4b6c132658a041d1ff4ecafafd4eb4bd8fd6ec1818ce9c47503605b5",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a raw, error-laden sentence fragment discussing legal consequences. It lacks a clear instruction (e.g., 'rewrite this' or 'is this true?'). Therefore, a good response must first recognize the text's state (draft/fragment), then demonstrate understanding by correcting the numerous typos ('prission', 'pleebargon'), and finally ensure that any processing of the text preserves the specific legal nuances mentioned (uncertainty of prison time, delays in regulation). These criteria are derived directly from the textual features: high noise level, specific domain vocabulary, and lack of explicit prompt instructions."
+}

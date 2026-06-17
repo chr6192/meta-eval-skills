@@ -1,0 +1,31 @@
+{
+  "task_id": "db65158de0474e5b",
+  "input_hash": "sha256:22c5479087231209ad390e2afa7cfdddf25b0de172df51ab81e85aed91adbfa9",
+  "input_excerpt": "\"ou are working as a consultant specialising in organisational culture. You have been handed some client notes by a colleague and asked to comment on the culture in place and how it might affect the o",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of organizational culture traits",
+      "pass": "The response explicitly identifies specific cultural characteristics mentioned or implied in the text, such as the 'work hard, play hard' ethic, founder-led influence, or informal structures.",
+      "fail": "The response fails to mention any specific cultural traits derived from the provided client notes, offering only generic definitions of culture."
+    },
+    {
+      "id": "c2",
+      "criterion": "Analysis of impact on organizational prospects",
+      "pass": "The response provides a clear logical link between the identified cultural traits and specific future outcomes for iCompute (e.g., risks to scalability, retention issues, or innovation bottlenecks).",
+      "fail": "The response describes the culture but does not explain how it affects the organization's future prospects, or the connection is entirely absent."
+    },
+    {
+      "id": "c3",
+      "criterion": "Contextual grounding in company specifics",
+      "pass": "The response references specific facts from the input (e.g., growth from bespoke to product sales, size of 400 employees, 20-year history) to support its cultural analysis.",
+      "fail": "The response provides a generic cultural analysis that could apply to any software company, ignoring the specific details (size, history, revenue mix) provided in the input."
+    }
+  ],
+  "rubric_hash": "sha256:8fd6084a4a76ae08ed2a3d9ff9fb02f958456d972e26dc35233e5937f073a1dd",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a case study requiring a consultant-style analysis. The core task has two explicit components: commenting on the culture and analyzing its effect on prospects. Therefore, criteria must verify that both components are addressed. A third criterion is added to ensure the answer is grounded in the specific facts provided (size, history, business model shift) rather than being a generic essay, which is a key requirement for case-based consulting tasks."
+}

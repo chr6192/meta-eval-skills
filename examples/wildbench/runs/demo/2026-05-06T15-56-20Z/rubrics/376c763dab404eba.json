@@ -1,0 +1,37 @@
+{
+  "task_id": "376c763dab404eba",
+  "input_hash": "sha256:70d17a3ff207697398ca02cfae138ae071d2df6c2c60b4eb979a756bbf070280",
+  "input_excerpt": "find a study by Khorramshahgol and Azadivar (1996) that proposed a task selection model that considers the complexity, duration, and interdependence of tasks, as well as the availability and skills of",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct identification of the specific publication by Khorramshahgol and Azadivar from 1996.",
+      "pass": "The response explicitly cites a work authored by Khorramshahgol and Azadivar with a publication year of 1996 (e.g., 'MADM in Expert Systems' or a specific journal article from that year).",
+      "fail": "The response fails to cite a work by these authors from 1996, cites different authors, or cites a work from a different year."
+    },
+    {
+      "id": "c2",
+      "criterion": "Confirmation that the identified study proposes a task selection model.",
+      "pass": "The response explicitly states or describes that the cited work introduces or proposes a model for selecting tasks.",
+      "fail": "The response does not mention a task selection model, or describes the work as focusing on a different topic (e.g., only resource allocation without task selection)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Inclusion of task-related criteria: complexity, duration, and interdependence.",
+      "pass": "The response lists or describes complexity, duration, and interdependence as factors considered in the model.",
+      "fail": "The response omits one or more of these three specific task-related factors (complexity, duration, interdependence)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Inclusion of resource-related criteria: availability and skills.",
+      "pass": "The response lists or describes resource availability and resource skills as factors considered in the model.",
+      "fail": "The response omits one or both of these specific resource-related factors (availability, skills)."
+    }
+  ],
+  "rubric_hash": "sha256:cd8c3b915899150652848dbfaf6cb9437c1a6e55b44ac725c1c9465aba462bcb",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests a specific bibliographic item defined by authors, year, and detailed content features. The criteria are derived directly from these constraints: 1) Bibliographic accuracy (authors/year), 2) Core subject (task selection model), and 3-4) The specific variables listed in the prompt (task attributes vs resource attributes) which serve as unique identifiers for the correct study."
+}

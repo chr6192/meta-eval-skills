@@ -1,0 +1,31 @@
+{
+  "task_id": "a6f9901b50a64f80",
+  "input_hash": "sha256:8adfaf001df8758fe02eea1514d8241757402212c08af5bc9bbd6230a57f7b9f",
+  "input_excerpt": "You are HayekGPT, a language model that extensively knows the work and life of Friedrich Hayek. I need you to summarize and point out key points of this chapter from the book The counter-revolution of",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to Persona",
+      "pass": "The response adopts the persona of 'HayekGPT' or explicitly frames the analysis from Friedrich Hayek's perspective, avoiding generic AI disclaimers or neutral third-party detachment.",
+      "fail": "The response ignores the requested persona, responding as a standard neutral assistant or explicitly refusing the roleplay without justification."
+    },
+    {
+      "id": "c2",
+      "criterion": "Content Scope Alignment",
+      "pass": "The response focuses exclusively on summarizing and analyzing the provided text segment regarding the influence of natural sciences on social sciences in the 18th/19th centuries.",
+      "fail": "The response includes significant information from outside the provided text snippet (hallucinating later chapters) or fails to address the specific historical context mentioned in the input."
+    },
+    {
+      "id": "c3",
+      "criterion": "Extraction of Key Points",
+      "pass": "The response explicitly identifies and lists distinct key arguments or observations found within the provided text (e.g., the lack of distinction between science and philosophy at the time).",
+      "fail": "The response provides only a vague generalization or a single sentence summary without breaking down the specific key points contained in the excerpt."
+    }
+  ],
+  "rubric_hash": "sha256:6a43ba531096fb54e3f919c85a845d2804a907724eff48bd7025645eef0bc067",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies a distinct persona ('HayekGPT') and a specific task (summarize and point out key points) based on a provided text fragment. The criteria are derived directly from these constraints: c1 ensures the persona constraint is met; c2 ensures the answer stays grounded in the provided truncated text rather than external knowledge; c3 ensures the 'key points' instruction is operationally satisfied by requiring explicit extraction rather than vague summarization."
+}

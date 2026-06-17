@@ -1,0 +1,31 @@
+{
+  "task_id": "380dc0c9f22e4413",
+  "input_hash": "sha256:bf8c35bf337fdbe837a68990190ca58d2c3db9e0dff4a40b1a1618bd767816ba",
+  "input_excerpt": "Please revisit my original list, as there are some things I didn't see you mention, like vellus hair or skin pores for example. Make sure you look at all the ones you missed and see what should be kep",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output must be a single string containing only comma-separated items (no bullets, numbers, or line breaks).",
+      "pass": "The entire response is one line with zero whitespace before/after the first/last item and exactly one ASCII comma (',') between each adjacent pair of items; no trailing comma.",
+      "fail": "The response contains any newline characters, bullet points, numbered list markers, leading/trailing whitespace around the full string, or uses semicolons/slashes/other separators instead of commas."
+    },
+    {
+      "id": "c2",
+      "criterion": "The output must include 'vellus hair' as an explicit item in the comma-separated list.",
+      "pass": "The exact substring 'vellus hair' appears as a standalone item in the list (i.e., bounded by commas or start/end of string, with no extra letters or internal whitespace variation).",
+      "fail": "The substring 'vellus hair' does not appear verbatim as a discrete list item — e.g., it is misspelled, merged with another term, omitted, or embedded inside another word/phrase."
+    },
+    {
+      "id": "c3",
+      "criterion": "The output must include 'skin pores' as an explicit item in the comma-separated list.",
+      "pass": "The exact substring 'skin pores' appears as a standalone item in the list (i.e., bounded by commas or start/end of string, with no extra letters or internal whitespace variation).",
+      "fail": "The substring 'skin pores' does not appear verbatim as a discrete list item — e.g., it is misspelled, merged with another term, omitted, or embedded inside another word/phrase."
+    }
+  ],
+  "rubric_hash": "sha256:5de1e5100a5ff1ab34f55613ea15386e8454fc65c8cfe3454db0653d13ea1140",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input explicitly names 'vellus hair' and 'skin pores' as missed items that must be included, and mandates an updated list in 'comma separated format' — requiring strict adherence to that syntax and inclusion of those two named elements. No other specific items are referenced, so only these two are anchoringly constrained."
+}

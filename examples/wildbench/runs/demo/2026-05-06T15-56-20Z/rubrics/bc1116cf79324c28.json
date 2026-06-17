@@ -1,0 +1,31 @@
+{
+  "task_id": "bc1116cf79324c28",
+  "input_hash": "sha256:9ddd514684915c59d777f0cd537ba08d7e89a17b53dbdf6d32a2db530e396ff2",
+  "input_excerpt": "Great, I like the headline \"The Psychology Behind Urgent vs. Non-Urgent Emails - Which Converts Better and When? (hint: not what most coaches think)\"\n\nFor context, I am a sales copywriter and I offer ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Acknowledges and validates the user's selected headline",
+      "pass": "The response explicitly references or affirms the specific headline provided by the user ('The Psychology Behind Urgent vs. Non-Urgent Emails...').",
+      "fail": "The response ignores the headline entirely or provides a generic greeting without acknowledging the specific text the user stated they liked."
+    },
+    {
+      "id": "c2",
+      "criterion": "Integrates the user's professional identity (Sales Copywriter) into the context",
+      "pass": "The response tailors its tone, advice, or next steps to address the user specifically as a sales copywriter offering services to clients with email lists.",
+      "fail": "The response treats the user as a generic marketer, business owner, or novice, ignoring the specific professional role and service model described."
+    },
+    {
+      "id": "c3",
+      "criterion": "Leverages the user's unique background (Psychology/Health) where relevant",
+      "pass": "The response connects the topic of email psychology or conversion to the user's stated interest in the 'psyche of the mind,' health, or pre-medical background.",
+      "fail": "The response provides generic copywriting advice that could apply to anyone, failing to utilize the specific personal context (psychology/health focus) provided by the user."
+    }
+  ],
+  "rubric_hash": "sha256:63691fd5312aceff7ca723e96e10aa18f6f8bef52046a7e92c54b2714bbff8f2",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a contextual setup where the user validates a headline and provides a detailed persona. The criteria focus on whether the AI recognizes the specific headline chosen, adapts to the specific professional role (copywriter for hire, not just a blogger), and utilizes the unique psychological/health angle the user emphasized as their differentiator. Generic responses would fail these checks."
+}

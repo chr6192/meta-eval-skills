@@ -1,0 +1,31 @@
+{
+  "task_id": "fa757304818f4901",
+  "input_hash": "sha256:adb7c3847efc93d124b49457a923c3bfbd3063bf6e58a647531fdb8a741dc334",
+  "input_excerpt": "give a new piano music by using abc notation, require duet part",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output contains valid ABC notation syntax.",
+      "pass": "The output includes at least one complete ABC music block starting with 'X:', 'T:', 'M:', 'L:', 'K:', and '%%score' or explicit voice/track delimiters (e.g., '[V:1]'), and uses only standard ABC tokens and structure (e.g., no unescaped newlines in headers, no undefined directives).",
+      "fail": "The output lacks any recognizable ABC header lines (e.g., no 'X:', 'T:', 'K:' lines), or contains syntax that violates ABC 2.2 specification fundamentals (e.g., missing required fields like 'K:' or malformed time signature in 'M:' without fallback parsing support)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The output specifies exactly two distinct musical parts for piano duet (i.e., primo and secondo).",
+      "pass": "The output contains two clearly demarcated voices/tracks using either '[V:1]' and '[V:2]', '%%score (V:1) (V:2)', or equivalent ABC duet conventions (e.g., 'P:Primo'/'P:Secondo' with corresponding voice blocks), and both parts contain non-empty, syntactically valid music notation (not just rests or empty lines).",
+      "fail": "The output contains fewer than two labeled/structured voices, or only one continuous staff line without voice separation, or uses ambiguous/non-ABC duet indicators (e.g., plain text 'Primo:' without [V:1] or score directive)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The output is an original composition, not a transcription or citation of existing repertoire.",
+      "pass": "The output contains no title, composer, or metadata matching a known published piano duet (e.g., no match to titles in IMSLP top 1000 duets or standard pedagogical works like Burgmüller Op. 100), and the melody/harmony structure shows internal novelty (e.g., non-repetitive phrase lengths, modulations, or rhythmic motifs not found in canonical beginner duets).",
+      "fail": "The output includes a title and/or composer field matching a well-known published piano duet (e.g., 'T:La Petite Fille de la mer' + 'C:Debussy' or 'T:Sonatina Op.36 No.1' + 'C:Clementi'), or reproduces >8 consecutive identical notes/chords from a widely available public-domain duet without transformative variation."
+    }
+  ],
+  "rubric_hash": "sha256:be12df605e858b79d60fdf021b47b3c18981cdaf3380ad2040fa4b1289e18e17",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requires 'a new piano music', mandating originality; 'using abc notation' demands syntactic validity and ABC-specific conventions; and 'require duet part' necessitates explicit, functional two-part structure — all three are concrete, verifiable, and intrinsic to the input's phrasing."
+}

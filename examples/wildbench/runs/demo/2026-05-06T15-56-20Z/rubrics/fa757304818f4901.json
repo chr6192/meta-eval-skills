@@ -1,0 +1,31 @@
+{
+  "task_id": "fa757304818f4901",
+  "input_hash": "sha256:adb7c3847efc93d124b49457a923c3bfbd3063bf6e58a647531fdb8a741dc334",
+  "input_excerpt": "give a new piano music by using abc notation, require duet part",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output is formatted as valid ABC notation syntax.",
+      "pass": "The response contains text that follows standard ABC notation structure, including at least an 'X:' (reference number) header and a 'K:' (key) header, with note data represented by standard ABC characters (e.g., c, d, e, |, :).",
+      "fail": "The response lacks ABC header fields (X, K) or uses a completely different format (such as raw sheet music images, MIDI binary, or plain text descriptions) instead of ABC code."
+    },
+    {
+      "id": "c2",
+      "criterion": "The notation explicitly defines two distinct parts for a duet.",
+      "pass": "The ABC code includes exactly two voice definitions (e.g., using 'V:1' and 'V:2' fields, or two separate staves defined via '%%score') containing musical notes for both parts.",
+      "fail": "The ABC code defines only a single voice/staff, or defines more than two voices, or defines two voices but one is empty/commented out."
+    },
+    {
+      "id": "c3",
+      "criterion": "The composition is original rather than a direct copy of a famous existing work.",
+      "pass": "The melodic content does not match the exact note sequence of a well-known public domain piece (e.g., 'Twinkle Twinkle Little Star', 'Fur Elise') when transcribed from the ABC notation.",
+      "fail": "The note sequence in the ABC notation is an exact transcription of a widely recognized existing classical or folk piano piece."
+    }
+  ],
+  "rubric_hash": "sha256:b8a21f1463ff4341cc80552456d74bf13e340d3377ddcfc1679fc5c72a4be927",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifically requests 'abc notation', requiring syntactic validity (c1). It explicitly requires a 'duet part', which in ABC notation necessitates multi-voice handling (c2). Finally, the request for 'new' music implies originality, distinguishing it from retrieving existing scores (c3)."
+}

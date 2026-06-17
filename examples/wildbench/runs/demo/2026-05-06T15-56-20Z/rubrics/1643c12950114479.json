@@ -1,0 +1,37 @@
+{
+  "task_id": "1643c12950114479",
+  "input_hash": "sha256:079c623fc08fff3f7bc43b822d06b64c06ce0876330c14c700375d795a536efc",
+  "input_excerpt": "stylize this thing properly. rework this header thing, since all the topics is already in the body... we are not organization, we just a site of eco-awareness situation, so you can propably remove all",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Output is a single, self-contained HTML file",
+      "pass": "The response consists of exactly one code block containing a complete HTML document (including <html>, <head>, and <body> tags) with embedded CSS/JS, requiring no external files.",
+      "fail": "The response provides multiple files, references external CSS/JS files, or fails to provide a complete HTML structure."
+    },
+    {
+      "id": "c2",
+      "criterion": "Removal of organizational contact information",
+      "pass": "The output contains no contact information sections (e.g., physical address, phone number, email links, or 'Contact Us' headers).",
+      "fail": "The output retains any contact information fields or sections from the implied original structure or adds new ones."
+    },
+    {
+      "id": "c3",
+      "criterion": "Inclusion of eco-themed content in topic sections",
+      "pass": "The body of the HTML contains distinct sections or elements labeled as environmental topics, each filled with generated text related to ecology, sustainability, or environmental awareness.",
+      "fail": "The topic sections are empty, contain placeholder text (e.g., 'Lorem Ipsum'), or contain text unrelated to environmental themes."
+    },
+    {
+      "id": "c4",
+      "criterion": "Implementation of expandable/collapsible functionality",
+      "pass": "The HTML includes functional interactive elements (using details/summary tags, JavaScript, or CSS targets) that allow users to expand and collapse the content of the environmental topics.",
+      "fail": "All topic content is statically visible without any mechanism to hide or expand it, or the interactive elements provided are non-functional."
+    }
+  ],
+  "rubric_hash": "sha256:0c5d0a0e91c0adcd551b43d52fe650d2ddcb688d019ba918c5e290c045a93e11",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests a single-page solution ('just from one single page'), necessitating the check for a self-contained HTML file. It specifically asks to remove 'contact info etc.' because the entity is not an organization, driving the criterion on removing contact details. It demands filling 'Environmental Topics' with 'eco-friendly dogma', requiring the presence of relevant thematic text. Finally, it asks for topics to be 'expanded or something', which implies an interactive UI pattern like accordions or collapsible sections, driving the functionality criterion."
+}

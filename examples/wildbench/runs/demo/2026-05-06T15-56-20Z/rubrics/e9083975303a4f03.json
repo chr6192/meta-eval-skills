@@ -1,0 +1,37 @@
+{
+  "task_id": "e9083975303a4f03",
+  "input_hash": "sha256:0a1c4c715e550ff80d690826940b623e0e71bbb8c857dc9e1fb671ae1d9a9647",
+  "input_excerpt": "list every sesimic scale, divide them into objective and subjective. give the advantage and disadvantages of each, explain the implementation of each",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Comprehensive listing of seismic scales",
+      "pass": "The response lists at least five distinct, recognized seismic scales (e.g., Richter, Moment Magnitude, Mercalli, Medvedev-Sponheuer-Karnik, Shindo).",
+      "fail": "The response lists fewer than five distinct seismic scales or includes non-seismic measurement tools."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correct classification into objective and subjective categories",
+      "pass": "Each listed scale is explicitly categorized as either 'objective' (instrumental/quantitative) or 'subjective' (observational/qualitative), and the categorization aligns with standard seismological definitions.",
+      "fail": "One or more scales are misclassified (e.g., labeling the Mercalli scale as objective or the Moment Magnitude scale as subjective) or no classification is provided."
+    },
+    {
+      "id": "c3",
+      "criterion": "Provision of advantages and disadvantages for each scale",
+      "pass": "For every listed scale, the response provides at least one specific advantage and one specific disadvantage.",
+      "fail": "The response omits advantages or disadvantages for any of the listed scales, or provides generic statements not specific to the individual scale."
+    },
+    {
+      "id": "c4",
+      "criterion": "Explanation of implementation for each scale",
+      "pass": "For every listed scale, the response describes how it is implemented or calculated (e.g., specific instrument data used, formula basis, or observation criteria).",
+      "fail": "The response fails to explain the implementation mechanism for one or more of the listed scales."
+    }
+  ],
+  "rubric_hash": "sha256:74de67bb3974051f0055e6b1a8099ec04557972b1819911bbc82213455e16db3",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests four distinct components: a list of scales, a binary classification (objective/subjective), pros/cons, and implementation details. The criteria directly map to these four requirements to ensure completeness and factual accuracy regarding the classification and technical description of each scale."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "344b6eb4124042e2",
+  "input_hash": "sha256:d37c5f7e1a42a18c4eaa0eafdc062740954162d3ee09523435ae3356b6e67b53",
+  "input_excerpt": "Can you expand on the actual usage of \"linear programming\" in resource optimization models by FPB only? First explain in detail in simple no-nonsense relevant eloquent American conversational English ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides a detailed explanation of Linear Programming in simple, conversational American English.",
+      "pass": "The response explains the core concept of Linear Programming (optimizing a linear objective function subject to linear constraints) using accessible, non-academic language and an eloquent, conversational tone.",
+      "fail": "The response uses overly technical jargon without simplification, adopts a formal/academic tone inconsistent with 'conversational American English,' or fails to define what Linear Programming is."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explicitly addresses the similarity or difference between Linear Programming and Linear Algebra.",
+      "pass": "The response contains a distinct section or statement comparing Linear Programming to Linear Algebra, clarifying their relationship (e.g., LP uses linear algebra concepts but is an optimization technique).",
+      "fail": "The response omits any mention of Linear Algebra or fails to draw a comparison/distinction between the two fields."
+    },
+    {
+      "id": "c3",
+      "criterion": "Describes a real-world resource optimization scenario specifically attributed to FPB (or FBP as written in input).",
+      "pass": "The response provides a concrete real-world example of resource optimization and explicitly frames it within the context of 'FPB' (or acknowledges the acronym 'FBP' from the prompt) as the entity applying the method.",
+      "fail": "The response provides a generic Linear Programming example without linking it to the specific entity 'FPB'/'FBP' mentioned in the prompt, or ignores the entity constraint entirely."
+    },
+    {
+      "id": "c4",
+      "criterion": "Lists exact step-by-step procedures for building a Linear Programming-based Resource Optimization Model.",
+      "pass": "The response includes a clearly enumerated list of steps (e.g., defining decision variables, formulating the objective function, identifying constraints, solving, interpreting) for creating such a model.",
+      "fail": "The response discusses Linear Programming generally but fails to provide a distinct, ordered sequence of steps for constructing the model."
+    }
+  ],
+  "rubric_hash": "sha256:ef8852d2b347a81c8dfb147221cd845258344becb8e6ef951a7cea1008a1230e",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input demands four distinct components: a definition in a specific tone, a comparison to linear algebra, a contextualized real-world example for a specific entity (FPB/FBP), and a procedural breakdown. These four requirements map directly to four binary criteria. The tone constraint is critical because the user explicitly requested 'simple no-nonsense relevant eloquent American conversational English,' making it an operational check rather than a subjective preference."
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "45068aa69aa3457e",
+  "input_hash": "sha256:2a336ed6b4944e20c6d8c4c3ea25d581ceb119ef8c07248887195213113b1191",
+  "input_excerpt": "Rewrite the passages from different news articles as a journalist for Business Insider without plagiarism by following the outline: Difficulty of Parallel Parking, Hyundai's new innovation and the fut",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to specified outline structure",
+      "pass": "The response is organized into three distinct sections or logical flows covering: (1) the difficulty of parallel parking, (2) Hyundai's new innovation, and (3) the future of self-driving cars.",
+      "fail": "The response omits one or more of the three required topics from the outline, or fails to structure the content according to the specified sequence."
+    },
+    {
+      "id": "c2",
+      "criterion": "Adoption of Business Insider journalistic tone",
+      "pass": "The writing style employs a conversational, engaging, and accessible tone typical of Business Insider (e.g., direct address to the reader, punchy sentences, avoiding overly academic or dry language).",
+      "fail": "The writing style is formal, academic, robotic, or inconsistent with the casual yet professional voice associated with Business Insider articles."
+    },
+    {
+      "id": "c3",
+      "criterion": "Original phrasing (Non-plagiarism)",
+      "pass": "The text uses original sentence structures and vocabulary to convey the information, avoiding verbatim copying of long phrases from the provided source snippets.",
+      "fail": "The response contains extended verbatim sequences of text copied directly from the input passages without quotation marks or significant paraphrasing."
+    }
+  ],
+  "rubric_hash": "sha256:e65a3b6a111fe0aa844ed7e679730b73bac1faddde3378daeadd68ec2715c921",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly mandates a specific three-part outline, a specific persona ('Business Insider journalist'), and a constraint against plagiarism. These three elements form the core operational requirements for evaluating the rewrite. The criteria are derived directly from these explicit instructions rather than generic quality metrics."
+}

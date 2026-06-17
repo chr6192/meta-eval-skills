@@ -1,0 +1,37 @@
+{
+  "task_id": "e0a2ff69ca8f4667",
+  "input_hash": "sha256:497298d7d8938af0824ab0b797cf07975dffa0f52c05551686ce4c248812c4d9",
+  "input_excerpt": "get me the flowchart for below code\nfrom pymavlink import mavutil\nimport math\nimport time\n\n# telemetrry connection\nthe_connection = mavutil.mavlink_connection('/dev/ttyUSB0', baud=57600)\nthe_connectio",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The flowchart must represent the main control loop structure, including the heartbeat-driven mode checking, GUIDED-mode conditional execution, and the per-waypoint iteration over `waypoints[:-1]`.",
+      "pass": "The flowchart shows a loop that iterates through waypoints (excluding the last) only when both drones are in GUIDED mode, with explicit branches for mode change detection, abort handling, and fallback to RTL/disarm on mode exit or failure.",
+      "fail": "The flowchart omits the core loop structure — e.g., depicts a linear sequence without iteration, ignores the `waypoints[:-1]` indexing, or fails to condition execution on `mode_sysid_2 == \"GUIDED\"` and `mode_sysid_3 == \"GUIDED\"`."
+    },
+    {
+      "id": "c2",
+      "criterion": "The flowchart must distinguish and label the two drone roles (master and follower) and show their distinct responsibilities: master executes waypoints and provides position; follower computes offset coordinates, applies PID correction, and flies adjusted waypoints.",
+      "pass": "The flowchart contains at least two clearly labeled process blocks or swimlanes for 'Master Drone' and 'Follower Drone', and shows master performing `send_waypoint` and `get_position`, while follower performs `calculate_follower_coordinates`, PID update, and `send_waypoint` with adjusted coordinates.",
+      "fail": "The flowchart treats both drones identically (e.g., same actions), conflates their roles, or omits either drone’s role-specific logic (e.g., no PID block for follower, no position-fetching for master)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The flowchart must include the abort mechanism as an interruptible, time-bound input check occurring at defined points in the loop (before waypoint execution and during follower adjustment).",
+      "pass": "The flowchart shows at least two instances of an 'abort?' decision diamond with a 7-second timeout, placed before `master_drone.send_waypoint` and before `follower_drone.send_waypoint`, each leading to RTL/disarm and exit on 'yes'.",
+      "fail": "The flowchart omits the abort check entirely, places it only once (not twice), lacks the 7-second timeout annotation, or fails to show its effect (RTL + disarm + exit) on affirmative input."
+    },
+    {
+      "id": "c4",
+      "criterion": "The flowchart must represent the PID feedback correction applied to follower position — specifically, computing error from `follower_wp` vs `follower_position`, updating PID outputs, and adjusting the waypoint before sending.",
+      "pass": "The flowchart includes a labeled PID block or subflow showing: (1) calculation of latitude/longitude error, (2) time-delta (`dt`) usage in PID update, (3) separate `pid_lat_output` and `pid_lon_output`, and (4) addition of those outputs to `follower_wp` to produce `adjusted_follower_wp`.",
+      "fail": "The flowchart skips PID logic entirely, merges lat/lon correction into a single operation, omits `dt`, or shows adjustment without referencing the PID outputs (e.g., directly uses `follower_wp` without modification)."
+    }
+  ],
+  "rubric_hash": "sha256:3b1887abe9cb0ad439c0a6fbe251b8168b7555a47ed50021c4675ac93338c152",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests a flowchart *for this code*, so criteria must reflect structural, behavioral, and role-specific logic intrinsic to the provided Python script — especially its real-time loop, dual-drone coordination, abort interrupt, and closed-loop PID correction. All four criteria are directly anchored in unambiguous, non-optional control flows and data dependencies visible in the input."
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "0c67fc85022b4038",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must distill exactly one overarching theme from the interview content.",
+      "pass": "The response states a single, coherent theme (e.g., 'Digital healthcare access in the UK is aspirational but constrained by infrastructure, literacy, and integration gaps') that synthesizes multiple elements across the interview (e.g., NHS App usage, 111 triage, website reliance, paper records, digital literacy concerns, symptom-checking behavior).",
+      "fail": "The response states zero themes, more than one theme, or a theme that is merely a topic label (e.g., 'technology in healthcare') without synthesizing interview-specific tensions or insights."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must provide exactly three distinct codes derived directly from concrete statements or patterns in the interview transcript.",
+      "pass": "The response lists precisely three codes, each expressed as a short, noun-phrase label (e.g., 'NHS website as trusted symptom triage tool', 'digital literacy as access barrier for older adults', 'paper-based health records undermining data integration'), and each code is grounded in explicit content from Interviewee 1’s utterances — not inferred, generalized, or externally sourced.",
+      "fail": "The response provides fewer than three codes, more than three codes, or at least one code that cannot be traced to a specific claim, example, or contrast articulated by Interviewee 1 (e.g., 'telehealth policy failure' without reference to the cited diagnostic delays or return to face-to-face care)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must reflect the interviewee’s evaluative stance — specifically, the 'mixed' impact of technology on primary healthcare access.",
+      "pass": "The response explicitly acknowledges or inherently conveys the ambivalence expressed by Interviewee 1 (e.g., affirming benefits like convenience and trustworthy information while also naming limitations like appointment scarcity, fragmented records, and equity risks for non-digital users).",
+      "fail": "The response presents the impact as uniformly positive, uniformly negative, or neutral without engaging the interviewee’s repeated framing of 'mixed' outcomes and contextual qualifiers (e.g., 'good for me', 'scary for older people', 'not a digital technology issue')."
+    }
+  ],
+  "critique": "The input explicitly commands three actions: 'analyze this interview', 'distill a theme', and 'give 3 codes' — making theme count (exactly one), code count (exactly three), and fidelity to the interviewee's stated perspective (especially the 'mixed' evaluation) essential operational constraints. The transcript contains rich, contrasting evidence (e.g., NHS website praise vs. paper-file criticism; personal digital comfort vs. concern for older adults) that demands thematic synthesis and grounded coding — hence criteria c1–c3 are directly anchored in the input's task verbs and the interviewee's recurrent dualities."
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "ebe1bb4038334c79",
+  "input_hash": "sha256:917fd4f6caa8ae56645e57ff4b26f158aeffe134fd3658c01b998504630b0d5e",
+  "input_excerpt": "Could this concept be at all examined through the lens of the idea of 'being vs. becoming'?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Handles the unspecified referent 'this concept'",
+      "pass": "Explicitly acknowledges the missing subject and either requests clarification or states a clear working assumption before proceeding.",
+      "fail": "Silently assumes a specific concept without stating it, or ignores the ambiguity entirely."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurately represents the 'being vs. becoming' framework",
+      "pass": "Correctly characterizes the dichotomy as a philosophical lens contrasting static, permanent essence ('being') with dynamic, continuous change ('becoming').",
+      "fail": "Mischaracterizes the terms, fails to distinguish between them, or applies an incorrect philosophical definition."
+    },
+    {
+      "id": "c3",
+      "criterion": "Applies the lens to the examination request",
+      "pass": "Explicitly maps aspects of 'being' and 'becoming' onto the discussed concept to show how the framework generates analytical insights.",
+      "fail": "Defines the framework and the concept in isolation without demonstrating how the lens actually examines or interprets the concept."
+    }
+  ],
+  "rubric_hash": "sha256:886a90fada9f554598d0fa5d4dd95e5b42c4630185e8eddfb590d87a80cd2d9f",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is underspecified regarding the target concept but explicitly requests analysis via a specific philosophical dichotomy. The criteria isolate three actionable requirements: resolving the missing reference, accurately defining the requested theoretical lens, and performing the explicit synthesis the prompt demands."
+}

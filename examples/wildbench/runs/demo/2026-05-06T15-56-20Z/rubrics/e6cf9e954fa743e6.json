@@ -1,0 +1,37 @@
+{
+  "task_id": "e6cf9e954fa743e6",
+  "input_hash": "sha256:0c0a937267c0ad9a71f470c39dd30850e8588c8c2d0c12f528e491f440ff2bda",
+  "input_excerpt": "Segment these 50 topics into Attention, Interest, Desire, Action (AIDA) as per their search intent and provide 1-2 keywords for each topic idea",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Completeness of topic coverage",
+      "pass": "The response provides a classification and keywords for exactly 50 distinct topics, matching the count specified in the input.",
+      "fail": "The response addresses fewer or more than 50 topics, or fails to provide an entry for every topic implied by the input list."
+    },
+    {
+      "id": "c2",
+      "criterion": "Valid AIDA categorization",
+      "pass": "Every topic is assigned to exactly one of the four specified categories: Attention, Interest, Desire, or Action.",
+      "fail": "Any topic is left unclassified, assigned to multiple categories, or assigned to a category outside the specified AIDA framework (e.g., 'Awareness' or 'Retention')."
+    },
+    {
+      "id": "c3",
+      "criterion": "Keyword quantity constraint",
+      "pass": "Each of the 50 topics is accompanied by exactly 1 or 2 keywords.",
+      "fail": "Any topic is associated with 0 keywords or more than 2 keywords."
+    },
+    {
+      "id": "c4",
+      "criterion": "Keyword relevance to search intent",
+      "pass": "The provided keywords are semantically relevant to the assigned topic and reflect the search intent typical of the assigned AIDA stage.",
+      "fail": "The keywords are unrelated to the topic, generic stop-words, or clearly mismatched with the search intent of the assigned AIDA stage (e.g., transactional keywords for an Awareness stage topic)."
+    }
+  ],
+  "rubric_hash": "sha256:8ef152bca3f1f4518abb287c74ce53bbd86c1e604481cd5100cfe595d57624f5",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly demands three structural constraints: processing exactly 50 items, mapping them to a specific 4-value enum (AIDA), and generating a bounded list of keywords (1-2) per item. The criteria directly enforce these counts and categorical constraints. The fourth criterion addresses the qualitative requirement of 'search intent,' ensuring the keywords align with the psychological stage assigned."
+}

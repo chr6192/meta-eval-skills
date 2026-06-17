@@ -1,0 +1,37 @@
+{
+  "task_id": "76395e508310482f",
+  "input_hash": "sha256:e5093d0c32f6a8090abd9fbfe800b5e9c129af08fdc63209ff703c6afcdec526",
+  "input_excerpt": "COLGATE-PALMOLIVE COMPANY\n\n2018A\t2019A\t2020A\t2021A\t2022A\t2023E\t2024E\nIncome Statement\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\nRevenue\t15,544.0 \t15,693.0 \t16,471.0 \t17,421.0 \t17,967.0 \t18,638.0 \t19,334.0 \nCOGS \t6,338.0 \t6,416.",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct identification of the subject entity",
+      "pass": "The response explicitly identifies the company as Colgate-Palmolive Company.",
+      "fail": "The response fails to identify the company or identifies it incorrectly."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurate extraction of reported Revenue figures",
+      "pass": "All Revenue figures cited in the response match the values provided in the input table for the corresponding years (e.g., 2018A: 15,544.0).",
+      "fail": "At least one Revenue figure cited in the response does not match the corresponding value in the input table."
+    },
+    {
+      "id": "c3",
+      "criterion": "Accurate extraction of reported COGS figures",
+      "pass": "All Cost of Goods Sold (COGS) figures cited in the response match the values provided in the input table for the corresponding years (e.g., 2018A: 6,338.0).",
+      "fail": "At least one COGS figure cited in the response does not match the corresponding value in the input table."
+    },
+    {
+      "id": "c4",
+      "criterion": "Correct distinction between Actual and Estimated data",
+      "pass": "The response correctly labels or treats years 2018-2022 as Actuals (A) and years 2023-2024 as Estimates (E) if such a distinction is made or relevant to the output.",
+      "fail": "The response mislabels Actual years as Estimates, or Estimate years as Actuals, or fails to distinguish them when the context requires it."
+    }
+  ],
+  "rubric_hash": "sha256:f90eb1329151cf78cd3e1bb160529bf59cd470bf64f2ededa023bbaa1c5e6d7a",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a truncated financial table for Colgate-Palmolive. Since the specific question prompt is missing from the input block, the criteria focus on the fundamental integrity of any analysis derived from this data: correctly identifying the entity, accurately transcribing the primary top-line metrics (Revenue and COGS) which are fully visible, and respecting the temporal nature of the data (Actuals vs Estimates). These are intrinsic requirements for any valid interaction with this specific dataset."
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "7d90492c15d644fa",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Specifies at least one valid gear ratio (chainring teeth ÷ sprocket teeth) using only prime or odd-numbered integers for both chainring and sprocket.",
+      "pass": "The response includes at least one numeric gear ratio explicitly computed as a quotient where both numerator (chainring) and denominator (sprocket) are stated to be prime or odd integers.",
+      "fail": "No gear ratio is provided, or every presented ratio uses at least one even non-prime number (e.g., 44t chainring or 16t sprocket) without justification that it satisfies 'prime or odd-numbered' — and the input requires both components to be prime *or* odd."
+    },
+    {
+      "id": "c2",
+      "criterion": "Justifies optimality of the proposed gear ratio(s) with respect to professional fixed gear criterium racing constraints.",
+      "pass": "The response explicitly links the proposed gear ratio(s) to at least one defining demand of professional fixed gear criterium racing (e.g., rapid acceleration out of corners, high cadence sustainability on short laps, no gear shifting, track surface and lap length implications).",
+      "fail": "No justification ties the gear ratio(s) to the specific competitive context of professional fixed gear criterium racing; mentions of 'optimal' or 'best' are unsupported by domain-specific racing requirements."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between 'prime' and 'odd-numbered' as separate admissible categories for chainrings and sprockets.",
+      "pass": "The response acknowledges that 'prime or odd-numbered' is a disjunctive constraint (i.e., a component qualifies if it is prime *or* odd — not necessarily both), and at least one example uses an odd non-prime (e.g., 9t, 15t, 21t) or clarifies this interpretation.",
+      "fail": "The response treats 'prime or odd-numbered' as if it requires primality exclusively (e.g., only uses 11t, 13t, 17t), or conflates the two categories without recognizing odd composites (e.g., 9, 15, 21, 25, 27) as explicitly permitted by the input."
+    }
+  ],
+  "critique": "The input mandates gear ratios built *exclusively* from chainrings and sprockets that are either prime *or* odd — a disjunctive numerical constraint requiring explicit handling of odd composites. It also demands 'optimal' be grounded in the narrow, high-intensity context of professional fixed-gear criterium racing (not general road or track cycling), necessitating domain-specific justification. Finally, 'determine and describe' requires both computation and explanatory reasoning — not just listing numbers."
+}

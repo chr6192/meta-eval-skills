@@ -1,0 +1,34 @@
+{
+  "n_total": 100,
+  "n_ok": 32,
+  "n_schema_fail": 0,
+  "n_isolation_violation": 0,
+  "n_llm_error": 68,
+  "isolation_mode": "strict",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "judge_model": "qwen3.6-plus",
+  "rubric_min_criteria": 2,
+  "rubric_max_criteria": 5,
+  "rejected_examples_first_5": [
+    {
+      "task_id": "df80fe35b4b544b4",
+      "reason": "llm_error: RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "task_id": "f4b525741dd84c5b",
+      "reason": "llm_error: RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "task_id": "0e9f6c070b0a468a",
+      "reason": "llm_error: RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "task_id": "ffd2d963a4e542f7",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "task_id": "c21e31fe2be34a07",
+      "reason": "llm_error: RemoteDisconnected: Remote end closed connection without response"
+    }
+  ]
+}

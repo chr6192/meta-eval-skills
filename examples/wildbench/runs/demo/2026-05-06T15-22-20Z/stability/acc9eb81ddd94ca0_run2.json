@@ -1,0 +1,30 @@
+{
+  "task_id": "acc9eb81ddd94ca0",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Explicitly states the purpose of the research article.",
+      "pass": "Contains a sentence or clause that directly articulates the purpose (e.g., 'This study aims to...', 'The purpose of this work is to...') and links it to spatially distributing coastal infrastructure vulnerability using the CVI in Kuşadası-Selçuk.",
+      "fail": "Does not contain any statement that explicitly names the purpose of the article; purpose is implied, omitted, or conflated with background or motivation."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explicitly defines the scope of the research article.",
+      "pass": "Specifies the geographical boundaries (Kuşadası-Selçuk), the analytical unit (coastal infrastructure), the methodological scope (CVI-based spatial distribution), and excludes or delimits non-covered elements (e.g., non-coastal infrastructure, non-spatial CVI applications, other regions).",
+      "fail": "Fails to name Kuşadası-Selçuk as the study area, omits infrastructure as the focal entity, or does not constrain analysis to spatial CVI application — e.g., scope is global, unspecified, or limited only to physical coastline without infrastructure layers."
+    },
+    {
+      "id": "c3",
+      "criterion": "Identifies a specific scientific innovation relative to prior CVI-based work.",
+      "pass": "States a novel contribution that directly addresses the input’s stated gap — namely, moving beyond line-based CVI to spatial (polygon-level) integration of infrastructure categories (build-up, natural environment, socio-economic) with CVI vulnerability classes (1–5) — and attributes this advancement to the present study.",
+      "fail": "Does not name any innovation, or names an innovation unrelated to the input’s core gap (e.g., 'uses new satellite data' or 'applies CVI to Turkey' without addressing infrastructure spatialization or polygon-variable integration)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Contrasts the study with prior work by highlighting at least one concrete difference in focus, method, or output.",
+      "pass": "Includes a direct comparison stating how this work differs from typical CVI studies — specifically referencing the input’s claim that most prior research determines vulnerability 'only along a line', whereas this study enables spatial (area-based) vulnerability assessment for infrastructure types across CVI classes.",
+      "fail": "Contains no comparative language (e.g., 'unlike previous studies...', 'in contrast to...', 'whereas existing approaches...'), or the comparison is generic (e.g., 'this study is more detailed') without anchoring to the line-vs-polygon, infrastructure-specific, or CVI-class-integrated distinction made in the input."
+    }
+  ],
+  "critique": "The input explicitly instructs completion of the introduction 'including purpose, scope, scientific innovation, and differences from other studies' — four discrete, mandatory components. Each criterion maps one-to-one to these required sections, and all are constrained by domain-specific content already provided: Kuşadası-Selçuk as location, CVI variables split into line/polygon types, infrastructure categories stratified by CVI class, and the central critique that prior CVI work is line-restricted. No criterion imports external expectations; all are operationally verifiable via presence/absence and fidelity to these anchored specifications."
+}

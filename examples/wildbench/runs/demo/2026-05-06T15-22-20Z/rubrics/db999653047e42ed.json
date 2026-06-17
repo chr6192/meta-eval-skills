@@ -1,0 +1,37 @@
+{
+  "task_id": "db999653047e42ed",
+  "input_hash": "sha256:994c818f8ddf6b983091dfb2d9739ae503ce53e57d62769707122623ec6a6253",
+  "input_excerpt": "give me two drugs adjuvant for CRF (chronic renal failure) and their classes of these drugs then for each one of them do the  (indications, how are usually administered, the approximate drug's half-li",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response names exactly two drugs adjuvant for CRF (chronic renal failure).",
+      "pass": "Exactly two distinct drug names are explicitly stated as adjuvant for CRF (e.g., 'erythropoietin' and 'calcitriol'); no more, no fewer; both must be plausibly used in CRF management per standard clinical guidelines.",
+      "fail": "Fewer than two or more than two drugs are named, or at least one named drug is not recognized as adjuvant in CRF (e.g., 'metformin' or 'atorvastatin' without qualification as off-label/unconventional), or no drug names are provided."
+    },
+    {
+      "id": "c2",
+      "criterion": "For each of the two named drugs, the response specifies its pharmacologic class.",
+      "pass": "Both drugs have a clearly stated, accurate pharmacologic class (e.g., 'erythropoietin-stimulating agent', 'vitamin D analog') adjacent to or unambiguously assigned to that drug.",
+      "fail": "At least one drug lacks a stated class, or a class is misattributed (e.g., labeling calcitriol as a 'bisphosphonate'), or the class is vague/nonstandard (e.g., 'a kidney drug') without accepted pharmacologic terminology."
+    },
+    {
+      "id": "c3",
+      "criterion": "For each drug, the response provides all seven specified subtopics: indications, usual administration route, approximate half-life, implications of that half-life, metabolism site and mechanism, drug-drug interactions, elimination route, common adverse reactions, and pregnancy contraindication status with rationale.",
+      "pass": "For each drug, all eight elements are present and labeled or contextually identifiable: (1) indications, (2) usual administration route, (3) approximate half-life (with units), (4) implications of that half-life, (5) metabolism site and how, (6) drug-drug interactions, (7) elimination route, (8) common adverse reactions, (9) pregnancy contraindication status and why — i.e., exactly nine subtopics as enumerated by the input's nested structure (note: 'how are usually administered' = administration route; 'what implications does this have' refers to half-life; 'is there drugs contraindicated in pregnancy and why' is a single compound subtopic asking for pregnancy contraindication status + rationale).",
+      "fail": "For at least one drug, any one of the nine required subtopics is entirely missing, conflated with another, or presented without the required specificity (e.g., half-life given without units, or pregnancy contraindication stated without rationale)."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response separates information by drug and maintains parallel structure across the two drugs for all required subtopics.",
+      "pass": "Information for Drug A and Drug B are distinctly demarcated (e.g., via headings, bullet groups, or clear sentence subjects), and every required subtopic appears once per drug in consistent order or grouping — no cross-mixing (e.g., half-life of Drug A followed by indications of Drug B).",
+      "fail": "Subtopic content for the two drugs is intermingled without clear attribution (e.g., 'half-life is 4–6 h; indications include anemia management' without specifying which drug), or at least one subtopic appears for only one drug and is omitted for the other without explicit justification."
+    }
+  ],
+  "rubric_hash": "sha256:acadb266adafddc2fb2cdf30b52d722aed963d23328bfc42cff257274138971d",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates two specific drugs, their classes, and a fixed nine-element clinical profile per drug — demanding exact count, correct classification, exhaustive subtopic coverage, and structural separation. These four criteria directly enforce those explicit, non-negotiable structural and content requirements."
+}

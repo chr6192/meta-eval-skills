@@ -1,0 +1,37 @@
+{
+  "task_id": "7d90492c15d644fa",
+  "input_hash": "sha256:9c88a560f3c5be6e80211fe3ab32193ee716ad212439c08172176ecd0930349d",
+  "input_excerpt": "Determine and describe optimal gear ratios using prime or odd-numbered chainrings and rear sprockets for professional fixed gear criterium racing.",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to component constraints (prime/odd numbers)",
+      "pass": "The response explicitly specifies chainring and/or sprocket tooth counts that are strictly prime or odd numbers.",
+      "fail": "The response suggests gear combinations involving even numbers that are not prime (e.g., 48, 50, 16) or fails to specify tooth counts that allow verification of this constraint."
+    },
+    {
+      "id": "c2",
+      "criterion": "Contextual relevance to fixed-gear criterium racing",
+      "pass": "The response discusses gear ratio implications specific to the demands of criterium racing (e.g., acceleration out of corners, maintaining momentum in a pack, top speed on short straights).",
+      "fail": "The response provides generic fixed-gear advice unrelated to racing dynamics (e.g., commuting, track standing) or ignores the specific physical demands of a criterium format."
+    },
+    {
+      "id": "c3",
+      "criterion": "Provision of specific optimal ratios or combinations",
+      "pass": "The response identifies specific numerical gear ratios or concrete chainring-sprocket pairings recommended as 'optimal'.",
+      "fail": "The response only provides abstract theory or formulas without recommending specific numerical values or combinations for the stated use case."
+    },
+    {
+      "id": "c4",
+      "criterion": "Justification of optimality",
+      "pass": "The response explains why the suggested ratios are considered optimal, linking the mechanical advantage to rider performance in a race scenario.",
+      "fail": "The response lists gear ratios without providing any reasoning or justification for why they are suitable for professional-level competition."
+    }
+  ],
+  "rubric_hash": "sha256:0b60d694cba7cad84ff10e0d0689573a5803356a546691ce7221ad5b4d5e13cb",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input imposes three distinct constraints: the domain (professional fixed-gear criterium racing), the hardware restriction (prime/odd-numbered teeth), and the action (determine and describe optimal ratios). The criteria are derived directly from these: c1 checks the hardware restriction, c2 checks the domain specificity, c3 checks that a determination (specific numbers) was made, and c4 checks that a description/justification was provided."
+}

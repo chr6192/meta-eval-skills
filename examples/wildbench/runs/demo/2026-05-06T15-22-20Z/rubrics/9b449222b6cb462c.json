@@ -1,0 +1,31 @@
+{
+  "task_id": "9b449222b6cb462c",
+  "input_hash": "sha256:b47d490f3a54ce0d4db2c8c2aab2b6881b754850d03a97576a0b97855776989a",
+  "input_excerpt": "Banking, Fraud detecting, Financial analytics, Customer behavior analytics, Risk management, Accounting, Payments, Insurtech, Trading Instruments. Use your knolege in that and write down 3 more sequen",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response contains exactly three distinct, non-redundant sequences.",
+      "pass": "The response lists precisely three sequences, each separated by punctuation or line breaks, and no two sequences are identical or trivial rewordings of each other (e.g., 'Fraud detection' vs. 'Fraud detecting' counts as redundant).",
+      "fail": "The response contains fewer than three sequences, more than three sequences, or at least two sequences that are identical or differ only by trivial morphological variation (e.g., verb form, pluralization, or spacing)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each sequence is composed solely of terms semantically aligned with the domains listed in the input.",
+      "pass": "All three sequences consist exclusively of words or phrases that denote concepts plausibly belonging to at least one of the input domains: Banking, Fraud detecting, Financial analytics, Customer behavior analytics, Risk management, Accounting, Payments, Insurtech, or Trading Instruments (e.g., 'credit scoring', 'AML monitoring', 'policy lapse prediction').",
+      "fail": "At least one sequence contains a term or phrase that cannot be reasonably mapped to any of the nine input domains (e.g., 'quantum computing', 'crop yield forecasting', 'social media sentiment', or proper nouns like 'Visa Inc.')."
+    },
+    {
+      "id": "c3",
+      "criterion": "Each sequence is grammatically and orthographically consistent with the input’s style (noun phrase or compound noun, no verbs, no full sentences).",
+      "pass": "All three sequences follow the same syntactic pattern as the input items: multi-word noun phrases or compound nouns (e.g., 'Real-time transaction monitoring'), with no finite verbs, no articles ('a', 'the'), no prepositional phrases introducing unrelated concepts, and no spelling errors (e.g., 'knolege' in input is a typo but not a model constraint; responses must use correct spelling).",
+      "fail": "At least one sequence contains a finite verb (e.g., 'detects fraud'), an article ('the risk modeling'), a prepositional phrase that introduces a domain not in the input (e.g., 'for healthcare compliance'), or a spelling error (e.g., 'frauad detection')."
+    }
+  ],
+  "rubric_hash": "sha256:4a36a4a47dc54412fc65d093d4aead0040e839f4a47c14a09a03921b83f8fa78",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests '3 more sequences' using a list of domain-aligned noun phrases as exemplars; this demands exact count, domain fidelity, and stylistic consistency — all directly inferable from the input's phrasing, lexical choices, and structural pattern."
+}

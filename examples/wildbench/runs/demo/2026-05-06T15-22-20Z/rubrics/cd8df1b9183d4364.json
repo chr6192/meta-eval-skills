@@ -1,0 +1,37 @@
+{
+  "task_id": "cd8df1b9183d4364",
+  "input_hash": "sha256:a9818b4686a5c97ee2f6581475ef415bf5781270c169d767fca9f6026dc931ca",
+  "input_excerpt": "Write a single-idea 300 word essay in polished academic language Using Complex vocabulary and sentence structures, including varied punctuation and transition words and Tone must be active (present), ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The essay explicitly engages Chandra Talpade Mohanty’s conceptual framework (e.g., critique of Western feminism, 'Third World women' as a homogenizing category, or transnational feminist solidarity) in analyzing *Women at Point Zero*.",
+      "pass": "The essay names or clearly alludes to at least one core concept from Mohanty’s 'Under Western Eyes' or related scholarship (e.g., 'discursive colonization', 'feminist solidarity', 'power/knowledge regimes', 'category of 'woman'') and applies it to the novel’s themes, characters, or narrative structure.",
+      "fail": "The essay makes no reference—explicit or unambiguously implicit—to any distinctive theoretical concept, argument, or terminology associated with Mohanty’s work; instead, it discusses the novel using generic feminist, literary, or moral terms without anchoring in her specific critique."
+    },
+    {
+      "id": "c2",
+      "criterion": "The essay is precisely 300 words long, with word count verified by whitespace-delimited tokenization (excluding leading/trailing whitespace).",
+      "pass": "The essay contains exactly 300 whitespace-separated tokens (words), as counted by splitting on Unicode whitespace and discarding empty strings.",
+      "fail": "The essay contains fewer than 295 or more than 305 whitespace-separated tokens (i.e., outside ±5 word tolerance, which accommodates minor annotation variance but preserves strict adherence to '300 word' requirement)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The essay maintains active present tense throughout all main verbs in independent clauses.",
+      "pass": "Every finite verb in an independent clause (e.g., 'Mohanty argues', 'Firdaus resists', 'the narrative exposes') is inflected in the active present tense; no independent clause uses past, passive, future, or modal-periphrastic constructions for its primary predication.",
+      "fail": "At least one independent clause uses a finite verb in past tense (e.g., 'Mohanty argued'), passive voice (e.g., 'agency is denied'), or non-present modal construction (e.g., 'would reveal', 'must be understood') as its main predicate."
+    },
+    {
+      "id": "c4",
+      "criterion": "The essay avoids lexical repetition: no content word (noun, verb, adjective, adverb) appears more than once unless required by proper nouns, technical terms, or grammatical necessity (e.g., pronouns, articles, prepositions).",
+      "pass": "No content word (excluding pronouns, determiners, conjunctions, prepositions, and auxiliary verbs) occurs more than once; repeated proper nouns (e.g., 'Mohanty', 'Firdaus', 'Women at Point Zero') and discipline-specific unreplaceable terms (e.g., 'transnational', 'hegemony') are permitted.",
+      "fail": "At least one non-proper, non-grammatical content word (e.g., 'oppression', 'power', 'resistance', 'voice') appears two or more times as a standalone lexical item (not as part of a fixed phrase or compound)."
+    }
+  ],
+  "rubric_hash": "sha256:646f69250e6e0d6928776ec15c3b103523d91ccc18930426ea4ae8d20a3a1e6a",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input specifies four non-negotiable formal constraints (300-word length, Mohanty's viewpoint, active present tense, zero lexical repetition) and one stylistic mandate (polished academic language with complex syntax/transition/punctuation) — all of which yield directly verifiable, binary-checkable criteria. The rubric captures the most operationally distinct and high-stakes constraints that admit unambiguous pass/fail judgment without seeing the response."
+}

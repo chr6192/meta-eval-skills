@@ -1,0 +1,37 @@
+{
+  "task_id": "d24c18f859ab4304",
+  "input_hash": "sha256:101049a07a24b9d8c9a494c0d8878d2c7c52b9e20bb073f907fb95ecebc7dffa",
+  "input_excerpt": "The word \"station\" is part of the title of the novel: The swamp station, which means both station and season; space and time. Analyze two or more aspects/scenes of the novel where this dichotomy is ex",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of at least two distinct aspects or scenes",
+      "pass": "The response explicitly identifies and describes at least two separate aspects, scenes, or examples from the novel.",
+      "fail": "The response identifies fewer than two aspects/scenes, or fails to distinguish them as separate entities."
+    },
+    {
+      "id": "c2",
+      "criterion": "Application of the specific 'station/season' and 'space/time' dichotomy",
+      "pass": "For each identified aspect/scene, the response explicitly explains how it exemplifies the dual meaning of 'station' (as both physical station/season and space/time).",
+      "fail": "The response discusses the scenes but fails to connect them to the specific linguistic or conceptual dichotomy (station/season or space/time) provided in the prompt."
+    },
+    {
+      "id": "c3",
+      "criterion": "Synthesis with the novel's general themes",
+      "pass": "The response includes a section or statement that connects the analyzed examples to the broader themes or overall narrative of the novel.",
+      "fail": "The response limits analysis to the specific scenes without extending the discussion to the novel's general context or themes."
+    },
+    {
+      "id": "c4",
+      "criterion": "Integration of class discussion context",
+      "pass": "The response explicitly references or attempts to integrate concepts, themes, or topics attributed to 'class discussions' (e.g., by naming specific theoretical frameworks, prior lectures, or shared class interpretations).",
+      "fail": "The response completely ignores the instruction to relate the analysis to 'what we have been discussing in class,' treating the prompt as a standalone literary analysis."
+    }
+  ],
+  "rubric_hash": "sha256:782401a67ce192ad7795caba57d07399321fc5d9fbb5dfddc76b3636f40df7a7",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requires a multi-part literary analysis. The criteria are derived directly from the explicit constraints: 1) quantity constraint ('two or more aspects'), 2) thematic constraint (must apply the specific 'station/season' dichotomy), 3) scope constraint (relate to the novel in general), and 4) contextual constraint (relate to class discussions). These are binary because an annotator can clearly check if 2+ items are present, if the specific dichotomy is mentioned, if a general synthesis exists, and if class context is referenced."
+}

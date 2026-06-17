@@ -1,0 +1,43 @@
+{
+  "task_id": "7faecb9cf82a4f4c",
+  "input_hash": "sha256:9f7276238ee19b43bc63cb7664912f97cdd6d6c3174cab091a30e4f48508d3ed",
+  "input_excerpt": "write a polished academic paper in more than four thousand words in compact manner using literary theoretical framework of child narrator in adult literature and critical comments verbatim and start s",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Meets the minimum word count requirement",
+      "pass": "The response contains more than 4,000 words.",
+      "fail": "The response contains 4,000 words or fewer."
+    },
+    {
+      "id": "c2",
+      "criterion": "Adheres to the sentence-starting constraint",
+      "pass": "No sentence in the response begins with the words 'This', 'The', or 'As' (case-insensitive).",
+      "fail": "At least one sentence in the response begins with 'This', 'The', or 'As'."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes verbatim critical comments",
+      "pass": "The response includes direct quotations from literary critics or scholars relevant to the topic.",
+      "fail": "The response contains no direct quotations from literary critics or scholars."
+    },
+    {
+      "id": "c4",
+      "criterion": "Applies the specified theoretical framework",
+      "pass": "The response explicitly analyzes the concept of the child narrator in adult literature using recognized literary theoretical terminology and concepts.",
+      "fail": "The response discusses child narrators without employing a distinct literary theoretical framework or relies solely on plot summary."
+    },
+    {
+      "id": "c5",
+      "criterion": "Maintains the specified chronological scope",
+      "pass": "The primary examples and analysis focus on works published after James Joyce's 'A Portrait of the Artist as a Young Man'.",
+      "fail": "The response primarily analyzes 'A Portrait of the Artist as a Young Man' itself or works published prior to it."
+    }
+  ],
+  "rubric_hash": "sha256:3e12f907bb860c5e66049235fc9e4a0a2f7e1f8987d248bfa3f902975eabf728",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies five distinct, operational constraints: a hard word count (>4000), a specific syntactic restriction (no sentences starting with 'This', 'The', 'As'), a content requirement (verbatim critical comments), a theoretical lens (child narrator framework), and a temporal scope (post-Portrait of the Artist). These features are directly translatable into binary pass/fail checks without requiring subjective judgment of 'quality' or 'polish', which are too vague for binary grading."
+}

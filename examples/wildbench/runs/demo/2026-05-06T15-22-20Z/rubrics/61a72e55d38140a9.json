@@ -1,0 +1,37 @@
+{
+  "task_id": "61a72e55d38140a9",
+  "input_hash": "sha256:47cfc632b66ddb44781a7ead076d871017219e9ff8c3d3e46446de30bd01e9f2",
+  "input_excerpt": "Summarize this for me: Central banks are celebrated and castigated in broadly equal measure for the\nactions they have taken (or not taken) to stabilise the financial system and wider\neconomy since cri",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies lender of last resort (LOLR) as the primary focus of the passage.",
+      "pass": "The summary explicitly names 'lender of last resort' or 'LOLR' as the central subject or main analytical focus (e.g., via phrases like 'the passage focuses on LOLR', 'my emphasis is on LOLR', or equivalent unambiguous designation).",
+      "fail": "The summary does not name 'lender of last resort' or 'LOLR' as the primary focus, or misidentifies another concept (e.g., monetary policy, moral hazard, or central bank independence) as the main topic."
+    },
+    {
+      "id": "c2",
+      "criterion": "Captures the core legitimacy challenge posed by LOLR interventions.",
+      "pass": "The summary states that LOLR actions—especially perceived overreach in bailing out insolvent firms—raise questions about the democratic legitimacy and legal boundaries of central banks, linking this to delegation from elected legislatures.",
+      "fail": "The summary omits any reference to legitimacy, democratic accountability, legislative delegation, or the political-economy challenge to central bank authority arising from LOLR use."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes the stigma problem associated with LOLR facilities (e.g., Discount Window).",
+      "pass": "The summary mentions that financial firms avoid using LOLR mechanisms (e.g., bilateral facilities like the Discount Window) due to reputational stigma, and identifies this as a serious practical vulnerability for financial stability.",
+      "fail": "The summary makes no mention of stigma, reluctance to access LOLR facilities, or the operational fragility caused by underuse of formal liquidity backstops."
+    },
+    {
+      "id": "c4",
+      "criterion": "Names at least three of the four conceptual pillars framing the LOLR analysis: time consistency, moral hazard, adverse selection, or fiscal carve-out.",
+      "pass": "The summary explicitly lists or clearly paraphrases at least three of these four terms/concepts as foundational to analyzing LOLR regimes.",
+      "fail": "The summary names fewer than three of the four concepts (time consistency, moral hazard, adverse selection, fiscal carve-out), or conflates/omits them without functional equivalence."
+    }
+  ],
+  "rubric_hash": "sha256:35c4379d8594ad2c4c39a1efdc3f30627f5bb46ab2917205f61110188e000ddd",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense academic excerpt centered on LOLR, explicitly declaring it as the author's focus ('My focus here is lender of last resort'), foregrounding legitimacy as the 'underlying theme', highlighting stigma as a 'serious practical challenge', and structuring analysis around four named conceptual pillars. These four features are salient, non-redundant, and directly demanded by the text for a faithful summary."
+}

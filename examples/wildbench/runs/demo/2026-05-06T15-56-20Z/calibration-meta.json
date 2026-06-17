@@ -1,0 +1,45 @@
+{
+  "calibrated": false,
+  "agreement": {
+    "tpr": 0.159,
+    "tnr": 0.0,
+    "accuracy": 0.159,
+    "n": 63,
+    "confusion": {
+      "TP": 10,
+      "FP": 0,
+      "TN": 0,
+      "FN": 53,
+      "ERR": 17
+    },
+    "tpr_ci_95": [
+      0.075,
+      0.254
+    ],
+    "tnr_ci_95": [
+      0.0,
+      0.0
+    ],
+    "tpr_pass": false,
+    "tnr_pass": false
+  },
+  "stability": {
+    "mean_jaccard": null,
+    "n_sample": 0,
+    "pass": false,
+    "note": "stability data not found; run derive_stability sub-step"
+  },
+  "sanity": {
+    "mean_iou": 0.046,
+    "n": 74,
+    "pass": false
+  },
+  "thresholds": {
+    "agreement": 0.8,
+    "agreement_source": "skills/calibrate/SKILL.md default >=0.8",
+    "stability": 0.7,
+    "stability_source": "skills/calibrate/SKILL.md rubric-stability sub-flow",
+    "sanity": 0.3,
+    "sanity_source": "needs_review: empirical lower-bound; no framework citation"
+  }
+}

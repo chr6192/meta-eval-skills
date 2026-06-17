@@ -1,0 +1,37 @@
+{
+  "task_id": "fb0b52b74f8e479d",
+  "input_hash": "sha256:2e5d3e9b66a5b92c3a70915b71826ef2e71a39ab1e70ef7ae9e91698078467b6",
+  "input_excerpt": "Bracket Labels\nClause Level\nS - simple declarative clause, i.e. one that is not introduced by a (possible empty) subordinating conjunction or a wh-word and that does not exhibit subject-verb inversion",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The output must be a single, fully nested bracketed constituent tree (not multiple trees, fragments, or explanations).",
+      "pass": "The entire output consists of exactly one balanced, properly nested S-expression-style bracket tree (e.g., starting with '(S ...)' and ending with ')'), with no extraneous text before or after it.",
+      "fail": "The output contains any non-bracket-tree material (e.g., introductory sentences, disclaimers, explanations, markdown headers, or multiple top-level bracket structures) or is missing opening/closing parentheses such that the outermost structure is not a single valid constituent labeled 'S'."
+    },
+    {
+      "id": "c2",
+      "criterion": "The top-level constituent label must be 'S' (simple declarative clause), per the input’s definition and sentence type.",
+      "pass": "The outermost bracket is '(S ...)', and no other top-level label (e.g., '(SBAR ...)', '(SQ ...)', or '(FRAG ...)') appears as the root.",
+      "fail": "The outermost bracket is labeled anything other than 'S', or the root label is omitted or malformed (e.g., '(...)' without an initial uppercase constituent label before the first internal '(' or space)."
+    },
+    {
+      "id": "c3",
+      "criterion": "All constituent labels used in the tree must be drawn exclusively from the provided Bracket Labels list (Clause, Phrase, or Word level).",
+      "pass": "Every label inside parentheses (e.g., the 'NP' in '(NP ...)', 'VBZ' in '(VBZ loves)') appears verbatim in the input’s enumerated label list (case-sensitive, exact string match).",
+      "fail": "The tree contains at least one constituent or word-level label (e.g., 'VPX', 'ADJ', 'Det', 'CLAUSE') that does not appear identically in the input’s defined label set."
+    },
+    {
+      "id": "c4",
+      "criterion": "The tree must span the full input sentence without omission or addition of words.",
+      "pass": "The concatenation of all leaf tokens (word-level terminal nodes, e.g., 'I', 'do', 'not', ...) in left-to-right order, preserving original casing and punctuation, exactly matches the input sentence string: 'I do not have a review on this item because it is a gift for my grandaughter who loves thomas the train and knows every single one of their names and she just turned 3 years old'.",
+      "fail": "The leaf tokens collectively omit at least one word/punctuation token from the input sentence, duplicate any token, insert an extra token not present in the input, or alter casing/punctuation (e.g., 'Thomas' instead of 'thomas', missing period, or added 'etc.')."
+    }
+  ],
+  "rubric_hash": "sha256:3961d94949e5ca100ad389a2e332f42926fdeb860199e0c815838f6401ff30a8",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests a constituent tree for a specific sentence using a prescribed label set; criteria follow directly from (1) the required output format (bracket tree only), (2) the grammatical type of the sentence (simple declarative → must root as S), (3) the constraint that labels must come from the enumerated list, and (4) the requirement to fully and faithfully cover the given surface string."
+}

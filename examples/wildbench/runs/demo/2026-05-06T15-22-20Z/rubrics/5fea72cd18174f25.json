@@ -1,0 +1,31 @@
+{
+  "task_id": "5fea72cd18174f25",
+  "input_hash": "sha256:18e317ea5e2ac7b3d9799ae3bbfbada81783933b4886226097f26121c0a63147",
+  "input_excerpt": "## Additional Information\n\n### Empirical Challenge to Religious Factuality\n\nWithin the framework of scientific and empirical inquiry, an argument must be grounded in evidence and subject to falsifiabi",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly identifies the core epistemic standard asserted in the passage: that religious claims require empirical refutation of naturalistic explanations to regain validity in empirical discourse.",
+      "pass": "The response explicitly states that, per the passage, religious arguments must *refute naturalistic explanations with empirical evidence* (or show logical inconsistency in them) to be valid in empirical contexts.",
+      "fail": "The response misstates, omits, or conflates this requirement — e.g., says religious claims only need 'logical arguments', 'historical evidence', or 'personal experience', or fails to mention empirical refutation of naturalistic explanations as the necessary condition."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurately represents the passage’s assignment of the burden of proof.",
+      "pass": "The response states that, according to the passage, the burden of proof lies on those asserting the *factual correctness* of religious claims to provide *testable, verifiable empirical evidence*.",
+      "fail": "The response misattributes the burden — e.g., assigns it to naturalistic explanations to disprove religion, or states the burden is met by faith, revelation, logic alone, or non-empirical reasoning."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes faith-based reasoning from empirically admissible reasoning as defined in the passage.",
+      "pass": "The response explicitly contrasts 'faith or revelation' (explicitly named in the passage as outside empirical scope) with empirically admissible forms (e.g., testable evidence, falsifiable claims), and affirms this distinction is central to the passage’s argument.",
+      "fail": "The response treats faith-based, theological, or revelatory reasoning as compatible with or equivalent to empirical reasoning per the passage, or fails to acknowledge the passage’s explicit exclusion of faith/revelation from empirical validity."
+    }
+  ],
+  "rubric_hash": "sha256:6e16065a7c6d730ef929f6730e86d751b582f749481d41b2e427bbeee2c1733a",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense conceptual passage establishing three tightly coupled epistemic conditions: (1) empirical validity requires refuting naturalistic explanations with evidence, (2) burden of proof rests on religious factual claims to supply such evidence, and (3) faith/revelation are explicitly excluded from empirical discourse. These three commitments are unambiguously stated and logically interdependent; each defines a necessary, checkable condition for fidelity to the input's argument."
+}

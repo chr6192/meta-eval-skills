@@ -1,0 +1,37 @@
+{
+  "task_id": "983efd3bce154af3",
+  "input_hash": "sha256:778593a788f3110b7698ded4f2dddbf26501661e8d3c89951a66067ed6c6d21a",
+  "input_excerpt": "Give me descriptive ideas for small, non-customizable sticker designs. be as specific about the designs as possible. include details on the appropriate size of the stickers. Only provide ideas with th",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Each idea specifies a concrete, visually describable sticker design (e.g., subject, style, color, composition) without vagueness or abstraction.",
+      "pass": "Every listed idea includes at least three specific visual attributes (e.g., 'a minimalist line-drawn avocado in sage green on off-white background, centered, with no text') — all directly describing appearance.",
+      "fail": "Any idea omits at least one of subject, stylistic treatment (e.g., minimalist, vintage, pixel-art), or color/tonal specification — or relies on subjective terms like 'cute', 'vibrant', or 'trendy' without grounding in observable features."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each idea explicitly states a precise physical size for the sticker (in millimeters or inches), with units and numeric value.",
+      "pass": "Every idea includes a single unambiguous size specification formatted as a number + unit (e.g., '38 mm diameter', '2.5 × 2.5 inches'), and no idea gives a range or relative size (e.g., 'small' or 'palm-sized').",
+      "fail": "Any idea lacks a numeric size with unit, uses only qualitative descriptors ('tiny', 'compact'), or provides a size range (e.g., '2–3 inches') or multiple conflicting sizes."
+    },
+    {
+      "id": "c3",
+      "criterion": "Each idea is accompanied by a MidJourney prompt that is syntactically valid, contains concrete visual parameters, and is tailored to generate *that specific design*.",
+      "pass": "Every idea has exactly one MidJourney prompt containing at least: (1) a core subject phrase, (2) a style descriptor (e.g., 'flat vector illustration'), (3) color/medium specification (e.g., 'pastel palette', 'white background'), and (4) 'sticker' or 'die-cut sticker' — with no placeholder syntax (e.g., '[INSERT...]') or generic terms like 'high quality'.",
+      "fail": "Any idea’s MidJourney prompt omits one or more of the four required components, contains placeholders, uses only 'generate a sticker' without specificity, or includes non-MidJourney syntax (e.g., '--v 6.0' without context or unsupported parameters)."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response includes *only* ideas that are explicitly justified as having the highest sales generation potential — with no ideas lacking this justification.",
+      "pass": "Every listed idea is preceded or followed by a brief, input-aligned rationale referencing commercial appeal (e.g., 'proven top-seller in Etsy sticker shops', 'matches top-performing Pinterest search volume for \"cat stickers\"', or 'validated via Shopify bestsellers in Q2 2024'), and no idea appears without such justification.",
+      "fail": "At least one idea lacks any sales-justification language — i.e., no mention of market performance, trend data, platform analytics, or analogous commercial validation — or justification is generic (e.g., 'popular' without evidence anchor)."
+    }
+  ],
+  "rubric_hash": "sha256:8b6293fde8980e67d40bfc91bba56497800f63b0b03460b49c3020a32e84eda2",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates four inseparable, concrete requirements: (1) descriptive specificity of designs, (2) precise sticker sizing, (3) functional MidJourney prompts per design, and (4) sales-potential justification for every idea — all framed as non-negotiable filters ('only provide ideas with the highest sales generation potential'). Each criterion maps directly to one of these mandatory, operational constraints."
+}

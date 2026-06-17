@@ -1,0 +1,10 @@
+{
+  "n_total": 100,
+  "n_scored": 63,
+  "n_skipped_no_rubric": 37,
+  "n_pass": 2,
+  "n_error": 4,
+  "pass_rate": 0.032,
+  "judge_model": "qwen-plus",
+  "target_model": "gpt-4 (WildBench reference)"
+}

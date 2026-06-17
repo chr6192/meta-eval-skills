@@ -1,0 +1,31 @@
+{
+  "task_id": "79950be16f0b4e87",
+  "input_hash": "sha256:96c2d4c195c9ed9d468a9dd2b9b7cd6ea8696d7d0e4dd43529e086966f9ab5ae",
+  "input_excerpt": "Make it concise and complete. Upon the results obtained from the Bender Visual Motor Gestalt Test, the client has challenges merging all the personality dimensions that are in dissonance, causing conf",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Conciseness: The output is significantly shorter than the input while retaining core meaning.",
+      "pass": "The word count of the response is substantially lower than the input text (e.g., reduced by at least 30-50%) and contains no redundant phrasing or filler words.",
+      "fail": "The response is approximately the same length as the input, longer than the input, or only trivially shortened without removing redundancy."
+    },
+    {
+      "id": "c2",
+      "criterion": "Completeness: The output retains all key clinical findings and psychological constructs from the source text.",
+      "pass": "The response explicitly mentions the core concepts: challenges in merging personality dimensions/dissonance, the clash between early delinquency and late compulsivity/conformity, and ego impairment/anxiety.",
+      "fail": "The response omits one or more of the major clinical themes (personality dissonance, behavioral history clash, or ego/anxiety issues) present in the input."
+    },
+    {
+      "id": "c3",
+      "criterion": "Context Preservation: The output maintains the reference to the Bender Visual Motor Gestalt Test as the basis for the findings.",
+      "pass": "The response includes a reference to the 'Bender Visual Motor Gestalt Test' or clearly implies the findings are derived from this specific assessment.",
+      "fail": "The response presents the psychological findings as general observations without linking them to the specific test mentioned in the input."
+    }
+  ],
+  "rubric_hash": "sha256:dd31c574d1cb18977622683a8279a39040f82e787745c69ff7d7efdd026c9d17",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests the text be made 'concise and complete,' which drives the first two criteria (length reduction vs. information retention). The third criterion is driven by the specific mention of the 'Bender Visual Motor Gestalt Test' in the opening clause, which provides the essential context for the subsequent clinical observations; removing this would alter the factual grounding of the summary."
+}

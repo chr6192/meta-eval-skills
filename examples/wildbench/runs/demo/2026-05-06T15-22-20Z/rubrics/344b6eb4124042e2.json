@@ -1,0 +1,37 @@
+{
+  "task_id": "344b6eb4124042e2",
+  "input_hash": "sha256:d37c5f7e1a42a18c4eaa0eafdc062740954162d3ee09523435ae3356b6e67b53",
+  "input_excerpt": "Can you expand on the actual usage of \"linear programming\" in resource optimization models by FPB only? First explain in detail in simple no-nonsense relevant eloquent American conversational English ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Defines 'linear programming' in simple, no-nonsense, eloquent American conversational English (e.g., avoids jargon without explanation, uses contractions, idiomatic phrasing, and direct address like 'you' or 'we').",
+      "pass": "The definition uses at least two features of American conversational English (e.g., contractions like 'it's', 'we're'; idioms like 'cutting to the chase', 'real-world math tool'; direct address like 'you'd set it up this way'; or sentence fragments for emphasis) and contains zero unexplained technical terms.",
+      "fail": "The definition either lacks all features of American conversational English (e.g., is written in formal academic prose with passive voice, full clauses only, no contractions or idioms) OR includes at least one unexplained technical term (e.g., 'objective function', 'feasible region', 'simplex method') without immediate plain-English paraphrase."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explicitly compares linear programming to linear algebra, stating whether they are similar or not and giving a concrete, accurate distinction relevant to usage (not just definitions).",
+      "pass": "The response contains a direct comparative statement (e.g., 'No, it’s not the same as linear algebra — here’s why...') that contrasts their purposes: linear algebra is about solving systems of equations, while linear programming is about finding the best solution under constraints — and gives at least one concrete example illustrating the difference in use.",
+      "fail": "The response omits any explicit comparison between linear programming and linear algebra, or states a comparison that is factually inaccurate (e.g., 'linear programming is just applied linear algebra' without qualifying how it fundamentally extends beyond solving equations to optimization under inequality constraints)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Restricts all discussion of resource optimization modeling to FPB (Federal Planning Bureau) only — no mention of other entities (e.g., 'governments', 'companies', 'the UN') unless explicitly contrasted with FPB.",
+      "pass": "Every instance of resource optimization modeling described (including context, actors, goals, and constraints) names 'FPB' or 'Federal Planning Bureau' as the sole applying entity; no generalized or third-party examples appear without explicit FPB-focused framing.",
+      "fail": "At least one description of resource optimization modeling refers to an actor other than FPB (e.g., 'a company might use it...', 'many agencies apply it...') without immediately anchoring it back to FPB via contrast or clarification."
+    },
+    {
+      "id": "c4",
+      "criterion": "Lists the exact step-by-step process for linear programming–based resource optimization modeling, with at least four distinct, sequentially ordered steps.",
+      "pass": "The response provides a numbered or clearly sequential list (e.g., 'Step 1...', 'Next...', 'Then...') containing ≥4 discrete, non-redundant steps (e.g., identifying decision variables, formulating objective, defining constraints, solving, interpreting results) — each step named and described in operational terms.",
+      "fail": "The response provides fewer than four steps, merges steps into single items (e.g., 'set up the model' covering variables + objective + constraints), or presents steps out of logical sequence without clear ordering cues."
+    }
+  ],
+  "rubric_hash": "sha256:739bda28fd64a5c4b6a5159d45e986abc8a3f34ed58074e2aa6c51a2bcc4960c",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates four tightly scoped requirements: (1) a definition in specific linguistic style (conversational American English), (2) an explicit similarity/difference claim about linear algebra, (3) exclusive focus on FPB—not general or analogical cases—and (4) a concrete, sequential step-by-step procedure. Each criterion maps directly to one of these non-negotiable, input-anchored demands and is verifiable by surface reading of the response."
+}

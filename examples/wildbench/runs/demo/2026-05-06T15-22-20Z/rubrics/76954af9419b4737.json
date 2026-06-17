@@ -1,0 +1,31 @@
+{
+  "task_id": "76954af9419b4737",
+  "input_hash": "sha256:00b8ba49fe84578708760b5c4f4e5ab158448f51ef72cee9fa640b9ebae5c1f6",
+  "input_excerpt": "The Zombie Argument (TZA) is an argument put forth by philosopher David Chalmers in opposition to Physicalism. Physicalist theory is a reductive theory of mind which holds that all things can be reduc",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must provide a formal conclusion that directly addresses the request 'write a conclusion' and is presented as a self-contained, paragraph-length concluding section.",
+      "pass": "The response contains a distinct, labeled or clearly demarcated concluding paragraph (e.g., beginning with 'Conclusion:', 'In conclusion,', or functioning as the final paragraph) that synthesizes or resolves the paper’s central dialectic — i.e., the tension between Chalmers’s Zombie Argument and the objections from Kirk and Dennett — and explicitly states whether the argument ultimately succeeds or fails in challenging physicalism.",
+      "fail": "The response omits any concluding paragraph entirely, or provides only a fragment (e.g., one sentence), a restatement of instructions, a question, or a section that merely summarizes without resolving the evaluative claim ('TZA fails to challenge physicalism') made in the input."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must identify at least one formal or structural flaw in the submitted text related to academic writing conventions (e.g., incomplete sentences, abrupt truncation, citation formatting, logical flow, or grammatical correctness).",
+      "pass": "The response names at least one concrete, objectively identifiable formal issue present in the input text — such as the cut-off sentence 'Chalmer’s argument is based on the conceivability of a functionally identical zombie and Kirk is able to show that this functionally identical ci...' — and specifies its nature (e.g., 'incomplete sentence', 'abrupt truncation', 'missing citation page number', 'inconsistent capitalization of 'Chalmers' vs 'Chalmer’s') — without inventing errors not visible in the input.",
+      "fail": "The response makes no mention of any formal flaw in the input text, or cites only subjective or stylistic preferences (e.g., 'the tone is too dense'), or misidentifies a feature that is correctly formed in the input (e.g., claims 'Chalmers' is misspelled when it appears correctly elsewhere)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must distinguish between the two requested tasks: (a) evaluating formal issues in the paper, and (b) writing a conclusion — and must perform both.",
+      "pass": "The response contains two clearly separable parts: one part addressing formal issues (e.g., 'Here are problems with the paper’s form...') and another part delivering a conclusion (e.g., 'Conclusion: ...'), with no conflation of the two tasks — i.e., the conclusion is not embedded inside feedback about formal issues, nor is formal feedback presented as part of the conclusion.",
+      "fail": "The response merges the two tasks — e.g., delivers feedback *within* what is labeled or structured as the conclusion, or presents the conclusion *as* feedback (e.g., 'You should conclude that...'), or performs only one of the two tasks while omitting the other entirely."
+    }
+  ],
+  "rubric_hash": "sha256:f325ca759e91c5abd59c63d0020b8dd3714c81c53ec9c692f4a1420438a79383",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests two discrete actions: (1) formal evaluation ('would you change anything formally, is anything wrong') and (2) composition of a conclusion ('write a conclusion please'). It also contains an obvious formal flaw (the truncated sentence ending in 'ci...'), making 'identifying a formal flaw' objectively verifiable. The conclusion must resolve the paper’s stated evaluative aim — assessing whether TZA fails — and be structurally distinct from the feedback, per the input’s syntactic separation of the requests."
+}

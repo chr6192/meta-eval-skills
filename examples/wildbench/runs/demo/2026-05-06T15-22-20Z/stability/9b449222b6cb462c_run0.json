@@ -1,0 +1,24 @@
+{
+  "task_id": "9b449222b6cb462c",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies exactly three additional domain sequences within the financial technology and services ecosystem.",
+      "pass": "The output lists precisely three distinct, valid domain sequences (e.g., 'Credit scoring', 'AML monitoring', 'Real-time payment routing') that are substantively aligned with the listed domains and represent coherent, industry-recognized functional or technical sequences.",
+      "fail": "The output lists fewer than three or more than three domain sequences, or at least one listed sequence is not a coherent, recognized domain-specific functional/technical sequence within banking, fraud detection, financial analytics, customer behavior analytics, risk management, accounting, payments, insurtech, or trading instruments."
+    },
+    {
+      "id": "c2",
+      "criterion": "All three sequences are semantically distinct from the nine input domains and from each other.",
+      "pass": "No listed sequence is a synonym, hyponym, hypernym, or trivial rephrasing of any of the nine input domains ('Banking', 'Fraud detecting', etc.) or of another listed sequence; all three are non-overlapping in core conceptual scope.",
+      "fail": "At least one sequence duplicates, rewords, or is semantically entailed by one of the nine input domains or by another listed sequence (e.g., 'Fraud prevention' for 'Fraud detecting', or 'Payment processing' for 'Payments')."
+    },
+    {
+      "id": "c3",
+      "criterion": "Each sequence reflects a process, workflow, or analytical pipeline — not a static concept, role, tool, or generic term.",
+      "pass": "All three sequences denote time-ordered, multi-step operational or analytical activities (e.g., 'Loan origination lifecycle', 'Claims adjudication flow', 'Market microstructure analysis') — evidenced by verbs, gerunds, or compound nouns implying progression or transformation.",
+      "fail": "At least one sequence is a noun phrase lacking procedural or sequential semantics (e.g., 'Blockchain', 'Actuary', 'Regulation', 'API', or 'Dashboard')."
+    }
+  ],
+  "critique": "The input explicitly requests '3 more sequences' grounded in nine specified financial domains, requiring derivation of criteria that enforce count, domain fidelity, semantic distinction, and sequential/process-oriented nature — all directly inferable from the imperative verb 'write down', the numeric constraint '3', the domain list as contextual boundary, and the lexical choice of 'sequences' (not 'terms', 'tools', or 'areas')."
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "0c67fc85022b4038",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must distill exactly one overarching theme from the interview content.",
+      "pass": "The response states a single, coherent theme (e.g., 'Digital healthcare access in the UK is aspirational but constrained by infrastructure, literacy, and integration gaps') that synthesizes multiple elements across the interview (e.g., NHS App usage, 111 triage, website reliance, paper records, digital literacy concerns, symptom-checking behavior).",
+      "fail": "The response states zero themes, more than one theme, or a theme that is merely a restatement of the interview topic ('how technology impacts healthcare') without distillation or synthesis."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must provide exactly three distinct codes derived directly from salient patterns in the interviewee’s statements.",
+      "pass": "The response lists precisely three codes (e.g., 'NHS App appointment booking', '111 tele-triage system', 'NHS website symptom checking'), each named concisely and grounded in explicit, recurring, or emphasized content from the interview—not generic terms like 'technology use' or 'access barriers'.",
+      "fail": "The response provides fewer than three codes, more than three codes, or at least one code that is not directly traceable to specific, concrete practices or systems named or described by Interviewee 1 (e.g., 'digital divide' without anchoring to older adults’ literacy or internet access as stated, or 'data silos' without reference to unlinked GP/hospital records and physical file transport)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Each code must be empirically anchored to verbatim or paraphrased evidence from the interview transcript.",
+      "pass": "For all three codes, the response either quotes or closely paraphrases a specific utterance from Interviewee 1 (e.g., '“I discovered that I could book through the app”' for NHS App code; '“we still have big fat paper files that literally get posted from hospital to hospital”' for data fragmentation).",
+      "fail": "At least one code lacks any supporting textual evidence from the interview—i.e., it is introduced without quotation, paraphrase, or clear attribution to Interviewee 1’s expressed experience."
+    }
+  ],
+  "critique": "The input explicitly mandates three discrete outputs: (1) analysis of *this* interview, (2) distillation of *a* theme (singular), and (3) provision of *3* codes. The interview contains rich, concrete, and repeated references to specific UK systems (NHS App, 111, NHS website), structural constraints (paper records, data silos), and demographic considerations (older adults’ digital literacy)—all of which ground testable, binary criteria. The requirement for exact counts (one theme, three codes) and empirical anchoring follows directly from the imperative 'analyze this interview, then distill a theme and give 3 codes'—no answer-dependent assumptions are needed."
+}

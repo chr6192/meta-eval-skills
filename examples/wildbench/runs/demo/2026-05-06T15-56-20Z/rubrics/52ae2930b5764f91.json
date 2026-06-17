@@ -1,0 +1,31 @@
+{
+  "task_id": "52ae2930b5764f91",
+  "input_hash": "sha256:f77b850a1dbf029ba82be460172400efc5f1acef5a2ecd0a5b5fe3da13e33f71",
+  "input_excerpt": "Is it true that the maternal genes build the frontal cortex while the paternal genes build the limbic system?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Directly addresses the truth value of the specific claim",
+      "pass": "The response explicitly states whether the claim (maternal genes build frontal cortex, paternal genes build limbic system) is true, false, or a misconception.",
+      "fail": "The response fails to provide a clear verdict on the validity of the specific claim presented in the input."
+    },
+    {
+      "id": "c2",
+      "criterion": "Corrects the scientific inaccuracy regarding exclusive parental origin of brain structures",
+      "pass": "The response clarifies that brain development involves complex interactions of both maternal and paternal genes, rather than a strict segregation where one parent's genes exclusively build specific brain regions.",
+      "fail": "The response implies that the strict segregation described in the prompt is scientifically accurate, or fails to correct the fundamental biological error."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between genomic imprinting effects and structural construction",
+      "pass": "The response acknowledges that while genomic imprinting (parent-of-origin effects) exists and can influence behavior or gene expression, it does not result in the anatomical construction of entire brain systems by only one parent's genes.",
+      "fail": "The response conflates subtle imprinting effects with the macroscopic construction of brain anatomy, or ignores the nuance of imprinting entirely when relevant to correcting the myth."
+    }
+  ],
+  "rubric_hash": "sha256:ac31adc93fd7024fc7257abe24639b58387ab0ad14351b41db59c1eafdf827aa",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input asks for verification of a specific popular science myth (often associated with 'The Selfish Gene' misinterpretations or specific mouse studies exaggerated in media). The criteria focus on: 1) Answering the binary question (True/False), 2) Correcting the core biological falsehood (that brain regions are built exclusively by one parent's genes), and 3) Nuancing the answer by distinguishing between actual genomic imprinting phenomena and the false anatomical claim. These are intrinsic to the factual accuracy required by the question."
+}

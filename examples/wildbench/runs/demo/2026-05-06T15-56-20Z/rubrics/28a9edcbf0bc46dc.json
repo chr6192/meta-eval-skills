@@ -1,0 +1,37 @@
+{
+  "task_id": "28a9edcbf0bc46dc",
+  "input_hash": "sha256:46bb6c3f08435dfcddefc299d53e5655b03fb6f7d3f9558d2a24348bd77e29a4",
+  "input_excerpt": "Make a comparison table of the 10 best collaborative knowledge-base platform hosted online.\n\n- Columns 1-3 are: “#”, “Product”, “Score”.\n- Score is a weighted average of all product’s feature grades w",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Table structure and row count compliance",
+      "pass": "The response contains a table with exactly 10 rows of products and includes the first three columns labeled '#', 'Product', and 'Score'.",
+      "fail": "The response lacks a table, has fewer or more than 10 product rows, or is missing any of the required first three column headers ('#', 'Product', 'Score')."
+    },
+    {
+      "id": "c2",
+      "criterion": "Feature column naming and weight display",
+      "pass": "Columns 4 through N are labeled with single-word headers corresponding to the specified features (Usable, Price, Integrate, Extend, Support), and the percentage weights for these features are explicitly displayed and sorted in decreasing order.",
+      "fail": "Feature column headers are not single words, do not correspond to the five specified features, or the percentage weights are missing or not sorted in decreasing order."
+    },
+    {
+      "id": "c3",
+      "criterion": "Numeric formatting of grades and scores",
+      "pass": "All cells in the feature columns (4-N) contain numeric values formatted to exactly one decimal place, and the 'Score' column contains numeric values formatted to exactly two decimal places.",
+      "fail": "Any feature cell contains non-numeric symbols (e.g., V, X, stars) or incorrect decimal precision, or any 'Score' cell does not have exactly two decimal places."
+    },
+    {
+      "id": "c4",
+      "criterion": "Inclusion of sources and methodology",
+      "pass": "The response includes a section below the table that explicitly lists sources, methods, and steps used to derive the rankings and scores.",
+      "fail": "The response does not include any text below the table citing sources, methods, or steps."
+    }
+  ],
+  "rubric_hash": "sha256:b69c7ff37bbdc5b94aee188bae07f2de77deded1191a36c3c1ca365ca7fa0a7b",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies strict structural constraints (column names, row count), formatting rules (decimal places, single-word headers, sorting of weights), and content requirements (sources below table). These four criteria directly map to the explicit, verifiable instructions in the prompt, ensuring binary pass/fail judgment without subjective quality assessment."
+}

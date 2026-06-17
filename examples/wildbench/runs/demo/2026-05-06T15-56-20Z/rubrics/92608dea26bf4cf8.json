@@ -1,0 +1,37 @@
+{
+  "task_id": "92608dea26bf4cf8",
+  "input_hash": "sha256:8f5f3a859e7f6f35ac864bbc060c6530eaed3c2a8117078cc39dd7e0467029c7",
+  "input_excerpt": "Tell when will he get married by checking the dasa and antardasa of the below planets in the age of 21-32 (he was born in 1998) and list all the time period dasa and antardasa and charadasa details ha",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct identification of relevant planetary lords and significators based on the provided birth chart data.",
+      "pass": "The answer explicitly identifies the correct lords for houses 1, 2, 4, 7, 8, 12, the 7th house occupant, and Venus/Rahu/Jupiter as specified in the input (e.g., 1st lord Venus, 7th lord Mars, Darakaraka determination).",
+      "fail": "The answer misidentifies any of the required planetary lords or significators (e.g., incorrectly stating the 1st house lord is not Venus for Libra ascendant, or failing to identify the Darakaraka)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Listing of Dasa/Antardasa/Charadasa periods within the specified age range (21-32).",
+      "pass": "The answer provides a list of specific time periods (dates or age ranges) for the requested Dasa, Antardasa, and Charadasa sequences that fall strictly within the subject's age of 21 to 32 (approx. 2019-2030).",
+      "fail": "The answer fails to list specific time periods, lists periods outside the 21-32 age range, or omits one of the requested systems (Dasa/Antardasa/Charadasa)."
+    },
+    {
+      "id": "c3",
+      "criterion": "Application of the specified astrological rules to filter or highlight marriage timing indicators.",
+      "pass": "The answer explicitly connects the listed time periods to the presence/influence of the specified planets (lords of 1,2,4,7,8,12, Venus, Rahu, 7th occupant, Jupiter transit, Darakaraka Chara Dasa) as per the input instructions.",
+      "fail": "The answer lists time periods without referencing which specific planetary rule or trigger from the input list (items 1-10) activates that period."
+    },
+    {
+      "id": "c4",
+      "criterion": "Identification of the most frequent recurring time period after the current date.",
+      "pass": "The answer explicitly states which specific time period or sub-period occurs most frequently among the calculated indicators and confirms it is subsequent to the current date.",
+      "fail": "The answer fails to identify the 'most occurring' time period, or identifies a period that is in the past relative to the current date."
+    }
+  ],
+  "rubric_hash": "sha256:f8b53268ff880e7d730a283ae043c001d9d0f372ffc5b0ac4384c4c9684fe5c9",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requires a multi-step astrological calculation based on specific birth data. The criteria focus on: 1) Correctly parsing the static chart data to identify key planets (lords/significators); 2) Generating the dynamic timelines (Dasas) within the constrained age window; 3) Explicitly linking the timelines to the 10 specific rules provided; and 4) Performing the final synthesis step requested in item 11 (finding the most frequent future period). These are binary checks on whether the specific logical steps demanded by the prompt were executed."
+}

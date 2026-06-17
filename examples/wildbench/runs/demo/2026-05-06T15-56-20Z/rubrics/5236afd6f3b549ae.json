@@ -1,0 +1,37 @@
+{
+  "task_id": "5236afd6f3b549ae",
+  "input_hash": "sha256:45bb7bbb82808a1bd9d19302141ae71d93b4188cc7eaab1b21fc983f47c48973",
+  "input_excerpt": "Please convert this Unity shader code from Standard Renderer to Universal Renderer Pipeline:\nShader \"Custom/RaindropFX/WetSurfaceGrab\" {\n\tProperties{\n\t\t_BumpAmt(\"Distortion\", range(0,32)) = 10\n\t\t_IOR(",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Uses URP-compatible ShaderLab syntax structure",
+      "pass": "The output code replaces the legacy `Category` block and fixed-function pipeline commands with a `SubShader` containing a `Pass` block, or uses `HLSLPROGRAM`/`ENDHLSL` blocks typical of URP shaders.",
+      "fail": "The output code retains the legacy `Category` block structure or relies on fixed-function pipeline commands (e.g., `SetTexture`, `Material`) without converting them to programmable shader logic."
+    },
+    {
+      "id": "c2",
+      "criterion": "Replaces deprecated grab-pass distortion with URP-compatible screen-space techniques",
+      "pass": "The output implements screen-space distortion using `ComputeGrabScreenPos` or equivalent URP-compatible HLSL functions (often involving `_CameraOpaqueTexture` or custom render features), rather than using the legacy `GrabPass {}` command.",
+      "fail": "The output retains the legacy `GrabPass {}` command, which is not supported or recommended in the Universal Render Pipeline for this type of effect."
+    },
+    {
+      "id": "c3",
+      "criterion": "Preserves all original shader properties",
+      "pass": "The `Properties` block in the output contains all variables defined in the input (`_BumpAmt`, `_IOR`, `_BumpDetailAmt`, `_TintAmt`, `_Roughness`, `_RoughIter`, `_Reflect`, `_FogAmt`, `_FogItr`, `_FogCol`, `_MainTex`, `_BumpMap`, `_FogMaskMap`, `_Cube`).",
+      "fail": "One or more of the original properties are missing from the output's `Properties` block."
+    },
+    {
+      "id": "c4",
+      "criterion": "Includes necessary URP include files and library references",
+      "pass": "The output includes `#include \"Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl\"` or similar URP-specific include directives required for compiling URP shaders.",
+      "fail": "The output lacks URP-specific include files or relies solely on legacy includes like `UnityCG.cginc` without the necessary URP adaptations."
+    }
+  ],
+  "rubric_hash": "sha256:178060186b21744eedd71c7a9033912475df87ef0f8a7a9c6a3855ae9c3fc28f",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a legacy Unity shader using fixed-function pipeline features (Category block) and GrabPass. Converting to URP requires structural changes (SubShader/Pass), replacement of deprecated commands (GrabPass -> Screen Space logic), preservation of the interface (Properties), and correct library linking (URP Includes). These four criteria cover the syntactic, functional, interface, and compilation requirements intrinsic to this specific migration task."
+}

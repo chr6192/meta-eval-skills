@@ -1,0 +1,20 @@
+{
+  "name": "meta-eval-skills",
+  "version": "0.1.0",
+  "description": "Meta-eval skills: design and bootstrap LLM / agent evaluations when you don't yet know what to evaluate. Auto-derives principles from your data, calibrates judges with TPR/TNR + Rogan-Gladen, and writes a living eval-design.md. Ships as a Claude Code / Cursor plugin with composable skills (meta-eval, bootstrap, distill, calibrate, redteam, dynamic-rubric, judge-bundle, and more).",
+  "author": {
+    "name": "congling"
+  },
+  "repository": "https://github.com/chr6192/meta-eval-skills",
+  "license": "MIT",
+  "keywords": [
+    "evals",
+    "llm",
+    "evaluation",
+    "agent",
+    "rag",
+    "judge",
+    "calibration",
+    "meta-eval"
+  ]
+}

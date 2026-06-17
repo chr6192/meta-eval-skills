@@ -1,0 +1,37 @@
+{
+  "task_id": "ffd2d963a4e542f7",
+  "input_hash": "sha256:f5c8ceb52880a9de247f1d7c35f4bdc8d6976aa40322a5629923084b4ebe9396",
+  "input_excerpt": "sumamrize this in points. do not leave every key information: \n0:00\nthere are at least three factors that\n0:02\nare going to govern how quickly you\n0:03\ntransition from ingesting food to a\n0:07\nfasted ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Contains at least three distinct factors governing the transition from fed to fasted state.",
+      "pass": "Lists exactly three or more non-redundant factors explicitly named in the input (e.g., 'time since last calorie ingestion', 'gastric emptying/metabolic processing time', 'glucose/insulin dynamics').",
+      "fail": "Lists fewer than three such factors, or lists only one or two, or conflates distinct factors into a single point (e.g., 'what and when you eat' as one factor without separating timing, metabolism, and hormonal response)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Distinguishes between 'fed state' and 'fasted state' as metabolic conditions—not just behavioral cessation of eating.",
+      "pass": "Explicitly states that fasting begins only after metabolic clearance (e.g., insulin decline, glucose normalization), not at last bite/sip—and uses the terms 'fed state' and 'fasted state' (or 'unfed state') with this physiological definition.",
+      "fail": "Equates 'fasting' solely with stopping food intake (e.g., 'fasting starts when you stop eating'), or omits any reference to metabolic criteria for state transition."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes the key finding about protein timing and muscle hypertrophy from the Cell Reports study.",
+      "pass": "States that ingesting protein early in the day (e.g., before 10 a.m. for a 7 a.m. wake-up) enhances muscle maintenance/growth due to circadian regulation (e.g., BMAL1), and attributes this finding to the cited Cell Reports study in mice and humans with hypertrophy training.",
+      "fail": "Omits the Cell Reports study entirely, or omits the early-day protein timing recommendation, or misattributes the finding (e.g., says it’s about total daily protein, or about BCAAs alone, or about training timing instead of protein timing)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Identifies at least two evidence-backed methods to accelerate transition from fed to fasted state.",
+      "pass": "Names two distinct, specific interventions directly supported in the input: (1) light walking after meals, and (2) high-intensity interval training (HIIT) performed in the afternoon/evening — both linked to lowering blood glucose and speeding metabolic transition.",
+      "fail": "Names only one such method, or names methods not in the input (e.g., 'drinking water', 'fasting supplements'), or mischaracterizes them (e.g., says 'HIIT anytime helps', ignoring the critical timing distinction in the input)."
+    }
+  ],
+  "rubric_hash": "sha256:a1889fb3cc4c5a0157dd811ecc82f9486d444431c1a441a31b8070204ff99a9e",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense, time-stamped transcript focused on metabolic state transitions, circadian biology, and evidence-based interventions; it explicitly enumerates three governing factors, redefines fasting physiologically, cites a specific dual-species study with precise conclusions, and details two distinct timing-dependent interventions—each anchoring a necessary, operationally verifiable criterion."
+}

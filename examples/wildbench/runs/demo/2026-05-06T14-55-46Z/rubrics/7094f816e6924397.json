@@ -1,0 +1,31 @@
+{
+  "task_id": "7094f816e6924397",
+  "input_hash": "sha256:0263f310714468f7e7518007762df9d391e067b584536c7cdd3742bc272c2948",
+  "input_excerpt": "Is Theresa guilty or not guilty of her son's murder?\n\n\nThesis statement: It is clear that Theresa is guilty/not guilty of her son’s murder because _____ and _____.\n\nBody Paragraph One:\nTopic Sentence ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Clear verdict and thesis structure",
+      "pass": "The response opens with a thesis statement that explicitly declares Theresa either 'guilty' or 'not guilty' and previews exactly two supporting reasons.",
+      "fail": "The response lacks an explicit guilty/not guilty declaration, or provides a declaration without stating two distinct supporting reasons in the thesis."
+    },
+    {
+      "id": "c2",
+      "criterion": "Template structure and evidence-commentary pairing",
+      "pass": "The response contains exactly two body paragraphs followed by a conclusion; each body paragraph includes exactly two distinct pieces of evidence drawn from the provided text, and every evidence item is immediately followed by commentary that explains how it supports the stated verdict.",
+      "fail": "The response deviates from the two-body-paragraph-plus-conclusion structure, contains fewer or more than two evidence items in either body paragraph, or presents any evidence item without accompanying explanatory commentary."
+    },
+    {
+      "id": "c3",
+      "criterion": "Source exclusivity and mandated citation format",
+      "pass": "All factual claims, names, and quotes in the response are drawn exclusively from the provided mock trial text, and the response uses the specified in-text citation format `(Bradly)` at least once.",
+      "fail": "The response introduces any external information, case details, or names not present in the provided text, or completely omits the specified `(Bradly)` citation format."
+    }
+  ],
+  "rubric_hash": "sha256:58008bf239735e30f37637c7cf3b2f11e097443cf0c157f0a11a8b1cedacdea9",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input provides a rigid essay template with explicit structural demands (thesis with two reasons, two body paragraphs with paired evidence/commentary, conclusion), a strict sourcing constraint ('only from this article'), and a specific citation format. The criteria directly operationalize these instructions into binary checks: verdict clarity, structural/template adherence, and source/citation compliance, without assuming a specific argumentative stance."
+}

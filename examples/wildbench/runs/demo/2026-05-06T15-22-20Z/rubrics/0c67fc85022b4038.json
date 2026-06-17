@@ -1,0 +1,31 @@
+{
+  "task_id": "0c67fc85022b4038",
+  "input_hash": "sha256:522aa550ef6bbeea915059853ec73839b7c24e7e0703dd1d56af72027c3d58b2",
+  "input_excerpt": "You have to analyze this interview, then distill a theme and give 3 codes.\n\n\n Interview 1 \nInterviewer: Okay. So hello Interviewee 1. Thank you for agreeing to take part in this short interview. The t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response identifies exactly one coherent, empirically grounded theme derived from the interview content.",
+      "pass": "The response states a single theme (e.g., 'Tension between digital convenience and systemic digital fragmentation in UK primary healthcare') that is directly supported by at least two distinct pieces of evidence from the interview transcript (e.g., NHS App usability + paper records still in use; digital literacy benefits for some vs. exclusion of older adults).",
+      "fail": "The response states no theme, states more than one theme, or states a theme unsupported by any specific evidence from the transcript (e.g., 'Technology is good' with no grounding in interview content)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response provides exactly three distinct, non-overlapping codes that are grounded in direct quotes or paraphrased statements from the interviewee.",
+      "pass": "The response lists exactly three codes (e.g., 'NHS App adoption during/after COVID', 'Digital triage via 111 phone service', 'Distrust of video GP consultations due to missed diagnoses'), each of which maps unambiguously to a unique segment of the interviewee’s speech and is phrased as a concise, noun-based label capturing a salient concept.",
+      "fail": "The response provides fewer than three or more than three codes, or at least one code is not traceable to the interviewee’s utterances (e.g., introduces concepts absent from the transcript like 'AI diagnostics' or 'insurance portals'), or at least one code is vague/abstract without anchoring (e.g., 'Positive feelings', 'Problems')."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response distinguishes between the interviewee’s reported behaviors and their evaluative judgments about technology.",
+      "pass": "Every code and the theme explicitly reflect only what the interviewee said — e.g., behavioral codes ('books appointments via NHS App') and evaluative codes ('expresses concern about digital exclusion of older adults') are both present and kept separate; no conflation of 'what was done' and 'what was thought' into a single undifferentiated label.",
+      "fail": "At least one code or the theme merges behavior and judgment inseparably (e.g., 'uses app but is worried' as a single code), or the response omits either behavioral or evaluative content entirely despite both being prominently present in the transcript."
+    }
+  ],
+  "rubric_hash": "sha256:015403a678bb5ec95f68cf7028c7b0901897ba0bedabe6c532f4f9f6914b399a",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly instructs a three-part output: (1) analyze the interview, (2) distill *a* theme (singular), and (3) give *3* codes — all grounded in the provided transcript. The interview contains rich, contrasting content on usage (behavior), evaluation (judgment), and structural constraints (e.g., paper records, data silos), demanding precise thematic distillation and faithful, discrete coding. These three criteria directly enforce the input’s numerical, conceptual, and evidentiary constraints."
+}

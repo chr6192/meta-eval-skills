@@ -1,0 +1,37 @@
+{
+  "task_id": "b54d18230c574c8c",
+  "input_hash": "sha256:44251fb7f853ce543b3f18b8f6e8825abb4cfb4b236c303f82fd57906b3e39a2",
+  "input_excerpt": "of everything you've mentioned what has been or could be considered 3 of the most effective forms of non-invasive treatment ranked from most proven efficacy to least",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides exactly three distinct treatment options",
+      "pass": "The response lists exactly three items as the recommended treatments.",
+      "fail": "The response lists fewer than three or more than three items, or fails to provide a discrete list of three."
+    },
+    {
+      "id": "c2",
+      "criterion": "All listed treatments are non-invasive",
+      "pass": "Every treatment listed is medically classified as non-invasive (e.g., topical, oral, lifestyle, physical therapy) and does not involve surgery or breaking the skin.",
+      "fail": "At least one of the listed treatments is invasive (e.g., surgical procedure, injection, laser requiring skin penetration) or the response fails to distinguish invasiveness."
+    },
+    {
+      "id": "c3",
+      "criterion": "Treatments are explicitly ranked by efficacy",
+      "pass": "The response presents the three treatments in a clear ordinal sequence (1st, 2nd, 3rd) explicitly labeled or described as being ordered from most proven efficacy to least.",
+      "fail": "The treatments are presented as an unordered list, bullet points without ranking, or the ranking criteria are not based on efficacy/provenness."
+    },
+    {
+      "id": "c4",
+      "criterion": "Contextual relevance to prior conversation",
+      "pass": "The selected treatments are plausibly drawn from a set of options that would have been 'mentioned' in a standard medical discussion context (i.e., they are real, recognized treatments for a specific implied condition).",
+      "fail": "The treatments listed are hallucinated, nonsensical, or completely unrelated to any standard medical context implied by the phrase 'everything you've mentioned' (indicating a failure to ground the answer in a coherent medical domain)."
+    }
+  ],
+  "rubric_hash": "sha256:f1dc6019ace1192951ba820e38e7df82179663ab60928224051340c409be15eb",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests a count constraint ('3'), a attribute constraint ('non-invasive'), and a sorting constraint ('ranked from most proven efficacy to least'). Additionally, the phrase 'of everything you've mentioned' implies the answer must be grounded in a coherent set of medical options, requiring the treatments to be real and relevant. These four features drive the four binary criteria: count accuracy, attribute correctness, ranking presence, and domain validity."
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "79950be16f0b4e87",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Preserves all clinically distinct psychological constructs explicitly named in the input.",
+      "pass": "Every construct named in the input appears verbatim or via unambiguous clinical synonym (e.g., 'schizoid tendencies' → 'schizoid traits'; 'castration threats' → 'castration anxiety') — no construct is omitted, conflated, or paraphrased into a non-equivalent term.",
+      "fail": "At least one named construct (e.g., 'organic conditions', 'compulsive doubting tendencies', 'ego impairment', 'ambivalence-caused anxiety') is missing, merged with another, or replaced with a clinically non-equivalent phrase (e.g., 'brain problems' for 'organic conditions or dysfunctioning of the brain')."
+    },
+    {
+      "id": "c2",
+      "criterion": "Maintains all specified developmental temporal relationships and sequencing.",
+      "pass": "Explicit temporal markers from the input ('early and middle adolescence', 'late adolescence', 'successive occurrence') are preserved as relational claims — e.g., delinquency is tied to early/middle adolescence, compulsivity to late adolescence, and their clash is described as successive.",
+      "fail": "Any stated temporal relationship is dropped, reversed, flattened (e.g., treating all traits as co-occurring without distinction), or replaced with vague phrasing (e.g., 'at various life stages') that erases the input’s specific sequential framing."
+    },
+    {
+      "id": "c3",
+      "criterion": "Retains all causal and correlational linkages stated in the input.",
+      "pass": "Every 'causing', 'correlating to', 'associated with', 'hence', 'as a result', 'would also indicate', and 'might be encountered as' relationship in the input is represented as an explicit logical or directional connection (e.g., 'X causes Y', 'X correlates with Y', 'Y is associated with X') — no linkage is omitted or weakened to mere co-occurrence.",
+      "fail": "At least one stated dependency (e.g., 'challenges merging personality dimensions... causing confusion within oneself' or 'scattering of thoughts... caused by perceptual-motor disturbance') is reduced to a list item, juxtaposition, or generic phrase like 'related to' without preserving directionality or strength (causal vs. correlational vs. associative)."
+    },
+    {
+      "id": "c4",
+      "criterion": "Preserves all qualifying intensity and modality markers (e.g., 'markedly decreased', 'severe', 'possible', 'might', 'tendencies').",
+      "pass": "All hedging, intensifying, and probabilistic qualifiers modifying clinical claims ('markedly', 'severe', 'possible', 'might have', 'tendencies for', 'prone to') are retained in their original scope and position — no qualifier is omitted, strengthened, weakened, or relocated to alter clinical meaning.",
+      "fail": "At least one qualifier is deleted (e.g., omitting 'possible' before 'delinquency'), upgraded (e.g., 'possible brain damage' → 'confirmed brain damage'), downgraded (e.g., 'severe ego impairment' → 'some ego difficulties'), or misattributed (e.g., applying 'markedly' to the wrong construct)."
+    }
+  ],
+  "critique": "The input is a dense clinical synthesis requiring fidelity to four intrinsic structural features: (1) enumerated constructs (each clinically discrete and terminologically precise), (2) explicit developmental chronology, (3) embedded logical dependencies (causal, correlational, associative), and (4) epistemic modality (hedging/intensity that constrains diagnostic certainty). These define what 'concise and complete' means *for this text*: concision cannot sacrifice these anchors; completeness requires their intact preservation. No external knowledge or answer-style assumptions are needed — the rubric criteria emerge solely from the input’s own syntactic and semantic scaffolding."
+}

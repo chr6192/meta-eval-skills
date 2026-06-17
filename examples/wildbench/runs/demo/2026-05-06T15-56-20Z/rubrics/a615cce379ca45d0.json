@@ -1,0 +1,31 @@
+{
+  "task_id": "a615cce379ca45d0",
+  "input_hash": "sha256:541308b7089f9186ca9292ee79ce049aab22d03d8bb2bec4f72529b6e48b74f3",
+  "input_excerpt": "Sir Pitt Crawley was a philosopher with a taste for what is called low life. His first marriage with the daughter of the noble Binkie had been made under the auspices of his parents; and as he often t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies the literary work and author",
+      "pass": "The response explicitly names 'Vanity Fair' as the source text and 'William Makepeace Thackeray' as the author.",
+      "fail": "The response fails to mention 'Vanity Fair' or 'William Makepeace Thackeray', or identifies a different work/author."
+    },
+    {
+      "id": "c2",
+      "criterion": "Recognizes the narrative tone",
+      "pass": "The response characterizes the passage's tone as ironic, satirical, or sarcastic, specifically noting the contrast between the phrase 'happy woman' and the subsequent listing of misfortunes.",
+      "fail": "The response interprets the passage literally as a sincere description of happiness, or fails to address the tonal irony entirely."
+    },
+    {
+      "id": "c3",
+      "criterion": "Explains the specific ironies listed",
+      "pass": "The response details at least two specific examples from the text that contradict Rose's supposed happiness (e.g., Peter Butt turning to crime, quarreling with old friends, isolation from new peers).",
+      "fail": "The response does not cite specific textual evidence from the provided excerpt to support the analysis of her situation."
+    }
+  ],
+  "rubric_hash": "sha256:7743a8f33fc366ed39fe9a4b8ee35d24d61d8c734e96515e0c90824378990dc4",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a recognizable excerpt from a classic novel ('Vanity Fair'). A good answer must identify the source to provide context. The text is heavily ironic (describing misery as 'happiness'), so recognizing this literary device is intrinsic to understanding the passage. Finally, the text provides specific examples of this misery, so a complete answer must reference these details rather than speaking only in generalities."
+}

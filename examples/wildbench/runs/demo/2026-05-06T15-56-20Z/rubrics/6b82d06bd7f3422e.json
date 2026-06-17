@@ -1,0 +1,12 @@
+{
+  "task_id": "6b82d06bd7f3422e",
+  "input_hash": "sha256:684ae2111afe596701f5fa629f56743c8529dae855401b0945ebbb6d539e6f47",
+  "input_excerpt": "which one is most likely",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input 'which one is most likely' is completely underspecified as it lacks any context, options, or subject matter to evaluate, making it impossible to derive intrinsic correctness criteria."
+}

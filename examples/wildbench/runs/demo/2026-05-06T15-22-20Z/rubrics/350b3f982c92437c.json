@@ -1,0 +1,12 @@
+{
+  "task_id": "350b3f982c92437c",
+  "input_hash": "sha256:e2dfa77e5d623f3784a18cdd93660709f643e7d5ae51a7b42a19cf5a16d290cb",
+  "input_excerpt": "In the morning, I woke Lily up. Lily got out of bed and without any embarrassment. Lily didn't even bother to put on panties or clothes. Lily remained completely naked. I decided to talk to her about ",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input is a narrative passage with no explicit task instruction (e.g., no 'summarize', 'rewrite', 'analyze', 'generate dialogue', 'identify inappropriate content', etc.); it lacks any directive, question, or prompt defining what response is expected."
+}

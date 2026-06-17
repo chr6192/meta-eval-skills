@@ -1,0 +1,37 @@
+{
+  "task_id": "f4b525741dd84c5b",
+  "input_hash": "sha256:824b97fe4f36083799636aa5501a62e18ed0b8ba722fb611147f1376159282b7",
+  "input_excerpt": "ISA, act as Bob, a former Psycholinguist at a top intelligence agency, a former Engineering-Finance-Director at Airbnb and Walmart International B2B2C Cross-Border Marketplace, who is now professional",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Exactly five distinct bullet-point pairs are provided.",
+      "pass": "The output contains precisely five numbered or clearly demarcated options (e.g., 'Option 1:', 'Option 2:', etc.), each consisting of exactly two concise professional resume bullet points.",
+      "fail": "The output contains fewer than five or more than five options, or any option contains fewer than two or more than two bullet points."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each bullet point contains at least one quantified metric or numeric value directly tied to financial or operational impact.",
+      "pass": "Every bullet point across all five options includes at least one explicit number (e.g., '23% reduction in integration downtime cost', '$4.2M in averted revenue loss', '97% SLA compliance') derived from or reflecting the financial impact analysis described in the [experience].",
+      "fail": "At least one bullet point across all five options contains no numeric value, unit, percentage, dollar amount, time duration, or other explicit quantifier — i.e., it uses only vague terms like 'significant', 'improved', or 'enhanced' without anchoring to a measurable quantity."
+    },
+    {
+      "id": "c3",
+      "criterion": "All bullet points reflect Ryan’s role as a finance/analytical Engineering-Finance-Manager supporting Payoneer working capital integration at Walmart International B2B2C Cross-Border Marketplace.",
+      "pass": "Every bullet point explicitly references at least one of: (a) Payoneer’s White-Label Working Capital products, (b) Walmart International B2B2C Cross-Border Marketplace (or unambiguous abbreviation like 'Walmart Int’l CB Marketplace'), (c) middleware integration, (d) cross-border seller enablement (e.g., 'US-based sellers on Walmart.com accessing CA shoppers via Walmart.ca'), or (e) risk-non-assumption by Walmart (i.e., Payoneer bears underwriting risk).",
+      "fail": "At least one bullet point omits all of (a)–(e) and instead describes generic financial analysis, unspecified systems, or unrelated contexts (e.g., 'optimized ERP workflows' or 'led FP&A for SaaS startup')."
+    },
+    {
+      "id": "c4",
+      "criterion": "No bullet point attributes balance sheet risk, underwriting responsibility, or financial liability to Walmart International.",
+      "pass": "Every bullet point correctly represents Walmart International B2B2C Cross-Border Marketplace as a non-risk-bearing platform partner — i.e., all references to risk, credit decisions, or capital provision explicitly assign responsibility to Payoneer, not Walmart.",
+      "fail": "At least one bullet point states or implies that Walmart assumed, managed, underwrote, or was financially liable for working capital risk (e.g., 'managed $XM in working capital risk' or 'underwrote merchant loans')."
+    }
+  ],
+  "rubric_hash": "sha256:00b5d85d0c9c7d80b28ea803022faed1b424e8d178a12cd75469a8966ab0ab44",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates five distinct options of two bullet points each, requires 'precision and quantification', specifies Ryan's exact role and context (including Payoneer's risk ownership and Walmart's non-risk role), and grounds all content in the provided [experience] about financial impact modeling of integration downtime — these four constraints directly yield four unambiguous, checkable, binary criteria."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "5379d26e450b4f2b",
+  "input_hash": "sha256:f5337b07d49cdce37d594c1d450c7aebff6c2f91571fd56ee3b443899a8b9d29",
+  "input_excerpt": "Read the CV below and create a cover letter as per the below provided job description:\n\nJob Description:\nAbout the role\n\nAs part of the marketing technology consulting team, you will:\n\n    Develop bes",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Adherence to Cover Letter Format",
+      "pass": "The output is structured as a formal cover letter, including standard elements such as a salutation, body paragraphs, and a sign-off.",
+      "fail": "The output is not structured as a cover letter (e.g., it is a resume summary, a list of bullet points, or an email without formal letter structure)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Integration of CV Content",
+      "pass": "The letter explicitly references specific skills, experiences, or achievements that would logically be derived from the provided CV.",
+      "fail": "The letter contains only generic statements about marketing technology without referencing specific personal history or qualifications from the CV."
+    },
+    {
+      "id": "c3",
+      "criterion": "Alignment with Job Description Responsibilities",
+      "pass": "The letter addresses at least one key responsibility from the job description, such as developing technical strategies, working with data engineering, or managing organic search/security issues.",
+      "fail": "The letter fails to mention any specific responsibilities or requirements listed in the provided job description."
+    },
+    {
+      "id": "c4",
+      "criterion": "Contextual Relevance to Company",
+      "pass": "The letter mentions the company name 'Merj' or specific aspects of its culture/mission as described in the input (e.g., teamwork, driving growth).",
+      "fail": "The letter is completely generic and could apply to any company, lacking any reference to 'Merj' or the specific context provided."
+    }
+  ],
+  "rubric_hash": "sha256:1200da03bbee0b057acef8e8e55422a541f5c92638759d01b4b6d899b8ff332d",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requires synthesizing two distinct sources: a CV (personal history) and a Job Description (target role). Therefore, criteria must verify the format (cover letter), the source integration (CV details), the target alignment (JD responsibilities), and the specific entity recognition (Company Name/Merj). These are binary checks based strictly on the presence or absence of these required elements."
+}

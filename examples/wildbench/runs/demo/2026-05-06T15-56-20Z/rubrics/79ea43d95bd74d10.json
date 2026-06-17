@@ -1,0 +1,31 @@
+{
+  "task_id": "79ea43d95bd74d10",
+  "input_hash": "sha256:14c6f2156602aaf58cee9b7d0f4fc8c60cde5275dff0ceb3ed47807ddb0aa003",
+  "input_excerpt": "\t\t\t\t\t\t\t\t\t\n\t\tName:\tNonso Dike\t\t\t\t\t\t\n\t\tDescription:\tPractice Marketing – Group Corporation (multiplayer)\t\t\t\t\t\t\n\t\t\tTurn:\tTurn 1\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\tCashflow Report:\t\t\t\t\t\t\t\n\t\t\tCorporation\tTeam 11\tT",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct identification of the user's team",
+      "pass": "The response explicitly identifies 'Team 11' (or Nonso Dike) as the user's team based on the header information.",
+      "fail": "The response fails to identify Team 11 as the user's team, or incorrectly identifies a different team as the user's team."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurate extraction of Team 11's financial metrics",
+      "pass": "Any financial figures cited for Team 11 (e.g., Gross Profit, Units Sold, Unit Price) exactly match the values provided in the input table ($4,348.40, 165, $98.00, etc.).",
+      "fail": "The response cites financial figures for Team 11 that contradict the values explicitly listed in the input table."
+    },
+    {
+      "id": "c3",
+      "criterion": "Valid comparative context using competitor data",
+      "pass": "If the response compares Team 11 to other teams, it uses only the data provided in the table for those teams (e.g., correctly citing Team 6 sold 326 units).",
+      "fail": "The response makes comparative claims using incorrect data for competitor teams (e.g., stating Team 6 sold 100 units when the table says 326)."
+    }
+  ],
+  "rubric_hash": "sha256:c04bea841be3d2eaee30243559d544f2b96c9c75c9b9b202ce5a0efba7dc0601",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a raw data dump from a business simulation game ('Practice Marketing') showing a cashflow report for multiple teams. The implicit task is to analyze this data, likely focusing on the user's specific team (Team 11, identified by the name 'Nonso Dike' at the top). Therefore, the criteria focus on: 1) Correctly identifying the subject (Team 11), 2) Accurately reading the specific data points for that subject, and 3) Ensuring any comparative analysis against other teams (like Team 6 or Troy Taylor) relies strictly on the provided numbers. These are binary, objective checks grounded entirely in the provided text."
+}

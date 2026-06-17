@@ -1,0 +1,31 @@
+{
+  "task_id": "5b2a596534844a3b",
+  "input_hash": "sha256:7f2fb563dc920123d8d3e0e082090792bf851b53d2493ef381ef58b5f722fb81",
+  "input_excerpt": "hi we have to write the conclusion for the second chapter of our diploma. it should be about three pages long. below i will provide an outline of the entire paper and details that will help you conclu",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Addresses the specific translation challenges of the English term 'Mind' in Popper’s philosophical texts, as detailed in the input.",
+      "pass": "Explicitly discusses 'Mind' as a central terminological challenge and references at least two of the following from the input: its polysemy in Russian ('психика, сознание, разум, дух'), its linkage to Popper’s Worlds 2 and 3, its treatment in the English original’s index (no standalone entry, cross-references to 'сознание', 'мир 2', 'тело-дух'), or context-dependent translation choices (e.g., 'дух' in body-mind dualism, 'разум' for World 3).",
+      "fail": "Does not mention 'Mind' at all, or mentions it without engaging any of the specific linguistic, conceptual, or contextual constraints provided in the input."
+    },
+    {
+      "id": "c2",
+      "criterion": "Summarizes findings specifically from Chapter 2 (application of strategies/techniques in translating Popper), not just general translation theory.",
+      "pass": "States at least one concrete finding derived from Section 2.1–2.3 — e.g., about pre-translation analysis of Popper’s terminology, comparative evaluation of existing translations, or effectiveness of specific strategies (e.g., calque vs. functional equivalence) for conveying falsificationism or World 3 — and ties it to the conclusion’s purpose.",
+      "fail": "Only summarizes theoretical content from Chapter 1 or generic claims about philosophical translation without anchoring any conclusion to the practical, Popper-specific analyses described in Chapter 2 sections 2.1–2.3."
+    },
+    {
+      "id": "c3",
+      "criterion": "Engages the postmodern philosophical text properties described in the input (non-objectivity, polysemy, context-dependence, inseparability from non-technical meaning).",
+      "pass": "Explicitly names at least two of these four properties (e.g., 'polysemy', 'inseparability from non-technological meaning', 'context-dependence', 'non-objectivity') and links them to translation challenges in Popper’s work as presented in the input.",
+      "fail": "Fails to reference any of these four properties, or misattributes them to generic translation issues rather than the specific characterization of postmodern philosophical terms given in the input."
+    }
+  ],
+  "rubric_hash": "sha256:4a994ee2d3028d3ec3302e15d3f20f5593c18e102adced3ae624cf47cfa0f1a2",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a highly structured request for a chapter conclusion that explicitly mandates coverage of three anchored elements: (1) the 'Mind' translation dilemma with precise lexical and Popperian-contextual specifications; (2) findings derived exclusively from Chapter 2’s practical analysis (2.1–2.3), not Chapter 1 theory; and (3) the four named properties of postmodern philosophical terms. These three features are concrete, non-redundant, and directly enforceable via textual presence/absence checks — satisfying binary, operational, and input-anchored constraints."
+}

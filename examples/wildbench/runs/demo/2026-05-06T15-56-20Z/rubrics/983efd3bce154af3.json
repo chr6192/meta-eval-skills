@@ -1,0 +1,37 @@
+{
+  "task_id": "983efd3bce154af3",
+  "input_hash": "sha256:778593a788f3110b7698ded4f2dddbf26501661e8d3c89951a66067ed6c6d21a",
+  "input_excerpt": "Give me descriptive ideas for small, non-customizable sticker designs. be as specific about the designs as possible. include details on the appropriate size of the stickers. Only provide ideas with th",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Inclusion of Midjourney prompts for every design idea",
+      "pass": "Every listed sticker design idea is accompanied by a specific text prompt intended for use in Midjourney.",
+      "fail": "At least one sticker design idea is listed without an accompanying Midjourney prompt, or no prompts are provided at all."
+    },
+    {
+      "id": "c2",
+      "criterion": "Specification of sticker size for every design idea",
+      "pass": "Every listed sticker design idea includes a specific physical dimension or size description (e.g., '2x2 inches', '5cm diameter').",
+      "fail": "At least one sticker design idea lacks a specified size, or sizes are omitted entirely."
+    },
+    {
+      "id": "c3",
+      "criterion": "Specificity of visual design details",
+      "pass": "Each design idea describes concrete visual elements (such as specific colors, shapes, characters, text, or artistic style) rather than using vague or abstract concepts.",
+      "fail": "One or more design ideas rely on vague descriptions (e.g., 'a cute animal', 'a nice pattern') without detailing specific visual components."
+    },
+    {
+      "id": "c4",
+      "criterion": "Adherence to non-customizable and small format constraints",
+      "pass": "All proposed designs are described as static, pre-made images suitable for small-scale production, with no mention of personalization fields or large-format applications.",
+      "fail": "Any proposed design involves customization options (e.g., 'add your name here') or implies a large format inconsistent with 'small stickers'."
+    }
+  ],
+  "rubric_hash": "sha256:a3f779904b13a057f5b163e583afe47173da61efe2d8df29ea7bedea09d2f939",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly demands four distinct components: descriptive ideas, specific sizing, high sales potential (interpreted here as adherence to the 'small/non-customizable' constraint which drives volume sales in this context), and Midjourney prompts. The criteria directly map to these explicit instructions. 'High sales potential' is subjective, so the rubric focuses on the objective constraints provided (small, non-customizable) and the required output formats (prompts, sizes, specific details) which are verifiable binary checks."
+}

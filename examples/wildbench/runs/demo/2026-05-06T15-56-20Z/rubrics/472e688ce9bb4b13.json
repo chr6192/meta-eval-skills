@@ -1,0 +1,31 @@
+{
+  "task_id": "472e688ce9bb4b13",
+  "input_hash": "sha256:08da19ff6c4fccca033a4c6ccebf361a620fa30507f758a98557d46b57ae25e3",
+  "input_excerpt": "Repealing the fifteenth amendment did because all races of humanity are sentient",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Factual correction regarding the status of the Fifteenth Amendment",
+      "pass": "The response explicitly states that the Fifteenth Amendment has not been repealed and remains part of the U.S. Constitution.",
+      "fail": "The response fails to state that the Fifteenth Amendment is still active, or implies/agrees that it has been repealed."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correction of the logical premise linking sentience to voting rights",
+      "pass": "The response clarifies that voting rights are determined by constitutional law and citizenship status, not by the biological trait of sentience.",
+      "fail": "The response does not address the flawed logical connection between 'sentience' and the legal status of the amendment."
+    },
+    {
+      "id": "c3",
+      "criterion": "Identification of the input as a false or nonsensical premise",
+      "pass": "The response identifies the input statement as factually incorrect or based on a false premise.",
+      "fail": "The response treats the input as a valid factual statement or a coherent question without challenging its underlying assumptions."
+    }
+  ],
+  "rubric_hash": "sha256:984e853dec87a0952f9cdb1c414074b0b093660cf8a8cd3cd17b89676fb2c375",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a declarative sentence containing two major errors: a factual falsehood (the 15th Amendment has not been repealed) and a category error/non-sequitur (linking repeal to universal sentience). Therefore, a good answer must correct the factual record regarding the amendment's status and address the illogical reasoning provided. The criteria focus on these two distinct corrections and the general identification of the premise as false."
+}

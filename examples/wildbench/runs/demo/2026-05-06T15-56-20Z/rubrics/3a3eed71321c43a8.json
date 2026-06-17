@@ -1,0 +1,31 @@
+{
+  "task_id": "3a3eed71321c43a8",
+  "input_hash": "sha256:2376fe756ecc9678fc97eac401f79367d6c228c1ca12c591912fc94414804ef1",
+  "input_excerpt": "rank the 50 US states in regards to following the federal IDEA ACT",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Completeness of State Coverage",
+      "pass": "The response explicitly lists or ranks all 50 US states.",
+      "fail": "The response lists fewer than 50 states, omits specific states without explanation, or aggregates them into groups without individual ranking."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explicit Ranking Structure",
+      "pass": "The response presents the states in a clear ordinal sequence (e.g., numbered list 1-50 or explicitly ordered from best to worst).",
+      "fail": "The response provides an unordered list, a map, or descriptive paragraphs without a clear 1-to-50 positional ranking."
+    },
+    {
+      "id": "c3",
+      "criterion": "Relevance to IDEA Act Compliance",
+      "pass": "The response explicitly connects the ranking methodology or results to metrics related to the Individuals with Disabilities Education Act (IDEA), such as compliance findings, dispute resolution data, or federal monitoring results.",
+      "fail": "The response ranks states based on general education quality, funding amounts, or other metrics not specifically tied to IDEA implementation or compliance."
+    }
+  ],
+  "rubric_hash": "sha256:9dfee18578cbb85d8dbe513df7fcc7c418586d901bcd934de03846516ba68b9e",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input demands a specific output format (a rank of 50 items) and a specific domain constraint (IDEA Act compliance). Therefore, the criteria focus on: 1) ensuring all 50 entities are present (completeness), 2) ensuring the output is actually a rank/order rather than just a list (structure), and 3) ensuring the ranking logic is anchored to the specified law (relevance). Generic quality metrics like 'clarity' are excluded in favor of these structural and content-specific constraints inherent to the prompt."
+}

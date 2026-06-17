@@ -1,0 +1,43 @@
+{
+  "task_id": "2c634e26f2624466",
+  "input_hash": "sha256:a0eab25f373f5b10741a3c5f56fbfb728867a46f67af13673983bc967b8066e4",
+  "input_excerpt": "45. A fire alarm system is located in a residential building 6m in height. It has a supervisory current of 0.625 amps. In full alarm, its current draw is 5.2 amps. What is the required battery capacit",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly identifies the answer option for Question 45 based on standard fire alarm battery calculation logic.",
+      "pass": "The response explicitly selects Option A (25.4 Amp-Hours) or provides a calculation that results in approximately 25.4 Ah using the provided current values and margin.",
+      "fail": "The response selects any option other than A, or fails to provide a definitive selection/calculation for Question 45."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correctly identifies the definition of an 'active field device' per S524 for Question 46.",
+      "pass": "The response explicitly selects Option C (An isolation module) as the active field device.",
+      "fail": "The response selects any option other than C for Question 46."
+    },
+    {
+      "id": "c3",
+      "criterion": "Correctly identifies the regulatory reason for the fire alarm requirement in the church scenario for Question 47.",
+      "pass": "The response explicitly selects Option C (It has a day care that operates 3 days a week) as the probable cause.",
+      "fail": "The response selects any option other than C for Question 47."
+    },
+    {
+      "id": "c4",
+      "criterion": "Correctly identifies the required fire alarm system type for a four-storey Group B occupancy for Question 48.",
+      "pass": "The response explicitly selects Option B (A Two-Stage) as the required system type.",
+      "fail": "The response selects any option other than B for Question 48."
+    },
+    {
+      "id": "c5",
+      "criterion": "Correctly classifies fan controls, door release, and elevator homing functions for Question 49.",
+      "pass": "The response explicitly selects Option C (auxiliary) as the correct classification.",
+      "fail": "The response selects any option other than C for Question 49."
+    }
+  ],
+  "rubric_hash": "sha256:39cf8af3d5ae4fbb206988927cfbfbde74e625088290383db638a32d73a84609",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input consists of five distinct multiple-choice questions regarding fire safety codes and calculations. Each question has a single objectively correct answer based on specific regulations (S524, Occupancy codes) or mathematical formulas. Therefore, the rubric must verify the correctness of the selected option for each individual question to ensure the candidate has answered the entire prompt accurately."
+}

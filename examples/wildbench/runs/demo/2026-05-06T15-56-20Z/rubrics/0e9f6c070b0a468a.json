@@ -1,0 +1,37 @@
+{
+  "task_id": "0e9f6c070b0a468a",
+  "input_hash": "sha256:5122e20b469e984b287a7bb595dc2710a2b43e21aed17256051b550d4556fad4",
+  "input_excerpt": "do a gap analysis on sentiment analysis using text analysis for teh litrature review given below:\nLiterature Review:\n\n Sentiment Analysis: Sentiment analysis is a technique used to detect subjective o",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of existing capabilities/strengths",
+      "pass": "The response explicitly lists specific techniques, models, or applications mentioned in the provided text (e.g., aspect-based sentiment analysis, contrastive learning, RNN/LSTM) as established strengths or current states.",
+      "fail": "The response fails to mention any specific techniques or findings from the provided text, or only provides generic definitions of sentiment analysis without referencing the input content."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identification of gaps/limitations",
+      "pass": "The response explicitly identifies missing areas, limitations, or future research directions based on the scope of the provided text (e.g., noting what is NOT covered or implied limitations of the cited studies).",
+      "fail": "The response does not articulate any gaps, limitations, or missing elements, effectively providing only a summary rather than a gap analysis."
+    },
+    {
+      "id": "c3",
+      "criterion": "Grounding in provided input",
+      "pass": "All claims regarding the state of the art or identified gaps are directly derived from or logically inferred from the provided literature review snippet, without introducing external knowledge not present in the text.",
+      "fail": "The response introduces specific studies, techniques, or gaps that are not mentioned in or inferable from the provided text snippet."
+    },
+    {
+      "id": "c4",
+      "criterion": "Structural alignment with 'Gap Analysis'",
+      "pass": "The response is structured to contrast 'what exists' (from the text) against 'what is missing' or 'needs improvement', clearly distinguishing between the two categories.",
+      "fail": "The response is a unstructured narrative or simple summary that does not distinguish between existing contributions and identified gaps."
+    }
+  ],
+  "rubric_hash": "sha256:5eb5ac4156021353b6ccbf3e87546d0ede0049276749e3f6f6c71dc6ad7eddf5",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input requests a 'gap analysis' based on a specific, truncated literature review. This requires the answer to both summarize what is present (strengths/existing work) and identify what is absent or limited (gaps). The criteria focus on: 1) extracting the explicit positives from the text, 2) deriving the negatives/gaps from the text's scope, 3) ensuring strict adherence to the provided text (since it's a specific review snippet), and 4) ensuring the output structure reflects the analytical nature of a 'gap analysis' rather than just a summary."
+}

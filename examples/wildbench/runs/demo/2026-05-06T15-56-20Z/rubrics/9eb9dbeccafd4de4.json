@@ -1,0 +1,37 @@
+{
+  "task_id": "9eb9dbeccafd4de4",
+  "input_hash": "sha256:1b529dec4f549e90e61828d32b92dbeaf5a67eac2ccd19cc1890fa857f40e6bb",
+  "input_excerpt": "Case study: FutureLife Financial Services\nShaun Watkins (age 44) established FutureLife Financial Services 15 years ago. Five years ago he brought\nEmily Redbank (age 49) into the partnership. They are",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identification of key stakeholders and their roles",
+      "pass": "The response explicitly identifies Shaun Watkins, Emily Redbank, and Josie, and correctly describes their current or proposed roles within FutureLife Financial Services as presented in the text.",
+      "fail": "The response fails to mention one or more of the key individuals (Shaun, Emily, Josie) or misidentifies their roles (e.g., stating Josie is already an adviser or that Shaun is an employee)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Recognition of the core business decision",
+      "pass": "The response accurately states that the firm has decided to transition an internal support staff member (Josie) into an adviser role rather than hiring externally.",
+      "fail": "The response incorrectly states that the firm is hiring externally, or fails to mention the specific decision regarding Josie's transition."
+    },
+    {
+      "id": "c3",
+      "criterion": "Acknowledgment of regulatory context",
+      "pass": "The response mentions that the principals hold an Australian Financial Services (AFS) licence, indicating awareness of the regulatory environment.",
+      "fail": "The response omits any mention of the AFS licence or regulatory status despite it being a explicit fact in the input."
+    },
+    {
+      "id": "c4",
+      "criterion": "Identification of client demographic",
+      "pass": "The response identifies that Shaun’s clients are predominantly self-funded retirees.",
+      "fail": "The response fails to specify the client demographic or provides an incorrect demographic not supported by the text."
+    }
+  ],
+  "rubric_hash": "sha256:e5a4758b04e2094f61af455fa47687507983fd77d061347101bd3e2c2c5ec619",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a truncated case study introduction. Since the specific question prompt is missing, the criteria focus on the accurate extraction and representation of the explicit facts provided in the visible text: the key personnel, the strategic decision made, the regulatory context, and the client base. These are the only objective elements available to evaluate without the rest of the prompt."
+}

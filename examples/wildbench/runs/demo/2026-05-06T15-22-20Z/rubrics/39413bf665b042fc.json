@@ -1,0 +1,31 @@
+{
+  "task_id": "39413bf665b042fc",
+  "input_hash": "sha256:f35b6e8f8e51ce7d28e898e5c37bf9fcdf71a0a20adacdc6b8a8562099acaa99",
+  "input_excerpt": "'How have ethnically diverse states in Central and Eastern Europe been consolidated during the post-communist period, and to what extent has this consolidation been consistent with respect for and pro",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response names at least one specific country from Central or Eastern Europe.",
+      "pass": "The response explicitly states the name of at least one country located in Central or Eastern Europe (e.g., Poland, Hungary, Romania, Slovakia, Ukraine, Estonia, Latvia, Lithuania, Serbia, Croatia, Bulgaria, Czechia, Slovenia, Albania, North Macedonia, Bosnia and Herzegovina, or similar widely accepted members of the region).",
+      "fail": "The response does not name any country from Central or Eastern Europe — it uses only generic terms like 'some states', 'certain countries', or regions without naming a single qualifying country."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response addresses both parts of the compound question: (a) how ethnically diverse states were consolidated post-communist, and (b) the extent to which that consolidation respected/protected national minorities.",
+      "pass": "The response contains distinct, substantive discussion of both (a) processes or mechanisms of state consolidation (e.g., constitution-making, institutional reform, electoral system design, language laws, minority representation) *and* (b) evaluation of how those processes related to respect for/protection of national minorities (e.g., inclusion/exclusion, legal safeguards, discrimination, autonomy arrangements).",
+      "fail": "The response omits substantive discussion of either (a) state consolidation processes *or* (b) the relationship between those processes and minority rights — e.g., discusses only consolidation without linking it to minorities, or only minority status without grounding it in post-communist state-building."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response restricts its empirical scope to one or two countries, as instructed.",
+      "pass": "The response focuses analysis on exactly one or two named countries from Central or Eastern Europe; any additional country mentioned is only for brief comparative context (e.g., 'unlike Romania, Slovakia...') and does not receive independent analytical treatment.",
+      "fail": "The response analyzes three or more countries from Central or Eastern Europe as primary cases — i.e., provides substantive, non-token discussion (e.g., historical detail, policy description, evaluation) for three or more such countries."
+    }
+  ],
+  "rubric_hash": "sha256:5e566381b059d14395438f8f0eddcdf70accf19bcbd8889ce4fba3754c8e3670",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a focused academic essay prompt with three explicit constraints: (1) geographic scope (Central/Eastern Europe), (2) thematic duality (consolidation + minority protection), and (3) case-number limit (one or two countries). These directly yield three operational, binary-checkable criteria tied to naming, dual-topic coverage, and case-count fidelity."
+}

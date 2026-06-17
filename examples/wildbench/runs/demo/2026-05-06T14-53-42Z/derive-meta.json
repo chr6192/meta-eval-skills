@@ -1,0 +1,34 @@
+{
+  "n_total": 100,
+  "n_ok": 0,
+  "n_schema_fail": 0,
+  "n_isolation_violation": 0,
+  "n_llm_error": 100,
+  "isolation_mode": "strict",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "judge_model": "qwen3.6-plus",
+  "rubric_min_criteria": 2,
+  "rubric_max_criteria": 5,
+  "rejected_examples_first_5": [
+    {
+      "task_id": "ae006110bb364606",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "task_id": "8e03e31d4ed3413b",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "task_id": "e0a2ff69ca8f4667",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "task_id": "df80fe35b4b544b4",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "task_id": "f4b525741dd84c5b",
+      "reason": "llm_error: HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "12437b66e1da4ff3",
+  "input_hash": "sha256:5276782d047eed1cf125f7a457ad6f7089e8993425c39e6c83d7fc569ed51c56",
+  "input_excerpt": "Your Assignment\nAs to the choice between selling the Abbott farm to either Barkley Homes or Davis Stables, you are truly indifferent. Indeed, by law, you must be solely concerned with maximizing the e",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The strategy must explicitly state a preference for a cash deal over seller-financing, grounded in the estate’s fiduciary duty and the library trustees’ conditions.",
+      "pass": "The reply contains at least one sentence stating that a straight cash deal is preferred (or optimal) and cites either (a) the charitable beneficiary’s interest, (b) the trustees’ non-negotiable financing terms, or (c) the 10% discount applied to financed amounts.",
+      "fail": "The reply never states or implies a preference for cash over financing, or contradicts it (e.g., says financing is equally acceptable or preferable)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The strategy must incorporate the 30-day closing deadline as a binding constraint on any agreement with Barkley Homes or Davis Stables.",
+      "pass": "The reply explicitly references the requirement that any purchase and sale agreement with Barkley Homes or Davis Stables must include a closing date within thirty days, and treats this as a non-negotiable condition for deal validity.",
+      "fail": "The reply omits any mention of the 30-day closing deadline, or treats it as optional, negotiable, or irrelevant to the strategy."
+    },
+    {
+      "id": "c3",
+      "criterion": "The strategy must conditionally evaluate Stephanie Abbott’s $300,000 farmhouse offer solely in terms of its net effect on total estate value — not sentiment or fairness.",
+      "pass": "The reply states that Stephanie Abbott’s offer will only be considered if it increases (or does not reduce) the total value of the estate, and explicitly links that evaluation to the appraiser’s $1,400,000–$1,695,000 valuation range for the full property.",
+      "fail": "The reply endorses Stephanie Abbott’s offer without tying it to net estate value, justifies it using sentiment/attachment, or treats it as independently valuable regardless of impact on overall proceeds."
+    },
+    {
+      "id": "c4",
+      "criterion": "The strategy must address the cluster zoning proposal as a leverageable value-enhancer — specifically noting its ~50% land value uplift and 80% passage probability — when engaging either buyer.",
+      "pass": "The reply names the cluster regulation, states both its estimated value impact (~50% land uplift) and likelihood (~80% chance), and indicates intent to disclose or use it to justify higher pricing with Barkley Homes or Davis Stables.",
+      "fail": "The reply omits the cluster regulation entirely, misstates its value impact or probability, or fails to connect it to negotiation leverage with either buyer."
+    }
+  ],
+  "rubric_hash": "sha256:6aa43a08b5b21ff674945048804e365531ce63a6f57c48562cba34906a6b088b",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates four non-optional, operationally concrete constraints: (1) cash preference rooted in trustee terms and fiduciary duty; (2) hard 30-day closing deadline for developer deals; (3) strict value-based (not sentimental) evaluation of Stephanie Abbott’s offer; (4) strategic deployment of the cluster zoning proposal with quantified parameters (50% uplift, 80% odds). Each criterion is directly anchored to unambiguous, textual imperatives in the prompt and is verifiable via presence/absence and fidelity of those elements in the response."
+}

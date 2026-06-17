@@ -1,0 +1,37 @@
+{
+  "task_id": "70988116cd02401b",
+  "input_hash": "sha256:fc4593041df4f531eb213428c9a3b8b8376fae19162a879375ab1dac016c9d5c",
+  "input_excerpt": "1- Compare between two Egyptian brands (Talaat Moustafa Group’s branch in Abu Dhabi and Al Mokawloon Al Arab in Saudi Arabia ) that\nwent internationally in different places/countries.\n2- Identify the ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct identification of the two specific entities and their international locations as defined in the prompt.",
+      "pass": "The response explicitly analyzes Talaat Moustafa Group (TMG) in the context of its Abu Dhabi operations and Al Mokawloon Al Arab in the context of its Saudi Arabia operations.",
+      "fail": "The response fails to distinguish between the two brands, analyzes the wrong branches/locations, or substitutes different companies entirely."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identification of Entry Strategy and Entry Orientation for both brands.",
+      "pass": "The response explicitly names the market entry strategy (e.g., Joint Venture, FDI, Export) and entry orientation (e.g., Ethnocentric, Polycentric) for both TMG and Al Mokawloon Al Arab.",
+      "fail": "The response omits the entry strategy or orientation for either brand, or provides generic definitions without applying them to the specific cases."
+    },
+    {
+      "id": "c3",
+      "criterion": "Detailed analysis of the Product element including the three levels and a specific product strategy.",
+      "pass": "For each brand, the response identifies the Core, Actual, and Augmented product levels, states whether these levels changed from the domestic environment, and selects one of the 5 international product strategies (e.g., Straight Extension, Adaptation) with a justification.",
+      "fail": "The response fails to break down the product into the three required levels, does not address changes from the domestic market, or omits the selection and justification of a specific product strategy."
+    },
+    {
+      "id": "c4",
+      "criterion": "Analysis of the Price element including strategy and determinants.",
+      "pass": "For each brand, the response identifies the specific pricing strategy used and lists the determinants (factors influencing the price) in that international market.",
+      "fail": "The response discusses price generally without naming a specific strategy or fails to identify the determinants of pricing for either brand."
+    }
+  ],
+  "rubric_hash": "sha256:98496ac07ff7c328ad5c272ed734cdc4854c0253397d55c8b6f11fe51b44b850",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a structured academic business case study requiring specific theoretical frameworks (Entry Strategy, 4Ps, Three Levels of Product). The criteria are derived directly from the explicit instructions: comparing two specific entities, identifying entry modes, and dissecting the Marketing Mix (Product and Price are explicitly detailed in the visible text; Place is truncated so it is excluded to avoid guessing). The criteria enforce the binary presence of these specific analytical components."
+}

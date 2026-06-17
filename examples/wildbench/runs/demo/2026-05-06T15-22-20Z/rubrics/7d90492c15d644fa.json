@@ -1,0 +1,31 @@
+{
+  "task_id": "7d90492c15d644fa",
+  "input_hash": "sha256:9c88a560f3c5be6e80211fe3ab32193ee716ad212439c08172176ecd0930349d",
+  "input_excerpt": "Determine and describe optimal gear ratios using prime or odd-numbered chainrings and rear sprockets for professional fixed gear criterium racing.",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Specifies at least one concrete gear ratio (e.g., chainring teeth : sprocket teeth) that satisfies the constraint of both chainring and sprocket being prime or odd-numbered.",
+      "pass": "The response includes at least one explicit gear ratio expressed as two integers (e.g., '47:15' or '43:17') where both numbers are odd and at least one is prime (or both are prime); the ratio is presented as a candidate for optimal use in professional fixed gear criterium racing.",
+      "fail": "No explicit gear ratio is provided, or every listed ratio contains at least one even number (e.g., '48:16', '44:15'), or all listed ratios use only composite odd numbers (e.g., '49:21') with no prime-numbered component."
+    },
+    {
+      "id": "c2",
+      "criterion": "Justifies why the specified gear ratio(s) are optimal *for professional fixed gear criterium racing*, referencing at least one race-specific demand (e.g., acceleration, cornering cadence, track length, or sprint responsiveness).",
+      "pass": "The response explicitly links a stated gear ratio to a feature of professional criterium racing — such as rapid accelerations out of corners, typical lap duration, average speed on short circuits, or fixed-gear-specific handling — and explains how the ratio supports that demand.",
+      "fail": "No justification ties the gear ratio(s) to criterium racing conditions; instead, justification refers only to generic cycling (e.g., 'efficiency' or 'climbing'), road racing, time trialing, or omits justification entirely."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between chainring and rear sprocket requirements by separately addressing why prime/odd constraints apply to each component in the context of fixed gear drivetrain performance.",
+      "pass": "The response treats chainring and sprocket independently — e.g., explains why using a prime-numbered chainring reduces chain wear harmonics *and* why an odd-numbered sprocket improves chain tension or skid patch distribution — both within fixed gear criterium use.",
+      "fail": "The response applies the 'prime or odd' requirement as a single undifferentiated condition (e.g., 'use odd gears') without assigning distinct functional rationales to chainring vs. sprocket, or conflates them into a single mechanical effect not separable by component."
+    }
+  ],
+  "rubric_hash": "sha256:48c784774c421bf3b368de25428ff1b9f47c78845d5d5c39a333bc93fe1d20bb",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates determination *and description* of optimal gear ratios under two simultaneous, component-specific constraints (prime/odd chainrings *and* prime/odd sprockets) for a highly specific competitive context (professional fixed gear criterium racing); this necessitates criteria for concrete ratio specification, race-context justification, and component-level rationale differentiation."
+}

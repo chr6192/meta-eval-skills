@@ -1,0 +1,12 @@
+{
+  "task_id": "6b82d06bd7f3422e",
+  "input_hash": "sha256:684ae2111afe596701f5fa629f56743c8529dae855401b0945ebbb6d539e6f47",
+  "input_excerpt": "which one is most likely",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a standalone fragment lacking options, context, or a subject domain, making it impossible to derive specific, operational pass/fail criteria anchored to the request."
+}

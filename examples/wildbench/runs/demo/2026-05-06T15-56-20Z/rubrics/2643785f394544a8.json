@@ -1,0 +1,37 @@
+{
+  "task_id": "2643785f394544a8",
+  "input_hash": "sha256:f510deb89ba069bd58a812c73cf7389991b3503088a7a67f82e51d1c441e8bef",
+  "input_excerpt": "\"the liquid cock love\" could you give me three possible translations in spanish that sounds natural for native spanish speakers and tell why ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides exactly three distinct Spanish translations",
+      "pass": "The response lists exactly three separate translation options for the phrase.",
+      "fail": "The response provides fewer than three, more than three, or fails to provide distinct translation options."
+    },
+    {
+      "id": "c2",
+      "criterion": "Includes an explanation for each translation",
+      "pass": "Each of the three translations is accompanied by a specific reason or justification for its usage or nuance.",
+      "fail": "One or more translations are provided without any accompanying explanation or justification."
+    },
+    {
+      "id": "c3",
+      "criterion": "Translations are in Spanish",
+      "pass": "All three provided translations are written in the Spanish language.",
+      "fail": "One or more of the provided translations are in a language other than Spanish."
+    },
+    {
+      "id": "c4",
+      "criterion": "Addresses the semantic components of the source phrase",
+      "pass": "The translations attempt to convey the meaning of the individual words 'liquid', 'cock' (rooster/chicken or slang), and 'love', or explicitly address the ambiguity/nonsense nature of the combination.",
+      "fail": "The translations ignore key semantic components of the source phrase or provide unrelated text."
+    }
+  ],
+  "rubric_hash": "sha256:5d55144259a3eb4695cba0d882f68cad2a376d80f449fb689a97f926c9b52749",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests 'three possible translations', requiring a count check (c1). It asks to 'tell why', necessitating an explanation for each option (c2). The target language is specified as 'Spanish' (c3). The source phrase 'the liquid cock love' is semantically ambiguous/absurd, so a good answer must grapple with the meaning of these specific words rather than ignoring them (c4)."
+}

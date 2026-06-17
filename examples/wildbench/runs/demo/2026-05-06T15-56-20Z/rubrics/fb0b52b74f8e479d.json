@@ -1,0 +1,37 @@
+{
+  "task_id": "fb0b52b74f8e479d",
+  "input_hash": "sha256:2e5d3e9b66a5b92c3a70915b71826ef2e71a39ab1e70ef7ae9e91698078467b6",
+  "input_excerpt": "Bracket Labels\nClause Level\nS - simple declarative clause, i.e. one that is not introduced by a (possible empty) subordinating conjunction or a wh-word and that does not exhibit subject-verb inversion",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correct distinction between SBAR and SBARQ based on clause type",
+      "pass": "Direct questions introduced by wh-words are labeled SBARQ, while indirect questions and relative clauses introduced by wh-words are labeled SBAR.",
+      "fail": "Indirect questions or relative clauses are labeled SBARQ, or direct wh-questions are labeled SBAR."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correct identification of inverted structures (SINV vs SQ)",
+      "pass": "Inverted declarative sentences are labeled SINV, and inverted yes/no questions or the main clause of a wh-question are labeled SQ.",
+      "fail": "Inverted declarative sentences are labeled SQ, or inverted questions are labeled SINV."
+    },
+    {
+      "id": "c3",
+      "criterion": "Correct identification of simple declarative clauses (S)",
+      "pass": "Clauses that are not introduced by subordinating conjunctions/wh-words and do not exhibit subject-verb inversion are labeled S.",
+      "fail": "Clauses meeting the definition of S are labeled as SBAR, SINV, SQ, or SBARQ."
+    },
+    {
+      "id": "c4",
+      "criterion": "Consistent use of provided bracket labels",
+      "pass": "All labels used in the output are drawn from the set of definitions provided in the input (e.g., S, SBAR, SBARQ, SINV, SQ, ADJP, etc.).",
+      "fail": "The output uses labels not defined in the input text or invents new label categories."
+    }
+  ],
+  "rubric_hash": "sha256:94d34e567130a49aecba14943884b4361173a5a2be8e3df618083da1f4985fdc",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input provides specific linguistic definitions for Penn Treebank-style bracket labels. The criteria focus on the most complex distinctions provided in the text: differentiating SBAR from SBARQ (specifically regarding indirect questions/relative clauses) and distinguishing inverted declaratives (SINV) from inverted questions (SQ). A fourth criterion ensures adherence to the provided taxonomy."
+}

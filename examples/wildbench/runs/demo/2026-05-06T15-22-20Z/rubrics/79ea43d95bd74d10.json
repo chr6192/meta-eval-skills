@@ -1,0 +1,37 @@
+{
+  "task_id": "79ea43d95bd74d10",
+  "input_hash": "sha256:14c6f2156602aaf58cee9b7d0f4fc8c60cde5275dff0ceb3ed47807ddb0aa003",
+  "input_excerpt": "\t\t\t\t\t\t\t\t\t\n\t\tName:\tNonso Dike\t\t\t\t\t\t\n\t\tDescription:\tPractice Marketing – Group Corporation (multiplayer)\t\t\t\t\t\t\n\t\t\tTurn:\tTurn 1\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\tCashflow Report:\t\t\t\t\t\t\t\n\t\t\tCorporation\tTeam 11\tT",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response identifies Team 11’s actual target segment (Outdoor Enthusiasts) and correctly references at least one specific, verifiable decision from Team 11’s Decisions section (e.g., model adopted, strap change, price set, distribution deals, or advertising platform).",
+      "pass": "The response names 'Outdoor Enthusiasts' as Team 11's target segment AND cites at least one concrete, unambiguous Team 11 decision from the 'Decisions' subsection (e.g., 'adopted the Large Rectangular model', 'added Wilderness Cable Network at frequency 1x', 'increased price to $98.00', or 'added distribution deal with High End Outdoor').",
+      "fail": "The response either misidentifies Team 11’s target segment OR fails to cite any specific, verifiable Team 11 decision from the provided Decisions section — e.g., uses generic terms like 'we chose a premium model' without naming 'Large Rectangular', or says 'we advertised on TV' without naming 'Wilderness Cable Network' or 'National Network'."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response explains at least one causal relationship between Team 11’s decisions and a quantified outcome in the Cashflow Report or KPIs (e.g., links pricing, cost changes, or media spending to Net Profit, ROM, Market Share, or Final Balance).",
+      "pass": "The response explicitly connects a Team 11 decision (e.g., 'set price to $98.00') to a specific numerical outcome for Team 11 in the data (e.g., 'resulting in Gross Margin of $0.43', 'contributing to Net Profit of -$4,351.60', or 'yielding ROM of -50%').",
+      "fail": "The response makes no explicit, data-grounded causal claim — e.g., states 'our pricing was too high' without referencing Team 11’s $98.00 price, its $35.00 unit cost, or the resulting $4,348.40 Gross Profit or -$4,351.60 Net Profit."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response compares Team 11’s performance to at least one other team using a metric explicitly present in the provided KPIs or Cashflow Report (e.g., Profit Rank, ROM, Market Share, or Final Balance).",
+      "pass": "The response names at least one other team (e.g., 'Team 20', 'Troy Taylor') AND cites a specific, directly comparable metric from the tables (e.g., 'Team 11’s ROM of -50% vs. Troy Taylor’s ROM of 42%', or 'Team 11’s Market Share Rank of 5 vs. Team 20’s Rank of 1').",
+      "fail": "The response makes no comparison to another team using any metric from the provided tables — e.g., says 'others did better' without naming a team and quoting their ROM, Profit Rank, or Market Share Rank."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response includes a forward-looking recommendation for a new game that specifies both a target segment *and* at least one element of the marketing mix (product, price, place/distribution, or promotion), grounded in insights from Team 11’s outcomes.",
+      "pass": "The response proposes a concrete new target segment (e.g., 'Urban Commuters') AND specifies at least one revised marketing mix element (e.g., 'price at $65.00', 'use Social Media instead of National Network', 'add Laptop Sleeve', or 'partner with University Store') — and explicitly ties that choice to a lesson from Team 11’s data (e.g., 'because ROM was -50% with broad media, we’d focus on targeted digital channels').",
+      "fail": "The response either omits a specific new target segment, omits a specific new marketing mix element, or fails to connect the recommendation to Team 11’s reported outcomes (e.g., says 'we’d pick a different segment' without naming one, or 'we’d spend less on ads' without citing Team 11’s $8,700 Media Spending or -50% ROM)."
+    }
+  ],
+  "rubric_hash": "sha256:b65885414cc63833e45f168c7517cfd674e004d3ed8bce798aa88ab874ae1dd2",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates a reflective, Team-11-specific analysis using the provided data tables and decisions; it requires grounding in Team 11's actual inputs (target segment, decisions), outputs (Net Profit, ROM, Rank), cross-team comparisons, and forward-looking revision — all of which are concretely present and uniquely specified in the input. Four binary criteria capture these non-negotiable anchors: correct identification of Team 11’s context, causal explanation using numbers, comparative benchmarking, and actionable, data-informed redesign."
+}

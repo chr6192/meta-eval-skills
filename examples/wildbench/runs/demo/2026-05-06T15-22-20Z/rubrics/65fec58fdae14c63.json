@@ -1,0 +1,37 @@
+{
+  "task_id": "65fec58fdae14c63",
+  "input_hash": "sha256:3fbcc89d10f5b412d285d24be39df67415fab36ccb9ae0e8bd3983c93c71e410",
+  "input_excerpt": "Days of Iron\n\nDays of Iron is set in a fantasy world based on the Cold War with the center of the game being the Republic of Santo Domingo, which are based on Latin American and East Asian democracies",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Correctly identifies Francisco Gutierrez as the protagonist and public accountant.",
+      "pass": "The response names 'Francisco Gutierrez' and explicitly states he is a public accountant (or equivalent unambiguous phrasing like 'government accountant' or 'certified public accountant in Santo Domingo'); no other character is named as the protagonist.",
+      "fail": "The response fails to name Francisco Gutierrez, misidentifies another character (e.g., Catalina Lopez or Empress Sophie) as the protagonist, or omits his occupation as public accountant."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurately states that the coup plot is backed by Kamaren’s Intelligence Agency.",
+      "pass": "The response explicitly attributes the coup plot to 'Kamaren’s Intelligence Agency' (or 'Intelligence Agency of Kamaren') as stated in the input; no other foreign agency is substituted or omitted as the backer.",
+      "fail": "The response omits Kamaren’s Intelligence Agency as the backer, names a different entity (e.g., 'Rumberg', 'Pilastein', or 'Worker's Federation'), or incorrectly implies domestic actors alone orchestrated the plot without Kamaren’s involvement."
+    },
+    {
+      "id": "c3",
+      "criterion": "Identifies Empress Sophie of Pilastein as the guest companion in the state visit mission and confirms her connection to Days of Blood.",
+      "pass": "The response names 'Empress Sophie of Pilastein' as a guest companion during the state visit mission and explicitly links her to 'Days of Blood' (e.g., 'heroine of Days of Blood' or 'protagonist of Days of Blood').",
+      "fail": "The response either omits Empress Sophie’s role in the state visit mission, misidentifies her title/nation (e.g., 'Queen of Rumberg'), or fails to associate her with Days of Blood."
+    },
+    {
+      "id": "c4",
+      "criterion": "States that President Catalina Lopez is the elected leader of the Republic of Santo Domingo and chairwoman of the Domingan Nationalist Party.",
+      "pass": "The response includes both: (1) 'Catalina Lopez' as President of the Republic of Santo Domingo, and (2) her role as 'chairwoman of the Domingan Nationalist Party'; neither fact may be omitted or contradicted.",
+      "fail": "The response omits either her presidency or her party leadership, misstates her party affiliation (e.g., 'Communal Party'), or contradicts the input by claiming she is not president or not chairwoman."
+    }
+  ],
+  "rubric_hash": "sha256:7be3bdd69f6b897c03683f97f7ecdacf5652221ca75ff2aa21f3817f04626b43",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense lore dump with multiple named characters, geopolitical entities, and causal relationships; four unambiguous, non-overlapping factual anchors emerge: protagonist identity+occupation, foreign sponsor of coup, Empress Sophie’s dual role (guest + Days of Blood link), and Catalina Lopez’s dual institutional role (President + party chair). All are explicitly stated, uniquely specified, and required for faithful representation of the narrative setup."
+}

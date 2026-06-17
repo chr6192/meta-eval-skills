@@ -1,0 +1,37 @@
+{
+  "task_id": "3a3eed71321c43a8",
+  "input_hash": "sha256:2376fe756ecc9678fc97eac401f79367d6c228c1ca12c591912fc94414804ef1",
+  "input_excerpt": "rank the 50 US states in regards to following the federal IDEA ACT",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Completeness of State Coverage",
+      "pass": "The response lists exactly all 50 US states, with no omissions, duplicates, or inclusion of non-state jurisdictions.",
+      "fail": "The response omits one or more states, lists fewer/more than 50 entries, or includes non-state territories/D.C. as state rankings."
+    },
+    {
+      "id": "c2",
+      "criterion": "Explicit Ordinal Ranking Structure",
+      "pass": "States are presented in a clear, numbered or sequential order from 1 to 50 (or equivalent) indicating a defined best-to-worst or worst-to-best hierarchy.",
+      "fail": "States are listed alphabetically, grouped into unranked tiers/buckets, or presented without an explicit ordinal sequence."
+    },
+    {
+      "id": "c3",
+      "criterion": "IDEA-Specific Relevance",
+      "pass": "The ranking explicitly references the Individuals with Disabilities Education Act (IDEA) and directly ties each state's position to IDEA compliance, implementation, dispute rates, or special education outcomes.",
+      "fail": "The ranking relies on general education quality, overall school funding, graduation rates, or other metrics not explicitly connected to IDEA requirements or performance."
+    },
+    {
+      "id": "c4",
+      "criterion": "Methodology or Source Transparency",
+      "pass": "The response explicitly names the data source, report, or defines the specific metrics/criteria used to construct the ranking order.",
+      "fail": "The ranking is presented as an absolute or standalone list without citing a source, dataset, or explaining how the state positions were determined."
+    }
+  ],
+  "rubric_hash": "sha256:7600fd0dc3b2449a6496d85c7ce61405c7e4c145ca8d0a6af3a7db5c08619eb7",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input demands a complete, ordered list of all 50 states specifically evaluated on IDEA compliance. Because IDEA is a federal mandate with no single official compliance ranking, a high-quality answer must transparently state the source or metrics used to generate the list, ensure all 50 states are included in a strict ordinal format, and explicitly ground the evaluation in IDEA-related factors rather than general education performance."
+}

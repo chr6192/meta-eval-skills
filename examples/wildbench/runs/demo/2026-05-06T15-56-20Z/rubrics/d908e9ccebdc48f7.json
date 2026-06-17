@@ -1,0 +1,31 @@
+{
+  "task_id": "d908e9ccebdc48f7",
+  "input_hash": "sha256:325a0ca906c1767159d9d7a9168eaa7b93962976d8456a721c131fc4e7bc4a5d",
+  "input_excerpt": "expand on the business plan for these products with emphasis on the financing required to achieve 1 million Euroe in sales",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Inclusion of specific financing details",
+      "pass": "The response explicitly identifies specific sources or types of financing (e.g., bank loans, venture capital, bootstrapping, grants) required to support the business plan.",
+      "fail": "The response discusses general business strategies or sales tactics without mentioning specific mechanisms or sources of capital."
+    },
+    {
+      "id": "c2",
+      "criterion": "Alignment with the 1 million Euro sales target",
+      "pass": "The response explicitly references the 1 million Euro sales goal and connects the financing requirements or business activities directly to achieving this specific monetary target.",
+      "fail": "The response provides a generic business plan expansion that does not mention the 1 million Euro figure or fails to link the financial needs to this specific revenue milestone."
+    },
+    {
+      "id": "c3",
+      "criterion": "Expansion of product-focused business elements",
+      "pass": "The response includes concrete business plan components related to the products, such as go-to-market strategy, production scaling, or customer acquisition costs.",
+      "fail": "The response consists solely of high-level financial abstracts or vague motivational statements without detailing operational steps related to the products."
+    }
+  ],
+  "rubric_hash": "sha256:340c6bdc222ef0d066db4aef44fc2565e70de2080512c287d89046a95ce6757a",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests three things: an expansion of a business plan for specific products, an emphasis on financing, and a constraint tied to a 1 million Euro sales target. The criteria are derived directly from these constraints: c1 ensures the 'financing' emphasis is met with specific sources; c2 ensures the '1 million Euro' constraint is central to the logic; c3 ensures the output is actually a 'business plan expansion' rather than just a financial summary."
+}

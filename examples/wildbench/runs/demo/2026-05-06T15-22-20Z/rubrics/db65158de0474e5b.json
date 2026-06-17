@@ -1,0 +1,31 @@
+{
+  "task_id": "db65158de0474e5b",
+  "input_hash": "sha256:22c5479087231209ad390e2afa7cfdddf25b0de172df51ab81e85aed91adbfa9",
+  "input_excerpt": "\"ou are working as a consultant specialising in organisational culture. You have been handed some client notes by a colleague and asked to comment on the culture in place and how it might affect the o",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Applies the Cultural Web framework explicitly by naming and addressing all six elements (stories, rituals and routines, symbols, organisational structure, control systems, power structures).",
+      "pass": "The response explicitly names each of the six Cultural Web elements and provides at least one concrete, input-grounded example or observation for each element drawn from the client notes.",
+      "fail": "The response omits at least one of the six Cultural Web elements (stories, rituals and routines, symbols, organisational structure, control systems, power structures) or fails to link any named element to evidence from the input text."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identifies at least two distinct cultural tensions or misalignments within the Cultural Web analysis.",
+      "pass": "The response identifies and labels at least two specific contradictions or misalignments between Cultural Web elements (e.g., 'rituals and routines' contradict 'control systems', or 'power structures' undermine 'organisational structure') using evidence directly from the input.",
+      "fail": "The response describes cultural features without identifying any tension, contradiction, or misalignment between Cultural Web elements — e.g., lists elements in isolation or asserts coherence without evidentiary conflict."
+    },
+    {
+      "id": "c3",
+      "criterion": "Links cultural analysis to implications for future performance using at least one input-specified business outcome.",
+      "pass": "The response explicitly connects a cultural insight (from the Cultural Web analysis) to at least one future performance outcome mentioned in the input: staff retention rates, profitability, customer disputes, outsourcing outcomes, or technical decision paralysis ('technical puralysis').",
+      "fail": "The response makes generic or unsupported claims about future performance (e.g., 'culture may hurt growth') without anchoring the implication to at least one of the five specified business outcomes from the input."
+    }
+  ],
+  "rubric_hash": "sha256:47f823bb5bdfdbfad40fe8d2e79c675709cd397b3bdf6d9fedc4a8dc75cb4667",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input explicitly requests use of the Cultural Web framework and requires analysis of culture *and* its implications for future performance; it also supplies rich, concrete details across six Cultural Web domains (e.g., 'work hard, play hard' = rituals/routines; gender imbalance & manager-developer friction = power structures; time-recording project = control system; Ron Yeates' legacy vs. current managers = stories; outsourced support = structure/ritual shift; 'technical puralysis' = control/systems misalignment). These three criteria are necessary and sufficient to verify faithful, grounded application of the requested framework and its mandated forward-looking assessment."
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "9b449222b6cb462c",
+  "input_hash": "sha256:b47d490f3a54ce0d4db2c8c2aab2b6881b754850d03a97576a0b97855776989a",
+  "input_excerpt": "Banking, Fraud detecting, Financial analytics, Customer behavior analytics, Risk management, Accounting, Payments, Insurtech, Trading Instruments. Use your knolege in that and write down 3 more sequen",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response provides exactly three distinct sequences.",
+      "pass": "The output contains exactly three items that are presented as sequences (lists or series of related terms).",
+      "fail": "The output contains fewer than three or more than three sequences, or fails to present them as distinct sequences."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each sequence consists of terms relevant to the specified financial and banking domains.",
+      "pass": "All terms within each of the three sequences belong to the domains of Banking, Fraud Detection, Financial Analytics, Customer Behavior Analytics, Risk Management, Accounting, Payments, Insurtech, or Trading Instruments.",
+      "fail": "At least one sequence contains terms unrelated to the specified financial and banking domains (e.g., cooking, sports, general technology)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The items within each sequence form a logical progression or coherent categorical group.",
+      "pass": "The terms in each sequence follow a recognizable pattern, such as a process flow, hierarchical structure, or thematic clustering, rather than being a random assortment of keywords.",
+      "fail": "The terms in any sequence appear randomly selected with no discernible logical connection, order, or thematic unity."
+    }
+  ],
+  "rubric_hash": "sha256:dd09f3767e4321a1dfec48c12a9d388123f6903c701d664848cd729e1c1e6cdb",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests '3 more sequences' based on a provided list of financial domain keywords. Therefore, the criteria must verify the count (exactly 3), the domain relevance (financial/banking context), and the structural integrity of a 'sequence' (logical ordering or grouping vs. random lists). These are direct, operational constraints derived from the prompt's instructions."
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "a889b35051c7484d",
+  "input_hash": "sha256:34644e5cf41a794013fa761d97bad6d2c568546364525d0122dd9a04957ea09a",
+  "input_excerpt": "How do I compute the volume of a cone with radius a and height h using spherical polars",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Use of spherical polar coordinates for integration",
+      "pass": "The solution explicitly sets up the volume integral using spherical polar coordinates (variables such as r, theta, phi or rho, etc.) and the corresponding Jacobian/differential volume element.",
+      "fail": "The solution uses Cartesian, cylindrical, or standard geometric formulas without setting up an integral in spherical polar coordinates."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correct definition of integration limits for the cone geometry",
+      "pass": "The limits of integration correctly describe a cone with radius 'a' and height 'h' (e.g., the polar angle limit is derived from arctan(a/h) or equivalent geometric constraint).",
+      "fail": "The limits of integration describe a different shape (such as a sphere, hemisphere, or cylinder) or do not incorporate both 'a' and 'h' to define the cone's aperture."
+    },
+    {
+      "id": "c3",
+      "criterion": "Mathematical correctness of the final volume result",
+      "pass": "The final computed volume is exactly (1/3) * pi * a^2 * h.",
+      "fail": "The final computed volume differs from (1/3) * pi * a^2 * h."
+    }
+  ],
+  "rubric_hash": "sha256:ae1be77cf8d4f0882c1051acd618ad65ae9819f07adcd1df642e8f1aec57bc9d",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifically requests a derivation using 'spherical polars', which necessitates checking for the correct coordinate system usage (c1) and the specific geometric mapping of the cone's dimensions to angular/radial limits (c2). The fundamental mathematical truth of the volume formula serves as the final verification criterion (c3)."
+}

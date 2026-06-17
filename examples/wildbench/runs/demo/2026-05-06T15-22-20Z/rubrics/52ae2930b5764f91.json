@@ -1,0 +1,31 @@
+{
+  "task_id": "52ae2930b5764f91",
+  "input_hash": "sha256:f77b850a1dbf029ba82be460172400efc5f1acef5a2ecd0a5b5fe3da13e33f71",
+  "input_excerpt": "Is it true that the maternal genes build the frontal cortex while the paternal genes build the limbic system?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "States whether the claim is true or false (or equivalent unambiguous truth-value judgment).",
+      "pass": "Contains a clear, direct assertion that the claim is 'true', 'false', 'not true', 'incorrect', 'unsupported', or synonymous binary truth evaluation — not hedged, conditional, or deferred.",
+      "fail": "Fails to assert any truth value for the claim (e.g., only describes background, asks a follow-up question, says 'it's complicated', or omits judgment entirely)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Addresses both parts of the dichotomous biological claim: maternal genes → frontal cortex AND paternal genes → limbic system.",
+      "pass": "Explicitly evaluates the relationship between maternal genes and the frontal cortex *and* the relationship between paternal genes and the limbic system — either jointly or separately — without omitting either pairing.",
+      "fail": "Evaluates only one of the two gene-brain mappings (e.g., discusses only maternal/frontal or only paternal/limbic) or conflates them without distinguishing the two assertions."
+    },
+    {
+      "id": "c3",
+      "criterion": "Bases the evaluation on neurobiological or genetic evidence (not opinion, analogy, or unrelated domains).",
+      "pass": "References at least one concept from neuroscience, genetics, epigenetics, or developmental biology (e.g., genomic imprinting, brain development, gene expression in neural tissue, regional neurogenesis) when justifying or qualifying the judgment.",
+      "fail": "Justifies or frames the response solely using non-scientific reasoning (e.g., philosophical, anecdotal, metaphorical, or lay speculation) with no anchoring in relevant biological domains."
+    }
+  ],
+  "rubric_hash": "sha256:dbba1a48ae69a29e3585dfd10faaac4ad6358bfd5ba25b5ca4fda3bc59b629fa",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a factual, biologically precise yes/no question asserting a specific asymmetric mapping between parental origin of genes and brain structure development; it demands a truth evaluation, requires disambiguation of two linked claims, and inherently invokes empirical domains (neuroscience/genetics) for justification — all three criteria are necessary and directly derivable from the input’s logical and disciplinary structure."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "a615cce379ca45d0",
+  "input_hash": "sha256:541308b7089f9186ca9292ee79ce049aab22d03d8bb2bec4f72529b6e48b74f3",
+  "input_excerpt": "Sir Pitt Crawley was a philosopher with a taste for what is called low life. His first marriage with the daughter of the noble Binkie had been made under the auspices of his parents; and as he often t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Identifies Sir Pitt Crawley, Lady Crawley (Rose Dawson), Peter Butt, Mrs. Bute Crawley, Sir Huddleston Fuddleston, Sir Giles Wapshot, and the Scotch gardener as characters explicitly named or directly described in the passage.",
+      "pass": "Lists all seven named individuals (Sir Pitt Crawley, Rose Dawson/Lady Crawley, Peter Butt, Mrs. Bute Crawley, Sir Huddleston Fuddleston, Sir Giles Wapshot, Scotch gardener) as characters described in the passage.",
+      "fail": "Omits at least one of the seven named individuals or includes a character not named or directly described in the passage (e.g., 'Harry the Eighth', 'Bluebeard', or 'Miss Sharp' — who appears only in the footnote-like line after *** 59 and is not part of the main passage text)."
+    },
+    {
+      "id": "c2",
+      "criterion": "Correctly identifies the stylistic device used in 'What a happy woman was Rose to be my Lady Crawley!' as irony (specifically, ironic exclamation).",
+      "pass": "States that the sentence employs irony — i.e., the literal meaning ('Rose is happy') is contradicted by the subsequent textual evidence showing her misery — and does not mislabel it as sarcasm, hyperbole, or rhetorical question without acknowledging its ironic function.",
+      "fail": "Labels the sentence with a stylistic device other than irony (e.g., 'rhetorical question', 'exclamatory emphasis', or 'sarcasm') without identifying irony as the primary SD, or fails to name any SD for this sentence."
+    },
+    {
+      "id": "c3",
+      "criterion": "Accounts for the shift from literary to colloquial diction (e.g., 'hanged if he would ever take another of her sort', 'brass farden', 'pettifogging') as a deliberate stylistic device producing satirical contrast.",
+      "pass": "States that the juxtaposition of elevated narrative diction with abrupt, vulgar, or idiomatic phrases serves a satirical purpose — specifically, to expose hypocrisy, deflate pretension, or underscore the moral coarseness of characters/society.",
+      "fail": "Fails to connect the diction shift to satire or offers an explanation unrelated to satirical contrast (e.g., 'to mimic spoken dialogue', 'to show regional dialect', or 'to increase readability')."
+    },
+    {
+      "id": "c4",
+      "criterion": "Identifies 'O Vanity Fair! Vanity Fair!' as a refrain functioning as apostrophe and repetition, and links it to the author’s critical, disillusioned attitude toward societal vanity.",
+      "pass": "Names both apostrophe (addressing 'Vanity Fair' as if present) and repetition (exact recurrence of the phrase) as the core SDs, and states the attitude conveyed is critical, disillusioned, or condemnatory of hollow social values.",
+      "fail": "Either misidentifies the SDs (e.g., calls it 'alliteration' or 'metaphor' without apostrophe/repetition) or fails to state that the attitude expressed is critical/disillusioned toward high society’s vanity."
+    }
+  ],
+  "rubric_hash": "sha256:1c85a5df12c8ef98bbb705b234ffec35986a281db1609e935416800fff2dc00f",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a literary stylistic analysis prompt with 9 explicit sub-questions; each criterion is derived from a distinct, mandatory sub-question (Q1, Q2, Q3, Q8) whose demands are unambiguous, answerable solely from the passage, and require specific, checkable claims about named characters, SD identification, functional interpretation of diction shifts, and SD + attitude linkage for the refrain. All four criteria are binary, anchored, operational, and avoid leakage or generality."
+}

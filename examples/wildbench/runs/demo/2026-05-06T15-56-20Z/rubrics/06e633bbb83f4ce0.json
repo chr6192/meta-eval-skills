@@ -1,0 +1,37 @@
+{
+  "task_id": "06e633bbb83f4ce0",
+  "input_hash": "sha256:2206295ba2a51d456da2465623972259c22dfcdbe94b03984054909d4d81ec73",
+  "input_excerpt": "Choose one interesting problem(Let's take integration as the problem.). \n* Describe why you find it interesting. \n* either solve it or find a solution online \n* work through it using your own understa",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Selection and justification of an integration problem",
+      "pass": "The response explicitly identifies a specific integration problem (e.g., a definite or indefinite integral) and provides a distinct statement explaining why the author finds it interesting.",
+      "fail": "The response fails to specify a concrete integration problem, or omits any explanation of why the problem is considered interesting."
+    },
+    {
+      "id": "c2",
+      "criterion": "Presentation of an existing solution",
+      "pass": "The response presents a complete solution to the chosen problem, either by solving it directly or by citing/reproducing a solution found online.",
+      "fail": "The response does not provide a full solution to the problem, leaving the problem unsolved or only partially addressed."
+    },
+    {
+      "id": "c3",
+      "criterion": "Critical analysis of the presented solution",
+      "pass": "The response includes a critique that evaluates the presented solution using mathematical reasoning or logical analysis (e.g., checking for efficiency, clarity, or correctness).",
+      "fail": "The response merely restates the solution without offering any critical evaluation, commentary, or analysis of its merits or flaws."
+    },
+    {
+      "id": "c4",
+      "criterion": "Proposal of an improved solution or refinement",
+      "pass": "The response proposes a specific improvement, alternative method, or refinement to the original solution based on the preceding critique.",
+      "fail": "The response fails to offer any improved version, alternative approach, or concrete refinement following the critique."
+    }
+  ],
+  "rubric_hash": "sha256:fd20f09b10e2558cd555e66161e5401f8bb549646a88a4298143811683e940bd",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly mandates four distinct components: choosing a problem, justifying interest, providing a solution, and critiquing/improving that solution. The criteria map directly to these four structural requirements to ensure all instructions are followed. 'Integration' is specified as the domain, so the criteria enforce that the problem lies within this domain. The critique and improvement steps are separated into two criteria to ensure the model performs both analysis and synthesis, rather than just one."
+}

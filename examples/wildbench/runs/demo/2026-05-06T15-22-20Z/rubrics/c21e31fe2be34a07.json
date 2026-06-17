@@ -1,0 +1,43 @@
+{
+  "task_id": "c21e31fe2be34a07",
+  "input_hash": "sha256:c041014aded70afbb9e857daa4897262cff8f1aaf0439a77aa1116bc6377e210",
+  "input_excerpt": "1.\tRead through each scenario.  \n2.\tFirst identify if what is described sounds like a diagnosable condition. \na.\tIf it is not, give a brief explanation why you feel it does not meet the criteria for a",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "For each of the six scenarios, the response must explicitly answer all five subparts (a–e) in order.",
+      "pass": "The response contains exactly six clearly labeled sections (one per scenario), and within each section, there are five distinct, sequentially ordered answers corresponding to subparts a, b, c, d, and e — with no missing or conflated subparts.",
+      "fail": "At least one scenario lacks a complete set of five answers (a–e), or any subpart is omitted, merged with another, or mislabeled (e.g., 'd' content appears under 'c')."
+    },
+    {
+      "id": "c2",
+      "criterion": "For every scenario identified as a psychological disorder, the response must name a specific, clinically recognized DSM-level condition (e.g., 'specific phobia', not 'fear disorder').",
+      "pass": "Every 'yes' answer in part (c) uses a precise, standard diagnostic label from clinical psychology (e.g., 'specific phobia', 'obsessive-compulsive disorder', 'major depressive disorder', 'schizophrenia') — not vague, colloquial, or invented terms.",
+      "fail": "At least one 'yes' answer in part (c) uses a nonstandard, ambiguous, or unsupported label (e.g., 'elevator fear', 'clown anxiety', 'ritual problem', 'sadness disorder', 'weird behavior', or a term not aligned with DSM/ICD nomenclature)."
+    },
+    {
+      "id": "c3",
+      "criterion": "For every 'yes' scenario, part (d) must provide at least one explanation tied to a specified theoretical perspective (behavioral, biomedical, or cognitive) using concepts/vocabulary from textbook chapters.",
+      "pass": "Each part (d) for a 'yes' scenario explicitly names at least one of: behavioral, biomedical, or cognitive perspective — and includes at least one concrete, chapter-aligned concept (e.g., 'classical conditioning', 'serotonin dysregulation', 'maladaptive schemas', 'faulty attributional style') — not generic statements like 'it’s caused by stress'.",
+      "fail": "At least one part (d) for a 'yes' scenario omits explicit reference to behavioral/biomedical/cognitive perspective AND fails to include any textbook-aligned concept — instead offering only lay explanations, tautologies, or undefined terms."
+    },
+    {
+      "id": "c4",
+      "criterion": "For every 'yes' scenario, part (e) must specify both the treatment perspective (behavioral, biomedical, or cognitive) AND a named, evidence-based technique or intervention.",
+      "pass": "Each part (e) for a 'yes' scenario contains two unambiguous elements: (1) a correctly labeled perspective (e.g., 'behavioral', 'biomedical', 'cognitive'), and (2) a specific, named treatment (e.g., 'exposure therapy', 'SSRI medication', 'cognitive restructuring') — not generic descriptors like 'therapy' or 'medication'.",
+      "fail": "At least one part (e) for a 'yes' scenario either omits the perspective label, omits the specific treatment name, or provides only vague terms (e.g., 'talk therapy', 'drugs', 'thinking exercises') without textbook-aligned specificity."
+    },
+    {
+      "id": "c5",
+      "criterion": "For every scenario answered as 'no', part (b) must justify the non-diagnosis using the three DSM-5 criteria for psychological disorder: distress, impairment, and deviance — or explicitly state which criterion is unmet.",
+      "pass": "Each part (b) for a 'no' scenario references at least one of the three core diagnostic requirements (distress, functional impairment, or statistical/deviant behavior causing harm) and explains why the scenario fails to satisfy it — e.g., 'no clinically significant distress or impairment is described'.",
+      "fail": "At least one part (b) for a 'no' scenario gives only subjective, moral, aesthetic, or social-convention-based reasoning (e.g., 'it’s just artistic expression', 'neighbors don’t like it', 'not serious enough') without anchoring in DSM-5 diagnostic logic."
+    }
+  ],
+  "rubric_hash": "sha256:d4b9e0c547d6092645dc1575c699b4042bcd8dea73b0a5830a3dcc25ec9696bf",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a structured clinical reasoning task requiring six parallel analyses, each with five mandatory subparts; it mandates DSM-aligned diagnosis, textbook-grounded etiological explanations, perspective-specific treatments, and DSM-5-based justification for non-diagnoses — all of which directly constrain answer structure, terminology, conceptual grounding, and diagnostic logic."
+}

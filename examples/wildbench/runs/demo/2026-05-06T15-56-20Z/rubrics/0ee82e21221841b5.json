@@ -1,0 +1,37 @@
+{
+  "task_id": "0ee82e21221841b5",
+  "input_hash": "sha256:fc5de466c5e96edfa3ddfaa3980548535bb3bcf9c19cfe1a77230efaf7b6f387",
+  "input_excerpt": "Lets make an essay that answers this prompt: o what extent has the exorbitant price of Epi-pens been ethically and economically adequate? Every body paragraph should link back to this prompt and the t",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Introduction includes specific historical context regarding Mylan and the 2016 controversy",
+      "pass": "The introduction explicitly mentions Mylan's history with the drug (e.g., acquisition or timeline) and references the specific problems or outrage that occurred in 2016.",
+      "fail": "The introduction fails to mention Mylan's history or omits the specific reference to the 2016 problems/controversy."
+    },
+    {
+      "id": "c2",
+      "criterion": "Essay addresses both ethical and economic dimensions of adequacy",
+      "pass": "The essay contains distinct arguments or analysis covering both the ethical implications (e.g., corporate behavior, patient access) and the economic implications (e.g., market conditions, pricing strategy) of the price increases.",
+      "fail": "The essay focuses exclusively on either ethical or economic aspects, ignoring the other dimension required by the prompt."
+    },
+    {
+      "id": "c3",
+      "criterion": "Body paragraphs explicitly link back to the prompt and thesis",
+      "pass": "Each body paragraph contains explicit transitional phrases or concluding sentences that connect the paragraph's specific evidence or argument back to the central thesis and the core question of ethical/economic adequacy.",
+      "fail": "One or more body paragraphs present information or arguments without explicitly connecting them back to the thesis or the specific prompt question."
+    },
+    {
+      "id": "c4",
+      "criterion": "Integration of provided statistical data",
+      "pass": "The essay incorporates specific data points provided in the input, such as the '3.6 million Americans' statistic or the '$103.50 wholesale price' figure, to support its arguments.",
+      "fail": "The essay ignores the provided data entirely or fails to cite any of the specific numerical facts included in the input text."
+    }
+  ],
+  "rubric_hash": "sha256:7e98449e5ad73cad49ee212c290a00a572698c2ee16b85dc75a240c41e0c1ec8",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies a rigid structure (intro with specific content requirements), a dual-focus prompt (ethical AND economic), a structural constraint for body paragraphs (linking back to thesis), and provides specific data points. The criteria directly map to these four explicit constraints to ensure the output follows the user's formatting and content instructions."
+}

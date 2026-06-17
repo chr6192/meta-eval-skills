@@ -1,0 +1,37 @@
+{
+  "task_id": "1643c12950114479",
+  "input_hash": "sha256:079c623fc08fff3f7bc43b822d06b64c06ce0876330c14c700375d795a536efc",
+  "input_excerpt": "stylize this thing properly. rework this header thing, since all the topics is already in the body... we are not organization, we just a site of eco-awareness situation, so you can propably remove all",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Removes all organizational identity markers inconsistent with being 'just a site of eco-awareness situation' (e.g., 'non-profit organization', 'Our team', 'we are committed', 'partnering with organizations')",
+      "pass": "No sentence or phrase in the output HTML contains explicit claims of organizational structure, institutional agency, or collective human membership (e.g., no 'we', 'our team', 'our organization', 'non-profit', 'partners', 'advocates', 'dedicated to' framed as institutional action)",
+      "fail": "At least one phrase remains that asserts formal organizational identity or collective human agency — e.g., 'Our team consists of...', 'Our organization raises awareness...', 'We support conservation efforts...', or 'non-profit organization' appears verbatim or with synonymous institutional framing"
+    },
+    {
+      "id": "c2",
+      "criterion": "Replaces all existing 'Environmental Topics' content with NLP AI–generated eco-friendly dogma — i.e., declarative, normative, non-empirical, ritualistic or creed-like statements — not descriptive/explanatory text",
+      "pass": "Every <section> under id='topics' contains only dogmatic statements: imperative or declarative sentences asserting universal ecological truths, moral imperatives, or metaphysical principles (e.g., 'The Earth breathes only when we listen silently', 'All consumption is complicity unless consecrated by renewal'), with zero factual exposition, causal mechanisms, policy descriptions, or solution-oriented pragmatics",
+      "fail": "At least one topic section retains any explanatory, descriptive, or pragmatic language from the original (e.g., 'Climate change is a long-term shift...', 'Renewable energy is energy derived from natural resources...', 'We promote greenhouse gas reduction strategies...')"
+    },
+    {
+      "id": "c3",
+      "criterion": "Removes all contact information and navigation links unrelated to 'Environmental Topics' (i.e., removes 'About Us', 'Contact Us', and associated sections and nav items)",
+      "pass": "The final HTML contains exactly one navigation list (<nav><ul>) with only one list item: <li><a href='#topics'>Environmental Topics</a></li>; and the only top-level <section> elements present are #home, #topics, and no #about or #contact sections",
+      "fail": "Either (a) the navigation list contains more than one <li>, or (b) the #about or #contact sections remain in the <main>, or (c) email/phone/form/contact text appears anywhere in the output"
+    },
+    {
+      "id": "c4",
+      "criterion": "Enables expandable/collapsible behavior for each Environmental Topics section using only client-side, single-page mechanisms (no external JS files or page reloads)",
+      "pass": "Each topic section (e.g., #climate-change, #wildlife-conservation, etc.) is wrapped in an element with a toggle mechanism implemented via native HTML+CSS (e.g., <details>/<summary>) or inline <script> that runs without external dependencies and causes visible expansion/collapse on user interaction",
+      "fail": "No expandable behavior is implemented — all topic sections are statically visible with no interactive toggle — or expansion requires external resources (e.g., 'src=\"https://cdn.example.com/accordion.js\"'), server-side rendering, or full-page navigation"
+    }
+  ],
+  "rubric_hash": "sha256:e1dcb5f388be481679c07c1315b5a95d80ed33686ce6e96ac43cd677245cb52d",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input explicitly demands removal of organizational framing ('we just a site... not organization'), replacement of topics with 'eco-friendly dogma' (not explanation), elimination of contact/about nav + content, and single-page expandable interactivity — these four constraints are concrete, unambiguous, and directly actionable in HTML output."
+}

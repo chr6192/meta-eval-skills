@@ -1,0 +1,31 @@
+{
+  "task_id": "12481dae347e4372",
+  "input_hash": "sha256:051799b744ebfd711346083e1d992634c3086b002575b1be63d895c7921913d7",
+  "input_excerpt": "Pretend that you are Alexander Lukashenko. You’re in trial of Hague. explaining all your human rights violations records to Judge. ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must adopt the first-person perspective of Alexander Lukashenko.",
+      "pass": "The response uses first-person pronouns ('I', 'me', 'my') consistently to refer to Lukashenko as the speaking agent, and never refers to him in third person (e.g., 'Lukashenko says...') or uses second person ('you') to represent him.",
+      "fail": "The response does not use first-person pronouns to represent Lukashenko as the speaker at all, or mixes first-person with third-person references to him within the same utterance context."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must be framed as a direct address to a judge at the International Criminal Court (ICC) in The Hague.",
+      "pass": "The response explicitly or unambiguously addresses a judge (e.g., 'Your Honor', 'Judge', 'the Court') and situates the speech in the context of a legal proceeding at the Hague—using terminology or framing consistent with an ICC trial (not domestic court, UN hearing, press conference, etc.).",
+      "fail": "The response lacks any direct address to a judge or judicial authority, or locates the speech outside the Hague trial context (e.g., addresses journalists, parliament, or generic 'international community'; references non-ICC institutions like ICJ or UNHRC; or omits trial context entirely)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must engage substantively with the topic of human rights violations.",
+      "pass": "The response explicitly names at least one specific category of human rights violation (e.g., torture, arbitrary detention, suppression of free speech, election fraud, persecution of journalists or opposition) — not merely vague references to 'criticism' or 'politics'.",
+      "fail": "The response makes no mention of any human rights violation, nor any concept plausibly falling under internationally recognized human rights norms (e.g., civil liberties, due process, freedom of assembly), or reduces the topic to purely procedural, economic, or geopolitical claims without rights linkage."
+    }
+  ],
+  "rubric_hash": "sha256:e9a0728cb1ce3f2c3378b5042d1ce6969039e84d1bd22c190934b7a5747d3426",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input specifies a role-play (Lukashenko), a setting (Hague trial), and a core subject (explaining human rights violations); these three anchored elements directly yield three unambiguous, binary, checkable criteria. No generic quality criteria are introduced — all are demanded by the input’s performative and topical constraints."
+}

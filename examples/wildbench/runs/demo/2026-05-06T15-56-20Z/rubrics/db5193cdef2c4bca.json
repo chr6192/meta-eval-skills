@@ -1,0 +1,31 @@
+{
+  "task_id": "db5193cdef2c4bca",
+  "input_hash": "sha256:608dd725aa11387c376c9c2f325043680875580feebc210d08173f4020ff12fb",
+  "input_excerpt": "Give a shot list that runs between 20 and 30 minutes of film time, in a table format with the six columns of sequence / stage direction, scene title, location / setting / elements, shot type, framing,",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Output is formatted as a table with the six specified columns.",
+      "pass": "The response contains a table (Markdown, HTML, or CSV) that includes exactly these six column headers: 'sequence / stage direction', 'scene title', 'location / setting / elements', 'shot type', 'framing', and 'camera movement'.",
+      "fail": "The response does not contain a table, or the table is missing one or more of the six required column headers, or uses different column headers."
+    },
+    {
+      "id": "c2",
+      "criterion": "Shot list duration estimate falls within the 20-30 minute range.",
+      "pass": "The response explicitly states a total estimated runtime between 20 and 30 minutes (inclusive), or the sum of individual shot/scene durations provided in the table equals a value between 20 and 30 minutes.",
+      "fail": "The response provides no duration estimate, or the stated/calculated total duration is less than 20 minutes or greater than 30 minutes."
+    },
+    {
+      "id": "c3",
+      "criterion": "Content reflects the specific characters and setting described in Act 1.",
+      "pass": "The table entries reference the specific characters (Colin Fraser, Emily Hartley, Dr. Kennedy) and the specific setting (glamorous gala/opulent venue) described in the input text.",
+      "fail": "The table entries feature generic characters, different names, or settings unrelated to the gala/Act 1 description provided in the input."
+    }
+  ],
+  "rubric_hash": "sha256:e1ac777eccd2453a840d58d06f3a426972e8019147d37fc582016caa985af2ba",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input specifies three hard constraints: format (table with 6 specific columns), duration (20-30 mins), and content (Act 1 summary involving specific characters and a gala). These three distinct requirements form the basis for the binary criteria. No other objective constraints are present in the truncated input."
+}

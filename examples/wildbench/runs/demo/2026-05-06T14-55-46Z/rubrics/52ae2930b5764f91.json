@@ -1,0 +1,31 @@
+{
+  "task_id": "52ae2930b5764f91",
+  "input_hash": "sha256:f77b850a1dbf029ba82be460172400efc5f1acef5a2ecd0a5b5fe3da13e33f71",
+  "input_excerpt": "Is it true that the maternal genes build the frontal cortex while the paternal genes build the limbic system?",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides a direct verdict on the claim's accuracy",
+      "pass": "Explicitly labels the claim as false, misleading, or a significant oversimplification of biological reality.",
+      "fail": "Fails to state whether the claim is true or false, or endorses the strict dichotomy as literal fact without qualification."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identifies the biological concept referenced by the claim",
+      "pass": "Mentions 'genomic imprinting' or 'parent-of-origin effects' as the actual genetic mechanism that inspired the popular claim.",
+      "fail": "Does not mention genomic imprinting or parent-of-origin effects when explaining the origin or basis of the claim."
+    },
+    {
+      "id": "c3",
+      "criterion": "Corrects the false regional dichotomy",
+      "pass": "States clearly that genes from both parents contribute to the development of both the frontal cortex and the limbic system.",
+      "fail": "Fails to clarify that both parents contribute genes to both specified brain regions, leaving the strict regional split uncorrected."
+    }
+  ],
+  "rubric_hash": "sha256:a3d51cc5585390e2cb9b4df7756b82edf2072fe5f429a7ea8eb2d7651deccdd9",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input presents a specific pop-science claim linking parental origin to distinct brain structures. A good answer must directly judge its truth value (c1), identify the real genetic phenomenon it distorts (genomic imprinting, c2), and correct the biological inaccuracy that both parents' genes build both regions (c3). These criteria are strictly derived from the factual verification task posed by the prompt."
+}

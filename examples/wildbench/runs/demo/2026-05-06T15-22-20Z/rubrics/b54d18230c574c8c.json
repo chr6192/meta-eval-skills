@@ -1,0 +1,31 @@
+{
+  "task_id": "b54d18230c574c8c",
+  "input_hash": "sha256:44251fb7f853ce543b3f18b8f6e8825abb4cfb4b236c303f82fd57906b3e39a2",
+  "input_excerpt": "of everything you've mentioned what has been or could be considered 3 of the most effective forms of non-invasive treatment ranked from most proven efficacy to least",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response identifies exactly three distinct non-invasive treatments.",
+      "pass": "The response names three and only three non-invasive treatments, with no duplicates or conflation of treatments (e.g., 'CBT' and 'cognitive behavioral therapy' count as one; 'physical therapy' and 'exercise therapy' count as separate only if explicitly distinguished as such in the response).",
+      "fail": "The response names fewer than three or more than three non-invasive treatments, or fails to unambiguously name three distinct treatments (e.g., lists two treatments and one mechanism like 'neuroplasticity', or includes invasive options like 'deep brain stimulation')."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response ranks the three treatments in a strict total order from most to least proven efficacy.",
+      "pass": "The response assigns a unique rank (1st, 2nd, 3rd) to each of the three treatments, with explicit ordinal language (e.g., 'most effective', 'second most effective', 'least effective') or unambiguous numbering/ordering that reflects decreasing proven efficacy.",
+      "fail": "The response omits ranking, provides a partial or tied ordering (e.g., 'A and B are equally effective'), reverses the stated order (e.g., labels the least proven as 'most effective'), or conflates ranking with preference, safety, or availability instead of proven efficacy."
+    },
+    {
+      "id": "c3",
+      "criterion": "Each listed treatment is explicitly characterized as non-invasive.",
+      "pass": "For all three treatments, the response either uses the term 'non-invasive' (or synonymous phrasing like 'does not require surgery or instrumentation') in direct association with each treatment, or clearly situates each within a recognized non-invasive category (e.g., 'behavioral', 'pharmacologic', 'physical modality') without ambiguity.",
+      "fail": "At least one of the three treatments is presented without any qualifier or contextual cue indicating it is non-invasive — e.g., listed bare (e.g., 'transcranial magnetic stimulation') without specifying its non-invasive nature, or described using language consistent with invasive procedures (e.g., 'implanted device', 'surgical', 'injected')."
+    }
+  ],
+  "rubric_hash": "sha256:9245e60f2aa70ba6a6c19d5fb12ee394db65ba9be1ad34c8f8b4196840f68048",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input demands exactly three non-invasive treatments, ranked strictly by proven efficacy (not preference, safety, or novelty), and presupposes they must be drawn from prior discussion ('of everything you've mentioned') — but since no prior context is provided in the input, the rubric focuses only on internal consistency of the output: count, ordering by efficacy, and non-invasiveness qualification. All three criteria are directly mandated by the phrasing: '3 of the most effective', 'non-invasive treatment', and 'ranked from most proven efficacy to least'."
+}

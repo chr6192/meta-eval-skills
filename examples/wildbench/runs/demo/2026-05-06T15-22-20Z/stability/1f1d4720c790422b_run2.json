@@ -1,0 +1,30 @@
+{
+  "task_id": "1f1d4720c790422b",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The response must propose exactly one baby-step household lifehack task.",
+      "pass": "The answer contains precisely one concrete, actionable household lifehack (e.g., 'organize spice cabinet drawer', not 'review household systems' or multiple tasks).",
+      "fail": "The answer proposes zero tasks, more than one task, or a non-household task (e.g., work-related, financial, interpersonal), or a vague/non-actionable suggestion (e.g., 'reflect on home energy')."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must explicitly link the proposed task to the [T]Moon trine [N]Saturn aspect exact at 2023-11-25 at 14:45.",
+      "pass": "The answer includes a clear, direct explanation of how the task connects to the meaning, timing, and house/sign placement (Taurus/8th & Virgo/12th) of this specific aspect — referencing both bodies with [T] and [N] labels and the exact time.",
+      "fail": "The answer omits any mention of the [T]Moon trine [N]Saturn aspect, misidentifies it (e.g., wrong planets, houses, or time), or fails to explain its relevance to the task."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must provide a realistic, explicitly stated duration for the task.",
+      "pass": "The answer states a single, specific duration (e.g., '12 minutes', '25–30 minutes') that is plausible for a baby-step household lifehack and falls within 5–45 minutes.",
+      "fail": "The answer omits duration entirely, gives an implausible duration (<1 min or >60 min), provides a range violating realism (e.g., '1–2 hours'), or states duration only implicitly (e.g., 'a quick tidy-up')."
+    },
+    {
+      "id": "c4",
+      "criterion": "The response must use Markdown formatting and apply [T] and [N] labels correctly when referencing transiting and natal celestial bodies.",
+      "pass": "All transiting bodies are consistently prefixed with '[T]' (e.g., '[T]Moon') and all natal bodies with '[N]' (e.g., '[N]Saturn'); the entire response is formatted in valid Markdown (e.g., uses headers, lists, or paragraphs as appropriate, no plain-text-only output).",
+      "fail": "At least one transiting or natal body appears without its required label, or labels are swapped ([N]Moon used for transiting Moon), or the response is not in Markdown (e.g., unformatted plaintext, missing line breaks, no headings/lists despite multi-part structure)."
+    }
+  ],
+  "critique": "This input mandates a highly constrained astrological productivity recommendation: exactly one household lifehack, tied specifically to the most immediately relevant transiting aspect ([T]Moon trine [N]Saturn, exact at 14:45 just before the target time), with explicit duration, strict labeling, and Markdown. The rubric reflects these four non-negotiable, operationally verifiable requirements — all anchored in explicit instructions (e.g., 'one baby-step task', 'household lifehack', 'explain how the task is linked to each of the celestial events', 'labels [T] and [N]', 'Respond using Markdown'). Other aspects listed are less temporally proximate or lack exact timing near 15:00, making the Moon-Saturn trine the only *required* linkage per the instruction to prioritize applying aspects and exact timing strength."
+}

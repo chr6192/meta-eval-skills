@@ -1,0 +1,37 @@
+{
+  "task_id": "5379d26e450b4f2b",
+  "input_hash": "sha256:f5337b07d49cdce37d594c1d450c7aebff6c2f91571fd56ee3b443899a8b9d29",
+  "input_excerpt": "Read the CV below and create a cover letter as per the below provided job description:\n\nJob Description:\nAbout the role\n\nAs part of the marketing technology consulting team, you will:\n\n    Develop bes",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The cover letter must explicitly reference at least three distinct technical SEO competencies listed in the job description (e.g., 'technical SEO', 'JavaScript Frameworks and SEO considerations', 'CMS/eCommerce migrations', 'keyword research at scale', etc.) and map them to concrete, role-relevant experiences from the CV.",
+      "pass": "The letter names three or more specific technical SEO requirements from the 'Skills & Experience' section of the job description and for each, cites a verifiable activity or achievement from the CV (e.g., 'My migration of the Help Center and Developer Portal at Muvi LLC aligns with your requirement for CMS migrations').",
+      "fail": "Fewer than three job-described technical SEO competencies are named and linked to CV evidence, or at least one named competency is not paired with a specific, traceable CV activity (e.g., generic statements like 'I have experience in technical SEO' without referencing CV content)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The cover letter must address the 'Enterprise customer' requirement by explicitly naming at least one enterprise-scale context from the CV (e.g., revenue scale, employee count, FTSE/NASDAQ affiliation, or explicit enterprise client/project) — or state that no such context is present in the CV and explain how equivalent scale was demonstrated.",
+      "pass": "The letter either (a) identifies an enterprise-scale element from the CV (e.g., 'Voxco Insights Platform serves Fortune 500 clients', 'Muvi LLC’s B2D strategy targeted enterprise developers', or 'Fedobe’s eCommerce SaaS served vendors with >500 employees') OR (b) acknowledges absence of explicit enterprise markers and substitutes with functionally equivalent evidence (e.g., 'While my CV does not name FTSE clients, I led SEO for platforms serving 200+ enterprise-tier partners at Muvi, evidenced by the Partner Portal optimization and white-label strategy').",
+      "fail": "The letter omits any mention of enterprise-scale experience, makes unsupported claims about enterprise work (e.g., 'I worked with large global brands' with no CV basis), or fails to engage with the enterprise requirement entirely."
+    },
+    {
+      "id": "c3",
+      "criterion": "The cover letter must include at least one direct quote or paraphrase from the 'Personal Skills & Interests' section of the job description (e.g., 'hold yourself accountable for delivery', 'empathise with your team', 'optimise workflows to reduce repetitive tasks') and connect it to a matching behavior or outcome described in the CV.",
+      "pass": "The letter quotes or accurately paraphrases at least one phrase from the 'Personal Skills & Interests' subsection and pairs it with a specific, observable CV item (e.g., 'As you value the ability to hold yourself accountable for delivery, I owned end-to-end Go-to-Market plans for 8 new products at Muvi LLC, delivering all on schedule').",
+      "fail": "No phrase from the 'Personal Skills & Interests' section is quoted or paraphrased, or any such phrase is used without anchoring to a concrete CV activity or result."
+    },
+    {
+      "id": "c4",
+      "criterion": "The cover letter must demonstrate awareness of Merj’s stated cultural emphasis on teamwork, knowledge sharing, and internal R&D by referencing at least one CV item that reflects collaboration, training, or cross-functional knowledge transfer (e.g., mentoring, documentation, joint planning, or internal dashboards/guidelines).",
+      "pass": "The letter cites at least one CV artifact involving shared knowledge creation or team enablement — such as 'SEO Guidelines for Content Team' (Muvi), 'Dashboards and KPIs for Platform' (Muvi), 'Go-to-Market plans developed with Product Team' (all roles), or 'training/coordination with Sales/Dev teams' — and explicitly links it to Merj’s values around knowledge sharing and teamwork.",
+      "fail": "No CV-based example of collaborative knowledge creation, documentation, or cross-functional enablement is mentioned, or the letter describes solo execution only (e.g., 'I optimized SEO') without connecting to team-facing outputs from the CV."
+    }
+  ],
+  "rubric_hash": "sha256:e2d0931e1c0a62f35838c3fc45cc1fe8599d448a7fba9e56727d036ea1902bdc",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input demands a cover letter that bridges a specific job description (with tightly scoped technical, enterprise, personal, and cultural requirements) and a detailed CV. Each criterion derives directly from non-negotiable, explicit elements in the job description ('Enterprise customers', 'JavaScript Frameworks', 'hold yourself accountable', 'knowledge sharing') that must be substantiated using only the provided CV facts — no external assumptions allowed. The rubric enforces fidelity to both documents: pass conditions require verifiable alignment, fail conditions are triggered by omission, vagueness, or unsupported claims."
+}

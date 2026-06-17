@@ -1,0 +1,12 @@
+{
+  "task_id": "994d61eca3d046d6",
+  "input_hash": "sha256:fff86cbf154bf4529993532f7160f3168304adeda9c1b1199cbff26879b1f409",
+  "input_excerpt": "Be a bit more specific about the answer arcs.",
+  "rubric": [],
+  "rubric_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "Input is a vague meta-instruction with no referent: 'answer arcs' is undefined, no prior context or definition is provided, and there is no discernible task structure, domain, or constraints from which to derive objective, binary, operational criteria."
+}

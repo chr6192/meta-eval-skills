@@ -1,0 +1,37 @@
+{
+  "task_id": "1f1d4720c790422b",
+  "input_hash": "sha256:0fa8ca0f2ea77eb35d9c2176e34523ca77f54eb53f4dee169ae1d4fde3e1dfa6",
+  "input_excerpt": "#### Your Role\n- Professional astrologer and Productivity specialist\n\n#### Context \n- You're analyzing the native's natal and transiting celestial body placements and interactions.\n- You're leveraging",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The suggested baby-step task must be a concrete, actionable household lifehack (e.g., organizing a drawer, calibrating a thermostat, labeling pantry items), not abstract, metaphorical, or non-household.",
+      "pass": "The task is named and described with specific physical or procedural actions confined to the domestic sphere (e.g., 'label all spice jars using alphabetical order and removable chalkboard stickers'), and no part of the task description refers to non-household domains (e.g., career, relationships, travel) or vague intentions (e.g., 'set intentions', 'reflect on home').",
+      "fail": "The task is abstract (e.g., 'cultivate harmony at home'), non-household (e.g., 'draft an email to your manager'), or lacks concrete procedural detail (e.g., 'do something with kitchen items')."
+    },
+    {
+      "id": "c2",
+      "criterion": "The response must explicitly link the suggested task to *each* transiting aspect listed in the input — i.e., all seven transiting aspects provided (Moon–Saturn, Jupiter–Chiron, North Node–5th cusp, South Node–5th cusp, Pluto–Jupiter, Uranus–Asc) — explaining how the task aligns with the significance/strength/timing of that specific aspect.",
+      "pass": "For each of the seven transiting aspects listed in the 'Transiting celestial body aspects' section (exactly those seven, identifiable by their planet labels, signs/houses, and exact times), the response contains a distinct, labeled explanation (e.g., 'Regarding [T]Moon trine [N]Saturn...') that connects the household lifehack to that aspect’s nature, timing relevance (applying vs. separating), or house/sign rulership.",
+      "fail": "At least one of the seven listed transiting aspects is omitted from explanation, or an explanation is present but does not reference the specific aspect (e.g., conflates two aspects, misattributes planets/houses, or explains only general astrology without tying the *task* to that aspect’s mechanics)."
+    },
+    {
+      "id": "c3",
+      "criterion": "The response must specify a realistic, finite duration for the task (in minutes or hours), grounded in the time-of-day constraint (15:00 UTC+3:00 = afternoon) and avoiding durations <1 min or >60 min.",
+      "pass": "A single numeric duration is stated (e.g., '7 minutes', '25 minutes', '1.5 hours') using only minutes or hours (no days/weeks), and the value falls strictly within 1–60 minutes or 1–1.5 hours (i.e., ≤90 minutes), with no justification contradicting afternoon appropriateness (e.g., no 'quiet evening ritual' phrasing).",
+      "fail": "No duration is given; duration is outside 1–90 minutes (e.g., '30 seconds', '2 hours', 'all afternoon'); duration unit is invalid (e.g., 'one session', 'until complete'); or duration is qualified with context violating the constraint (e.g., 'best done after dinner')."
+    },
+    {
+      "id": "c4",
+      "criterion": "The explanation must distinguish applying vs. separating timing relevance per the input’s instruction, specifically noting for each transiting aspect whether it is applying or separating at 2023-11-25 15:00 UTC+3:00 — and correctly treating Saturn/Node aspects as equally important in both phases.",
+      "pass": "For each of the seven transiting aspects, the response states whether it is applying or separating relative to its exact time *and* — where the aspect involves Saturn or a Node (North/South) — avoids privileging applying over separating (i.e., uses neutral or symmetric language like 'both phases are significant' or gives equal explanatory weight to both).",
+      "fail": "At least one aspect’s applying/separating status is misidentified (e.g., calling a post-exact aspect 'applying'); or for any Saturn/Node-involved aspect (Moon–Saturn, North Node–5th cusp, South Node–5th cusp), the explanation treats applying as more important than separating (e.g., says 'only the applying phase matters' or omits discussion of the separating phase entirely)."
+    }
+  ],
+  "rubric_hash": "sha256:87753aabb2b3a87faa6749731339756a4acefd23d2ef5a8494b9a541eb655239",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input mandates a household lifehack tied to *all seven listed transiting aspects*, with strict timing logic (applying/separating + Saturn/Node exception), a realistic duration constrained to afternoon, and concrete procedural specificity — yielding four unambiguous, verifiable, input-anchored binary criteria."
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "c678044f42d3465b",
+  "input_hash": "sha256:32d7cf1f6dc3cf8273e301a16f00d97df5a6d65091dda6d8df08cb5c68157aff",
+  "input_excerpt": "plz be more specific about literature review and methods parts",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides specific elaboration on the Literature Review component",
+      "pass": "The response includes concrete details, steps, or structural elements specifically regarding how to conduct or write a literature review (e.g., search strategies, inclusion criteria, synthesis methods).",
+      "fail": "The response omits the literature review section entirely or provides only generic/vague advice without specific actionable details."
+    },
+    {
+      "id": "c2",
+      "criterion": "Provides specific elaboration on the Methods component",
+      "pass": "The response includes concrete details, steps, or structural elements specifically regarding how to design or write the methods section (e.g., study design, data collection, statistical analysis plans).",
+      "fail": "The response omits the methods section entirely or provides only generic/vague advice without specific actionable details."
+    },
+    {
+      "id": "c3",
+      "criterion": "Increases specificity compared to general overview",
+      "pass": "The response moves beyond high-level definitions to provide granular information, such as specific examples, subsections, or procedural instructions for both requested parts.",
+      "fail": "The response remains at a high level of abstraction (e.g., merely defining what a literature review or methods section is) without adding the requested specificity."
+    }
+  ],
+  "rubric_hash": "sha256:6514809d9249043119e19bac7aec939d37556baeb0e6495e82daa74a3f7bba25",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:39:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly requests more detail ('be more specific') on two distinct sections: 'literature review' and 'methods'. Therefore, the criteria must verify that both sections are addressed individually and that the content provided is detailed/specific rather than generic. The third criterion ensures the 'more specific' constraint is met by checking for granularity."
+}

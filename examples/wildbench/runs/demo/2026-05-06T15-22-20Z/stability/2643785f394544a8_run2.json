@@ -1,0 +1,24 @@
+{
+  "task_id": "2643785f394544a8",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides exactly three distinct Spanish translations.",
+      "pass": "The response contains precisely three separate, clearly demarcated Spanish phrases or sentences presented as translations.",
+      "fail": "The response contains fewer than three or more than three Spanish translations, or fails to unambiguously present exactly three distinct candidate translations."
+    },
+    {
+      "id": "c2",
+      "criterion": "Includes a justification for naturalness to native Spanish speakers for each translation.",
+      "pass": "For each of the three translations, the response gives a reason—grounded in Spanish linguistic norms (e.g., idiomaticity, register, collocation, regional appropriateness)—explaining why that rendering sounds natural to native speakers.",
+      "fail": "At least one translation lacks any accompanying justification, or all justifications are absent, generic (e.g., 'it sounds good'), or refer only to English features rather than Spanish linguistic naturalness."
+    },
+    {
+      "id": "c3",
+      "criterion": "All translations are linguistically coherent Spanish utterances.",
+      "pass": "Each of the three translations is a grammatically well-formed, lexically valid Spanish phrase or sentence that could plausibly be produced by a fluent speaker in an appropriate context.",
+      "fail": "At least one translation contains ungrammatical Spanish, nonwords, impossible morphosyntactic combinations, or strings that violate core constraints of Spanish phonology, morphology, or syntax (e.g., invalid verb conjugations, gender-number mismatches with no dialectal basis, or nonexistent lexical items)."
+    }
+  ],
+  "critique": "The input explicitly requests 'three possible translations in spanish that sounds natural for native spanish speakers and tell why' — this mandates exact quantity (3), language (Spanish), quality (naturalness for natives), and explanatory scope (a 'why' for each). These three demands directly anchor the three criteria: count fidelity, justification tied to native-speaker naturalness, and internal Spanish coherence — all derivable solely from the input's explicit, non-negotiable requirements."
+}

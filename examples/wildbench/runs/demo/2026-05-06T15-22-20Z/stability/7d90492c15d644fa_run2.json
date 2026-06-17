@@ -1,0 +1,24 @@
+{
+  "task_id": "7d90492c15d644fa",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Specifies at least one valid gear ratio (chainring teeth ÷ sprocket teeth) using only prime or odd-numbered integers for both chainring and sprocket.",
+      "pass": "The response includes at least one numeric gear ratio explicitly computed as a quotient where both numerator (chainring) and denominator (sprocket) are stated to be prime or odd integers.",
+      "fail": "No gear ratio is provided, or every presented ratio uses at least one even non-prime number (e.g., 44t chainring or 16t sprocket) without justification that it satisfies 'prime or odd-numbered' — and the input strictly constrains chainrings and sprockets to *only* prime or odd-numbered values."
+    },
+    {
+      "id": "c2",
+      "criterion": "Justifies optimality of the proposed gear ratio(s) with respect to professional fixed gear criterium racing conditions.",
+      "pass": "The response explicitly links the proposed gear ratio(s) to at least one defining characteristic of professional fixed-gear criterium racing (e.g., frequent accelerations, tight corners, short lap lengths, no coasting, power-to-weight demands, or track-surface constraints).",
+      "fail": "No justification connects the gear ratio(s) to the specific competitive context of professional fixed-gear criterium racing; instead, justification relies solely on generic cycling concepts (e.g., 'efficiency', 'speed', or 'climbing') or omits justification entirely."
+    },
+    {
+      "id": "c3",
+      "criterion": "Distinguishes between chainring and rear sprocket as separate components in the gear ratio formulation.",
+      "pass": "The response clearly labels or otherwise unambiguously identifies which integer represents the chainring (front) and which represents the rear sprocket in at least one gear ratio expression.",
+      "fail": "All gear ratios are given as bare numbers or fractions without indicating which value corresponds to chainring vs. sprocket, making component assignment ambiguous (e.g., '47/15' without stating '47t chainring / 15t sprocket')."
+    }
+  ],
+  "critique": "The input mandates three inseparable requirements: (1) determination/description of gear ratios, (2) strict use of prime or odd-numbered values for *both* chainrings *and* sprockets, and (3) grounding in the highly specific context of professional fixed-gear criterium racing — which implies real-world constraints like acceleration responsiveness, cadence management under constant pedaling, and mechanical simplicity. These yield three operational, binary criteria: validity of numerical inputs (c1), contextual justification (c2), and structural clarity of the ratio’s components (c3). No criterion assumes answer format (e.g., table vs. prose) or imports external norms."
+}

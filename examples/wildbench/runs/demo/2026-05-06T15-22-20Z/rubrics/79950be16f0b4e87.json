@@ -1,0 +1,37 @@
+{
+  "task_id": "79950be16f0b4e87",
+  "input_hash": "sha256:96c2d4c195c9ed9d468a9dd2b9b7cd6ea8696d7d0e4dd43529e086966f9ab5ae",
+  "input_excerpt": "Make it concise and complete. Upon the results obtained from the Bender Visual Motor Gestalt Test, the client has challenges merging all the personality dimensions that are in dissonance, causing conf",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Preserves all clinically distinct psychological constructs explicitly named in the input.",
+      "pass": "Every term appearing as a labeled psychological construct in the input (e.g., 'delinquency', 'conformity to rules', 'high compulsivity', 'decreased automatic and adaptive ego control', 'severe ego impairment', 'current anxiety status', 'anxiety caused by ambivalence', 'emotional instability', 'poor emotional control', 'inadequate passive response to emotionality', 'passivity', 'withdrawn behavior', 'schizoid tendencies', 'affective control problems', 'impulse control problems', 'indecisiveness', 'compulsive doubting', 'interpersonal problems', 'inadequate compensation for chronic conflict', 'timid personality', 'neurotic tendencies', 'castration threats', 'feelings of degradation and insignificance', 'organic conditions', 'brain damage', 'severe disturbance in perceptual-motor functioning', 'scattering of thoughts', 'decreased abstracting and synthesizing') appears verbatim or as an unambiguous lexical variant (e.g., 'scattered thoughts' for 'scattering of thoughts') in the output.",
+      "fail": "At least one such explicitly named construct from the input is omitted or misrepresented (e.g., conflated with another, generalized away, or replaced with a non-equivalent term like 'stress' instead of 'anxiety caused by ambivalence')."
+    },
+    {
+      "id": "c2",
+      "criterion": "Maintains all specified developmental timing relationships stated in the input.",
+      "pass": "All temporal modifiers attached to clinical phenomena in the input (e.g., 'early and middle adolescence', 'late adolescence', 'current', 'past tests') are preserved and correctly associated with their respective constructs in the output — no shifting of timing (e.g., attributing 'delinquency' to late adolescence or 'conformity' to early adolescence).",
+      "fail": "At least one temporal modifier from the input is misassigned, dropped, or generalized (e.g., stating 'adolescence' without specifying early/middle/late where the input distinguishes them, or omitting 'current' when describing 'anxiety status')."
+    },
+    {
+      "id": "c3",
+      "criterion": "Retains all stated directional or relational logic (e.g., clashes, correlations, associations, successions, indications) between constructs.",
+      "pass": "Every explicit logical relation in the input — including 'clashes against each other', 'might be encountered as a successive occurrence', 'correlating to this', 'would also be associated with', 'strengthened the results', 'indicate', 'might have', 'as shown in', 'it would also indicate' — is preserved in the output with functionally equivalent relational language (e.g., 'clash', 'succeed', 'correlate', 'associate', 'strengthen', 'indicate'), and no spurious causal or hierarchical claims are introduced.",
+      "fail": "At least one explicit relational claim from the input is omitted, weakened (e.g., replacing 'clashes' with 'differs'), strengthened (e.g., replacing 'might be encountered' with 'causes'), or inverted (e.g., stating 'conformity causes delinquency' when input says they 'clash'), or a new unsupported relation is added."
+    },
+    {
+      "id": "c4",
+      "criterion": "Preserves all hedging and epistemic modality markers applied to clinical interpretations.",
+      "pass": "All modal verbs and epistemic qualifiers from the input — specifically 'might', 'possible', 'likely', 'has the possibility to', 'would also be associated with', 'might have', 'might be encountered', 'might have tendencies' — appear in the output with equivalent force and scope (i.e., attached to the same construct(s) they modify in the input).",
+      "fail": "At least one hedging marker is omitted, overgeneralized (e.g., removing 'might' from 'she might have tendencies of markedly decreased ego control'), or incorrectly relocated (e.g., applying 'possible' to a different construct than in the input)."
+    }
+  ],
+  "rubric_hash": "sha256:7b5fac950d5ab9302beb5207e41d0b4a7b181362bfc760e6ccfe698699f66a44",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense clinical summary with tightly coupled elements: (1) a fixed set of named constructs, (2) strict developmental timing, (3) explicit logical relations between them, and (4) consistent epistemic hedging — all essential to its clinical meaning. Conciseness and completeness are explicitly requested, so omission or distortion of any of these four dimensions violates the core instruction."
+}

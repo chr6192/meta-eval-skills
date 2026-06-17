@@ -1,0 +1,31 @@
+{
+  "task_id": "76954af9419b4737",
+  "input_hash": "sha256:00b8ba49fe84578708760b5c4f4e5ab158448f51ef72cee9fa640b9ebae5c1f6",
+  "input_excerpt": "The Zombie Argument (TZA) is an argument put forth by philosopher David Chalmers in opposition to Physicalism. Physicalist theory is a reductive theory of mind which holds that all things can be reduc",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Accurate exposition of Chalmers's Zombie Argument",
+      "pass": "The response clearly outlines the core components of the Zombie Argument, specifically defining the 'philosophical zombie' (physically identical but lacking conscious experience) and the logical structure leading to the conclusion that physicalism is false.",
+      "fail": "The response fails to define the philosophical zombie correctly, omits the key premise regarding metaphysical possibility, or misrepresents the logical flow of Chalmers's argument."
+    },
+    {
+      "id": "c2",
+      "criterion": "Identification of specific premises for evaluation",
+      "pass": "The response explicitly identifies at least one specific premise of the Zombie Argument (e.g., the conceivability of zombies, the link between conceivability and metaphysical possibility) as the target for critical evaluation.",
+      "fail": "The response offers only general criticisms of physicalism or the zombie concept without isolating specific logical premises from Chalmers's argument for analysis."
+    },
+    {
+      "id": "c3",
+      "criterion": "Execution of the specified evaluative stance",
+      "pass": "The response provides arguments or reasoning that challenge the validity or soundness of the identified premises, aligning with the prompt's instruction to highlight where the argument 'fails to challenge physicalism'.",
+      "fail": "The response merely summarizes the argument without offering the requested critical evaluation, or it argues in favor of the Zombie Argument's success against physicalism, contradicting the prompt's directive."
+    }
+  ],
+  "rubric_hash": "sha256:788f24679c5ec5983f6c86d3b1fccea68eb0b1d82689a410bd0b6cdd3d404308",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:19:16Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is a prompt for an essay or analysis with a specific two-part structure: exposition followed by a directed critique. The criteria are derived directly from these structural demands: (1) the expository part requires accurate definition of TZA concepts; (2) the critique part requires isolating specific premises rather than vague objections; and (3) the prompt explicitly dictates the stance ('highlight areas where TZA fails'), requiring the answer to argue against the argument's success rather than neutrally or supportively."
+}

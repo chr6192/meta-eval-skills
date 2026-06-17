@@ -1,0 +1,31 @@
+{
+  "task_id": "e6cf9e954fa743e6",
+  "input_hash": "sha256:0c0a937267c0ad9a71f470c39dd30850e8588c8c2d0c12f528e491f440ff2bda",
+  "input_excerpt": "Segment these 50 topics into Attention, Interest, Desire, Action (AIDA) as per their search intent and provide 1-2 keywords for each topic idea",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Complete coverage of all input topics",
+      "pass": "The output explicitly lists or maps every single one of the 50 topics provided in the input without omission.",
+      "fail": "The output omits, skips, or fails to provide a classification and keywords for at least one of the input topics."
+    },
+    {
+      "id": "c2",
+      "criterion": "Valid AIDA stage assignment",
+      "pass": "Every topic in the output is explicitly labeled with exactly one of the four specified AIDA stages: Attention, Interest, Desire, or Action.",
+      "fail": "At least one topic is missing a category, assigned to multiple stages simultaneously, or mapped to a category outside the four specified AIDA stages."
+    },
+    {
+      "id": "c3",
+      "criterion": "Exact keyword count per topic",
+      "pass": "Each topic in the output is paired with exactly one or two keywords.",
+      "fail": "Any topic in the output has zero keywords listed or more than two keywords listed."
+    }
+  ],
+  "rubric_hash": "sha256:b7d22ea7a18bdaabaf4b47b2052a132215cc8d6395dce9767dbd2cd4a67a08e1",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:18:46Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input explicitly mandates three verifiable deliverables: processing a fixed set of 50 topics, classifying each into one of the four named AIDA stages based on search intent, and assigning 1-2 keywords to every topic. The criteria directly enforce list completeness, strict adherence to the four allowed categories, and the exact keyword quantity constraint, all of which are objectively countable and verifiable by an annotator without requiring subjective quality judgments."
+}

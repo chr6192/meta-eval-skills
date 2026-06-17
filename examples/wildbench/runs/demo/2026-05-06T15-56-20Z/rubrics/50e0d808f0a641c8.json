@@ -1,0 +1,37 @@
+{
+  "task_id": "50e0d808f0a641c8",
+  "input_hash": "sha256:49a2f41e8e296d0dbcdf46ce74c37ac19ce52b21b9eb3d9e23cb913435c65c8c",
+  "input_excerpt": "Cloud Shared Responsibility Model (CSRM) and Cloud Center of Excellence (CCoE)\n\nIntroduction\n\nThere are two critical frameworks in cloud computing: the Cloud Shared Responsibility Model (CSRM) and the",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Accurate definition of Cloud Shared Responsibility Model (CSRM)",
+      "pass": "The response explicitly defines CSRM as a framework dividing security responsibilities between the Cloud Service Provider (CSP) and the customer.",
+      "fail": "The response fails to define CSRM, or incorrectly describes it as solely the provider's or solely the customer's responsibility."
+    },
+    {
+      "id": "c2",
+      "criterion": "Accurate definition of Cloud Center of Excellence (CCoE)",
+      "pass": "The response explicitly defines CCoE as a team or governance structure responsible for cloud strategy, best practices, and organizational alignment.",
+      "fail": "The response fails to define CCoE, or conflates it with technical support teams or external vendors rather than an internal governance body."
+    },
+    {
+      "id": "c3",
+      "criterion": "Explanation of the interrelationship between CSRM and CCoE",
+      "pass": "The response explains how CCoE helps an organization manage, enforce, or operationalize the responsibilities defined in the CSRM.",
+      "fail": "The response treats CSRM and CCoE as entirely unrelated topics without describing how they interact or support each other."
+    },
+    {
+      "id": "c4",
+      "criterion": "Inclusion of concrete examples or context",
+      "pass": "The response includes at least one specific example (e.g., IaaS vs. SaaS responsibility splits, or specific CCoE functions like policy creation) to illustrate the concepts.",
+      "fail": "The response remains purely abstract and theoretical without providing any concrete examples or scenarios to clarify the frameworks."
+    }
+  ],
+  "rubric_hash": "sha256:a559fc7715727604228149560d77ecab4a4fdedfa7fe0db01f05a5e71aad7589",
+  "derive_prompt_hash": "sha256:f954b996c4fe94a3b989bffd00bcdc501340ccb17d81aca11bb707192683f7a0",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T16:02:25Z",
+  "judge_model": "qwen3.6-plus",
+  "critique": "The input is an introductory text outlining two specific frameworks (CSRM and CCoE) and explicitly stating the goal is to explain what they entail and how they interrelate. Therefore, the criteria focus on: 1) Correctly defining CSRM, 2) Correctly defining CCoE (which is mentioned in the title/intro but cut off in the body, requiring the answer to supply the definition), 3) Addressing the explicit prompt requirement to explain their interrelationship, and 4) Providing illustrative examples as implied by the 'Let's dive into...' educational tone and the provided AWS example snippet."
+}

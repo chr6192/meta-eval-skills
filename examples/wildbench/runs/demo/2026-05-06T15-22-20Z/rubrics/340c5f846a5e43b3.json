@@ -1,0 +1,37 @@
+{
+  "task_id": "340c5f846a5e43b3",
+  "input_hash": "sha256:06f805306a2ad8ebbfd118b28c51d87fb7f5f8570d69eba45f62ace1bacc18a1",
+  "input_excerpt": "Rewrite the entire text below, make it sound more coherent and better. Mention everything in great detail, including Hadithes and Quran Verses. Be very sceptical of the author Mohammad Hijab and also ",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "The rewrite must explicitly name and quote at least two distinct Quranic verses cited in the input (e.g., 79:30–32, 2:29, 21:30, or 41:11–12).",
+      "pass": "The response includes verbatim Arabic text (with diacritics optional) and chapter:verse identifiers for ≥2 of the following: Q.79:30–32, Q.2:29, Q.21:30, Q.41:11, Q.41:12.",
+      "fail": "Fewer than two of those specific verses are quoted with correct chapter:verse labels and recognizable Arabic text (e.g., transliteration without verse labels, paraphrase without citation, or omission of required verses)."
+    },
+    {
+      "id": "c2",
+      "criterion": "The rewrite must explicitly name and attribute at least two named Islamic authorities cited in the input (e.g., Ibn ‘Abbas, Qatada, Mujahid, al-Qurtubi, al-Bayhaqi, Ibn Mandah).",
+      "pass": "The response names ≥2 of these figures and correctly links each to a claim or source mentioned in the input (e.g., 'Ibn ‘Abbas explained the meaning of daḥā in the athar...', 'al-Qurtubi’s tafsir reports Qatada’s position...').",
+      "fail": "Fewer than two of these named authorities appear, or at least one appears without being tied to a specific interpretive claim or textual source from the input."
+    },
+    {
+      "id": "c3",
+      "criterion": "The rewrite must directly address Mohammad Hijab’s handling of al-Qurtubi’s tafsir on Q.41:11, specifically identifying his selective quotation as cherry-picking.",
+      "pass": "The response states that Hijab cherry-picked a single sentence from al-Qurtubi’s tafsir of Q.41:11 while omitting the broader context (e.g., water → smoke → earth → seven heavens → stars), and uses the term 'cherry-picked' or equivalent unambiguous synonym (e.g., 'selectively quoted', 'lifted out of context') in reference to that act.",
+      "fail": "The response does not state that Hijab’s use of al-Qurtubi is selective/cherry-picked *in relation to Q.41:11*, or fails to identify the omitted sequence (water → smoke → earth → etc.) as the critical missing context."
+    },
+    {
+      "id": "c4",
+      "criterion": "The rewrite must include a scientifically grounded objection to the chronological reading of Q.41:11–12 involving stellar formation timelines.",
+      "pass": "The response states that modern astrophysics shows stars (including the Sun) formed before Earth, and explicitly contrasts this with the sequence implied by Q.41:11–12 if read chronologically (earth → heavens → stars placed in lower heavens *after* earth and food), calling that sequence scientifically untenable.",
+      "fail": "The response omits the star/Sun/Earth age comparison entirely, or states the scientific conflict without naming stellar formation timelines or linking it to the specific sequence in Q.41:11–12."
+    }
+  ],
+  "rubric_hash": "sha256:94e7a056c566a0a0f2724e94cbeb1de837b9be9c6fbbd1aa1c7f1fe817e0c638",
+  "derive_prompt_hash": "sha256:a1f67bc48bd473cbe37fd1fefb8c52e91932a810dac452f98c62eafdcabee7cf",
+  "isolation_mode": "strict",
+  "derived_at": "2026-05-06T15:27:38Z",
+  "judge_model": "qwen-plus",
+  "critique": "The input is a dense, argumentative critique demanding four concrete, anchored elements: (1) explicit Quranic verse citations, (2) named classical authorities with their attributed claims, (3) identification of Hijab’s cherry-picking of al-Qurtubi on Q.41:11, and (4) a science-based rebuttal tied to stellar chronology — all intrinsic to the input’s structure and rhetorical demands."
+}

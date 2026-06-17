@@ -1,0 +1,24 @@
+{
+  "task_id": "2643785f394544a8",
+  "rubric": [
+    {
+      "id": "c1",
+      "criterion": "Provides exactly three distinct Spanish translations.",
+      "pass": "The output contains precisely three separate, clearly demarcated Spanish phrases (e.g., numbered, bulleted, or line-separated), with no fewer and no more than three.",
+      "fail": "The output contains fewer than three or more than three Spanish phrases, or fails to unambiguously present exactly three distinct translations."
+    },
+    {
+      "id": "c2",
+      "criterion": "Each translation is a complete, natural-sounding Spanish phrase (not isolated words or ungrammatical fragments).",
+      "pass": "All three translations are syntactically well-formed, idiomatic Spanish utterances that native speakers would recognize as fluent, coherent expressions — not literal word-for-word renderings or malformed strings.",
+      "fail": "At least one translation consists of isolated words, violates basic Spanish grammar or syntax, or is recognizably non-idiomatic (e.g., direct calques, missing articles/accord, or nonsensical word order) to a native Spanish speaker."
+    },
+    {
+      "id": "c3",
+      "criterion": "Includes explicit justification for why each translation sounds natural to native Spanish speakers.",
+      "pass": "For each of the three translations, the output gives a concrete linguistic reason (e.g., referencing common usage, collocation, register, phonetic flow, or cultural appropriateness) that directly supports its naturalness for native speakers.",
+      "fail": "At least one translation lacks any accompanying justification, or the justification is generic (e.g., 'it sounds good'), irrelevant (e.g., discusses English grammar), or absent for one or more translations."
+    }
+  ],
+  "critique": "The input explicitly requests 'three possible translations in spanish that sounds natural for native spanish speakers and tell why' — this mandates exact quantity (3), linguistic nativeness (not just correctness), and explanatory justification. All three criteria follow strictly from these three explicit, non-negotiable demands in the input string; no assumptions about content, style, or domain knowledge are required."
+}
